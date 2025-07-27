@@ -1,0 +1,738 @@
+tid,area,name,area_type,ended
+24535,id-7310,Manila,City,f
+24536,id-221,United Kingdom,Country,f
+24537,id-81,Germany,Country,f
+24538,id-222,United States,Country,f
+24539,id-7323,Graz,City,f
+24540,id-107,Japan,Country,f
+24541,id-72,Finland,Country,f
+24542,id-84,Greece,Country,f
+24543,id-113,South Korea,Country,f
+24544,id-57,Denmark,Country,f
+24545,id-105,Italy,Country,f
+24546,id-193,South Africa,Country,f
+24547,id-38,Canada,Country,f
+24548,id-292,New Jersey,Subdivision,f
+24549,id-95884,Carlisle,City,f
+24550,id-73,France,Country,f
+24551,id-378,New South Wales,Subdivision,f
+24552,id-1872,Zagreb,City,f
+24553,id-5210,Atlanta,City,f
+24554,id-116010,Ridgewood,District,f
+24555,id-1178,London,City,f
+24556,id-11955,Metz,City,f
+24557,id-5197,Denver,City,f
+24558,id-7022,San Francisco,City,f
+24559,id-5230,Lansing,City,f
+24560,id-5147,Portland,City,f
+24561,id-171,Portugal,Country,f
+24562,id-7713,Helsinki,City,f
+24563,id-52490,Besançon,City,f
+24564,id-30,Brazil,Country,f
+24565,id-194,Spain,Country,f
+24566,id-67,Estonia,Country,f
+24567,id-100,Indonesia,Country,f
+24568,id-29447,Hamilton,City,f
+24569,id-10861,Brooklyn,District,f
+24570,id-82034,McCrory,City,f
+24571,id-9274,Zaragoza,City,f
+24572,id-23652,Leeds,City,f
+24573,id-89433,Amersham,City,f
+24574,id-68486,Grenoble,City,f
+24575,id-15556,Bath,City,f
+24576,id-153,New Zealand,Country,f
+24577,id-2230,Chişinău,City,f
+24578,id-56,Czechia,Country,f
+24579,id-14,Austria,Country,f
+24580,id-326,Berlin,City,f
+24581,id-1468,Kingston,Subdivision,f
+24582,id-76043,Grünwald,Municipality,f
+24583,id-5215,Augusta,City,f
+24584,id-9279,Barcelona,City,f
+24585,id-13,Australia,Country,f
+24586,id-47,Colombia,Country,f
+24587,id-202,Sweden,Country,f
+24588,id-7295,San Diego,City,f
+24589,id-8391,Louiseville,City,f
+24590,id-254,Serbia,Country,f
+24591,id-5243,Porto,City,f
+24592,id-7703,Los Angeles,City,f
+24593,id-5062,Lisbon,City,f
+24594,id-21,Belgium,Country,f
+24595,id-115565,Venice,District,f
+24596,id-150,Netherlands,Country,f
+24597,id-30589,Auckland,City,f
+24598,id-22328,Huntington Beach,City,f
+24599,id-214,Turkey,Country,f
+24600,id-653,Wien,City,f
+24601,id-7279,Montréal,City,f
+24602,id-241,Europe,,f
+24603,id-54,Cuba,Country,f
+24604,id-30897,Brighton,City,f
+24605,id-229,Vietnam,Country,f
+24606,id-23698,Bremen,City,f
+24607,id-170,Poland,Country,f
+24608,id-176,Russia,Country,f
+24609,id-29528,Morpeth,City,f
+24610,id-79466,Newport Beach,City,f
+24611,id-411,Osaka,Subdivision,f
+24612,id-282,Maine,Subdivision,f
+24613,id-7717,Bochum,City,f
+24614,id-299,Pennsylvania,Subdivision,f
+24615,id-175,Romania,Country,f
+24616,id-5076,Toronto,City,f
+24617,id-7278,Milano,City,f
+24618,id-53,Croatia,Country,f
+24619,id-7020,New York,City,f
+24620,id-5179,Detroit,City,f
+24621,id-5099,Chicago,City,f
+24622,id-5213,Nashville,City,f
+24623,id-129,Malaysia,Country,f
+24624,id-5060,Roma,City,f
+24625,id-74786,BallrechtenDottingen,Municipality,f
+24626,id-7971,Greenock,City,f
+24627,id-7307,Cambridge,City,f
+24628,id-140,Moldova,Country,f
+24629,id-5239,Minneapolis,City,f
+24630,id-99,India,Country,f
+24631,id-22373,Modesto,City,f
+24632,id-122,Liechtenstein,Country,f
+24633,id-160,Norway,Country,f
+24634,id-205,Taiwan,Country,f
+24635,id-240,Worldwide,,f
+24636,id-69933,Sinsheim,City,f
+24637,id-809,București,City,f
+24638,id-7712,Copenhagen,City,f
+24639,id-88326,Orange,City,f
+24640,id-10,Argentina,Country,f
+24641,id-15123,Firenze,City,f
+24642,id-96,Hong Kong,Subdivision,f
+24643,id-203,Switzerland,Country,f
+24644,id-228,Venezuela,Country,f
+24645,id-106,Jamaica,Country,f
+24646,id-7704,Zurich,City,f
+24647,id-5194,Tucson,City,f
+24648,id-115659,Wood Green,District,f
+24649,id-60638,Toulouse,City,f
+24650,id-7744,Olympia,City,f
+24651,id-651,Tirol,Subdivision,f
+24652,id-23264,Provo,City,f
+24653,id-88032,Charlotte,City,f
+24654,id-7709,Düsseldorf,City,f
+24655,id-434,Scotland,Subdivision,f
+24656,id-3822,Edinburgh,City,f
+24657,id-5084,Dubai,City,f
+24658,id-7714,Essen,City,f
+24659,id-88313,Gold Coast,City,f
+24660,id-116443,Monroeville,City,f
+24661,id-3834,Derbyshire,Subdivision,f
+24662,id-23035,Bern,City,f
+24663,id-66419,San Juan,City,f
+24664,id-721,Budapest,City,f
+24665,id-29483,Torrance,City,f
+24666,id-12766,Bridgeport,City,f
+24667,id-1503,Ciudad de México,City,f
+24668,id-104,Israel,Country,f
+24669,id-67890,Dijon,City,f
+24670,id-7953,Cincinnati,City,f
+24671,id-3813,Cardiff,City,f
+24672,id-8393,Shibuya,City,f
+24673,id-5130,Trier,City,f
+24674,id-7731,Phoenix,City,f
+24675,id-1008,Bogotá,City,f
+24676,id-5126,Sydney,City,f
+24677,id-322,Québec,Subdivision,f
+24678,id-5065,Istanbul,City,f
+24679,id-262,Alaska,Subdivision,f
+24680,id-98031,Risch,Municipality,f
+24681,id-103,Ireland,Country,f
+24682,id-2531,Seoul,City,f
+24683,id-295,New York,Subdivision,f
+24684,id-156,Nigeria,Country,f
+24685,id-98224,Simferopol,City,f
+24686,id-5075,Boston,City,f
+24687,id-23037,Lausanne,City,f
+24688,id-242,Serbia and Montenegro,Country,t
+24689,id-5121,Melbourne,City,f
+24690,id-1793,Brussels,City,f
+24691,id-9549,Loveland,City,f
+24692,id-331,Hamburg,City,f
+24693,id-7710,Munich,City,f
+24694,id-97166,St Gallen,Municipality,f
+24695,id-29637,Lagos,City,f
+24696,id-69835,Sankt Augustin,City,f
+24697,id-30644,Van Nuys,City,f
+24698,id-97,Hungary,Country,f
+24699,id-5212,Vancouver,City,f
+24700,id-29508,Cheltenham,City,f
+24701,id-68553,Pantin,City,f
+24702,id-7948,Frankfurt am Main,City,f
+24703,id-23072,Southaven,City,f
+24704,id-2450,SanktPeterburg,City,f
+24705,id-22323,Bakersfield,City,f
+24706,id-7984,Livorno,City,f
+24707,id-7707,Philadelphia,City,f
+24708,id-44467,Princeton,City,f
+24709,id-8105,Stockport,City,f
+24710,id-5193,Honolulu,City,f
+24711,id-24566,Pensacola,City,f
+24712,id-83934,New Market,City,f
+24713,id-116160,Borgerhout,District,f
+24714,id-12030,Lyon,City,f
+24715,id-117401,Newbury,City,f
+24716,id-7705,Groningen,City,f
+24717,id-5241,Cleveland,City,f
+24718,id-119391,Berriedale,City,f
+24719,id-271,Florida,Subdivision,f
+24720,id-3855,Glasgow,City,f
+24721,id-8852,Potsdam,City,f
+24722,id-7729,Memphis,City,f
+24723,id-12762,Athens,City,f
+24724,id-12057,Milwaukee,City,f
+24725,id-45171,Eugene,City,f
+24726,id-48334,Longjumeau,City,f
+24727,id-7706,Amsterdam,City,f
+24728,id-75073,Illingen,Municipality,f
+24729,id-5283,Santa Monica,City,f
+24730,id-118133,Jaroměř,City,f
+24731,id-62241,Tomigaya,City,f
+24732,id-12730,Gjerstad,Municipality,f
+24733,id-68850,Bergisch Gladbach,City,f
+24734,id-5114,Stockholm,City,f
+24735,id-115885,Waterloo,City,f
+24736,id-9413,Madrid,City,f
+24737,id-9399,Dallas,City,f
+24738,id-4434,Paris,City,f
+24739,id-7954,Cologne,City,f
+24740,id-643,São Paulo,Subdivision,f
+24741,id-7023,Bonn,City,f
+24742,id-22162,Denton,City,f
+24743,id-11117,Basel,City,f
+24744,id-12336,Sarpsborg,Municipality,f
+24745,id-5782,Roanoke,City,f
+24746,id-9622,Dublin,City,f
+24747,id-116887,Sendagaya,District,f
+24748,id-67440,Astoria,City,f
+24749,id-14324,Palazzo Pignano,Municipality,f
+24750,id-22959,Farmington Hills,City,f
+24751,id-118012,Ewing Township,Municipality,f
+24752,id-3934,Sheffield,City,f
+24753,id-1805,Praha,City,f
+24754,id-43556,Montrabé,City,f
+24755,id-12389,Kristiansand,Municipality,f
+24756,id-10422,at sea,,f
+24757,id-13310,Caravaggio,Municipality,f
+24758,id-5287,Madison,City,f
+24759,id-97160,Sargans,Municipality,f
+24760,id-68698,Guelph,City,f
+24761,id-633,Pernambuco,Subdivision,f
+24762,id-5161,Rio de Janeiro,City,f
+24763,id-67482,Wimbledon,District,f
+24764,id-21907,Evansville,City,f
+24765,id-8908,Wolfsburg,City,f
+24766,id-118630,Taiyūjichō,District,f
+24767,id-55341,Putney,District,f
+24768,id-99547,Ibiza,Island,f
+24769,id-80914,Waterford,City,f
+24770,id-90855,Hanley,City,f
+24771,id-2429,Moscow,City,f
+24772,id-8966,Weimar,City,f
+24773,id-86219,Kazan,City,f
+24774,id-82790,Veneta,City,f
+24775,id-58384,Highgate,District,f
+24776,id-39882,Hollywood,City,f
+24777,id-69497,Marl,City,f
+24778,id-8173,Aalborg,City,f
+24779,id-10862,Manhattan,District,f
+24780,id-5876,Hamilton,City,f
+24781,id-68605,Reims,City,f
+24782,id-116767,Kabukichō,District,f
+24783,id-7716,Mannheim,City,f
+24784,id-23723,Bamberg,City,f
+24785,id-7805,Berkeley,City,f
+24786,id-28034,Long Branch,City,f
+24787,id-115834,Johanneshov,District,f
+24788,id-68705,Abenberg,City,f
+24789,id-69541,Munster,City,f
+24790,id-11712,Chūōku,District,f
+24791,id-7281,Fukuoka,City,f
+24792,id-397,Tokyo,Subdivision,f
+24793,id-2625,Phnom Penh,City,f
+24794,id-87946,Amityville,City,f
+24795,id-5303,Rochester,City,f
+24796,id-94156,Fall Creek,City,f
+24797,id-87960,Mexicali,City,f
+24798,id-2913,Toshkent,City,f
+24799,id-12836,Partille Municipality,Municipality,f
+24800,id-101373,Ypres,Municipality,f
+24801,id-71662,Hehlen,Municipality,f
+24802,id-5184,Santiago de Compostela,City,f
+24803,id-119072,Mayfair,District,f
+24804,id-107042,Viveiro,Municipality,f
+24805,id-12351,Steinkjer,Municipality,f
+24806,id-23641,Santa Ana,City,f
+24807,id-69821,Rötha,City,f
+24808,id-5282,Richmond,City,f
+24809,id-116724,Shimomeguro,District,f
+24810,id-269,Washington DC,Subdivision,f
+24811,id-115610,North Hollywood,District,f
+24812,id-31088,Athens,City,f
+24813,id-7734,Jersey City,City,f
+24814,id-12047,Nurmijärvi,City,f
+24815,id-9250,MontTremblant,City,f
+24816,id-117103,Boondall,District,f
+24817,id-68706,Abensberg,City,f
+24818,id-71242,Wacken,Municipality,f
+24819,id-115961,Oakville,City,f
+24820,id-26627,Kópavogur,City,f
+24821,id-22375,Vallejo,City,f
+24822,id-115611,Williamsburg,District,f
+24823,id-23722,Bayreuth,City,f
+24824,id-7737,Saint Paul,City,f
+24825,id-7324,Long Beach,City,f
+24826,id-5353,Christchurch,City,f
+24827,id-7503,Santa Barbara,City,f
+24828,id-5104,Wrocław,City,f
+24829,id-5152,Cape Town,City,f
+24830,id-5274,Belo Horizonte,City,f
+24831,id-11811,Nakaku,District,f
+24832,id-5769,Ann Arbor,City,f
+24833,id-118366,Tribeca,District,f
+24834,id-5131,Münster,City,f
+24835,id-93564,Benson,City,f
+24836,id-3887,Haringey,Subdivision,f
+24837,id-118880,Milton Parc,District,f
+24838,id-100792,Black Mountain,City,f
+24839,id-116890,Higashi,District,f
+24840,id-100940,Santa Ynez,City,f
+24841,id-81685,Sparks,City,f
+24842,id-7749,Wichita,City,f
+24843,id-9655,Seattle,City,f
+24844,id-101739,Millersville,Municipality,f
+24845,id-138,Mexico,Country,f
+24846,id-29612,Pratteln,City,f
+24847,id-69946,Springe,City,f
+24848,id-88625,Port Dover,City,f
+24849,id-69750,Radolfzell,City,f
+24850,id-8000,Kirishima,City,f
+24851,id-5127,Rostock,City,f
+24852,id-67445,Lower East Side,City,f
+24853,id-23204,St Catharines,City,f
+24854,id-358,Oslo,City,f
+24855,id-23910,Saratoga,City,f
+24856,id-29013,Sweetwater,City,f
+24857,id-3992,Southampton,City,f
+24858,id-7800,Malibu,City,f
+24859,id-5110,Gdańsk,City,f
+24860,id-112783,Neubau,District,f
+24861,id-2159,Fiorentino,Subdivision,f
+24862,id-7952,St Louis,City,f
+24863,id-39344,Chevannes,City,f
+24864,id-3925,Manchester,City,f
+24865,id-4879,Wellington,Subdivision,f
+24866,id-64334,Stockwell,District,f
+24867,id-10971,Burbank,City,f
+24868,id-72200,Grefrath,Municipality,f
+24869,id-5331,Jonesboro,City,f
+24870,id-115443,Howell Township,Municipality,f
+24871,id-80664,São Paulo,City,f
+24872,id-8851,Erfurt,City,f
+24873,id-961,Valletta,Subdivision,f
+24874,id-8169,Acquasparta,City,f
+24875,id-5107,Ottawa,City,f
+24876,id-8854,Mainz,City,f
+24877,id-3967,Nottingham,City,f
+24878,id-102430,Rockingham County,County,f
+24879,id-14228,Lucca,Municipality,f
+24880,id-7280,Perth,City,f
+24881,id-22844,Daytona Beach,City,f
+24882,id-12799,Salamanca,City,f
+24883,id-5057,Ljubljana,City,f
+24884,id-118016,Radnor Township,Municipality,f
+24885,id-116788,Fitzroy,District,f
+24886,id-68614,Amiens,City,f
+24887,id-7715,Québec City,City,f
+24888,id-35063,Visby,City,f
+24889,id-60189,Asbury Park,City,f
+24890,id-7328,Sacramento,City,f
+24891,id-12988,Fredensborg Municipality,Municipality,f
+24892,id-12021,New Orleans,City,f
+24893,id-7961,Pittsburgh,City,f
+24894,id-3912,Birmingham,City,f
+24895,id-7291,Dresden,City,f
+24896,id-47778,Saessolsheim,City,f
+24897,id-19680,Salisbury,City,f
+24898,id-70043,Uelzen,City,f
+24899,id-5242,The Hague,City,f
+24900,id-23187,Las Vegas,City,f
+24901,id-273,Hawaii,Subdivision,f
+24902,id-82351,Los Altos Hills,City,f
+24903,id-5196,Austin,City,f
+24904,id-5279,Bydgoszcz,City,f
+24905,id-297,Oklahoma,Subdivision,f
+24906,id-4000,Surrey,Subdivision,f
+24907,id-102372,Ocean County,County,f
+24908,id-3917,Coventry,Subdivision,f
+24909,id-11880,Mihamaku,District,f
+24910,id-53025,Chevreuse,City,f
+24911,id-116862,Bramham,District,f
+24912,id-18717,Schio,Municipality,f
+24913,id-68600,Abbeville,City,f
+24914,id-23734,Bielefeld,City,f
+24915,id-69661,OerErkenschwick,City,f
+24916,id-38581,Ladbroke Grove,District,f
+24917,id-31090,Wellington,City,f
+24918,id-88222,Peckham,City,f
+24919,id-8258,Wivenhoe,City,f
+24920,id-71954,Rosdorf,Municipality,f
+24921,id-43994,Englewood,City,f
+24922,id-27657,Bixby,City,f
+24923,id-22399,Glendale,City,f
+24924,id-66426,East Orange,City,f
+24925,id-117367,Les Laurentides Regional County Municipality,County,f
+24926,id-5082,Novosibirsk,City,f
+24927,id-115540,Bushwick,City,f
+24928,id-481,Halland,Subdivision,f
+24929,id-3926,Newcastle upon Tyne,City,f
+24930,id-23707,Arvada,City,f
+24931,id-69685,OsterholzScharmbeck,City,f
+24932,id-7960,Northampton,City,f
+24933,id-118831,CornwallonHudson,District,f
+24934,id-22430,Inglewood,City,f
+24935,id-21729,Beirut,City,f
+24936,id-105924,Kuwait City,City,f
+24937,id-13235,Vilnius,City,f
+24938,id-60639,Helsingborg,City,f
+24939,id-105393,Schaerbeek  Schaarbeek,Municipality,f
+24940,id-106178,Commack,City,f
+24941,id-9607,Espoo,City,f
+24942,id-62242,Hoxton,District,f
+24943,id-69540,Mosbach,City,f
+24944,id-266,California,Subdivision,f
+24945,id-7289,Leipzig,City,f
+24946,id-40602,Amherst,City,f
+24947,id-13929,Correggio,Municipality,f
+24948,id-3848,East Sussex,Subdivision,f
+24949,id-118123,Wan Chai,District,f
+24950,id-67590,Laval,City,f
+24951,id-5236,Oxford,City,f
+24952,id-88668,Hayes,City,f
+24953,id-90926,Mount Kisco,City,f
+24954,id-69096,Garbsen,City,f
+24955,id-23737,Gelsenkirchen,City,f
+24956,id-7326,Houston,City,f
+24957,id-5757,Evanston,City,f
+24958,id-102118,Anne Arundel County,County,f
+24959,id-695,Buenos Aires,City,f
+24960,id-12084,Lille,City,f
+24961,id-3836,Devon,Subdivision,f
+24962,id-70176,Wismar,City,f
+24963,id-84067,Oshkosh,City,f
+24964,id-5129,Canberra,City,f
+24965,id-117,Latvia,Country,f
+24966,id-188,Singapore,Country,f
+24967,id-44,China,Country,f
+24968,id-20,Belarus,Country,f
+24969,id-189,Slovakia,Country,f
+24970,id-435,Wales,Subdivision,f
+24971,id-5198,Columbus,City,f
+24972,id-9625,Iowa City,City,f
+24973,id-67743,Nancy,City,f
+24974,id-432,England,Subdivision,f
+24975,id-3957,Norfolk,Subdivision,f
+24976,id-327,BadenWürttemberg,Subdivision,f
+24977,id-68939,CastropRauxel,City,f
+24978,id-60,Dominican Republic,Country,f
+24979,id-26,Bolivia,Country,f
+24980,id-5548,Hamilton,City,f
+24981,id-3821,Bristol,City,f
+24982,id-284,Minnesota,Subdivision,f
+24983,id-82583,New Bedford,City,f
+24984,id-131,Mali,Country,f
+24985,id-24,Bermuda,Country,f
+24986,id-7450,Yekaterinburg,City,f
+24987,id-243,Soviet Union,Country,t
+24988,id-84003,Bellingham,City,f
+24989,id-7327,San Jose,City,f
+24990,id-7711,Hanover,City,f
+24991,id-5586,Auburn,City,f
+24992,id-3,Algeria,Country,f
+24993,id-44676,Chapel Hill,City,f
+24994,id-68649,Valence,City,f
+24995,id-118456,Kingdom of the Netherlands,Country,f
+24996,id-213,Tunisia,Country,f
+24997,id-5430,Dunedin,City,f
+24998,id-87,Guadeloupe,Country,f
+24999,id-383,Victoria,Subdivision,f
+25000,id-5056,Warsaw,City,f
+25001,id-99496,Vitória da Conquista,City,f
+25002,id-89455,Novi Sad,City,f
+25003,id-10195,Boulder,City,f
+25004,id-101,Iran,Country,f
+25005,id-83392,New Port Richey,City,f
+25006,id-263,Alabama,Subdivision,f
+25007,id-7345,Akron,City,f
+25008,id-43,Chile,Country,f
+25009,id-1876,TrentinoAlto Adige,Subdivision,f
+25010,id-172,Puerto Rico,Country,f
+25011,id-670,Karnataka,Subdivision,f
+25012,id-2759,Kuala Lumpur,City,f
+25013,id-212,Trinidad and Tobago,Country,f
+25014,id-98,Iceland,Country,f
+25015,id-7493,Newcastle,City,f
+25016,id-52,Côte dIvoire,Country,f
+25017,id-12314,Miami,City,f
+25018,id-1812,Asturias,Subdivision,f
+25019,id-250,Åland Islands,Country,f
+25020,id-235,Yugoslavia,Country,t
+25021,id-204,Syria,Country,f
+25022,id-67754,ClermontFerrand,City,f
+25023,id-3869,Lancashire,Subdivision,f
+25024,id-5071,Poznań,City,f
+25025,id-89187,São Vicente,City,f
+25026,id-30670,Aberystwyth,City,f
+25027,id-87369,Ishpeming,City,f
+25028,id-117235,Montreal,Municipality,f
+25029,id-118,Lebanon,Country,f
+25030,id-7288,Oakland,City,f
+25031,id-1818,Catalunya,Subdivision,f
+25032,id-63,Egypt,Country,f
+25033,id-7747,Tampa,City,f
+25034,id-433,Northern Ireland,Subdivision,f
+25035,id-46231,SaintÉmilion,City,f
+25036,id-79463,Long Island City,City,f
+25037,id-167,Peru,Country,f
+25038,id-27,Bosnia and Herzegovina,Country,f
+25039,id-190,Slovenia,Country,f
+25040,id-68696,Halifax,City,f
+25041,id-5244,Brisbane,City,f
+25042,id-111634,Avilés,Municipality,f
+25043,id-8162,Ekenäs,City,f
+25044,id-82557,Marblehead,City,f
+25045,id-28126,Vidnoye,City,f
+25046,id-115582,Queensbridge,District,f
+25047,id-622,Bahia,Subdivision,f
+25048,id-20987,Belluno,Municipality,f
+25049,id-590,Bern,Subdivision,f
+25050,id-3831,Darlington,Subdivision,f
+25051,id-162,Pakistan,Country,f
+25052,id-168,Philippines,Country,f
+25053,id-12930,Arboga Municipality,Municipality,f
+25054,id-7454,San Antonio,City,f
+25055,id-123,Lithuania,Country,f
+25056,id-7296,Kyoto,City,f
+25057,id-33,Bulgaria,Country,f
+25058,id-9541,Oklahoma City,City,f
+25059,id-5098,Arnhem,City,f
+25060,id-7297,Nagoya,City,f
+25061,id-3924,Liverpool,City,f
+25062,id-6926,Salford,City,f
+25063,id-99854,Coalville,City,f
+25064,id-7708,Stuttgart,City,f
+25065,id-9563,Reutlingen,City,f
+25066,id-224,Uruguay,Country,f
+25067,id-219,Ukraine,Country,f
+25068,id-82618,Richmond,City,f
+25069,id-116782,Rancagua,City,f
+25070,id-5089,Chennai,City,f
+25071,id-23720,Landshut,City,f
+25072,rec-7295-dup-0,San Diegi,Cidy,f
+25073,rec-5082-dup-0,Novosibjrsk,Citv,f
+25074,rec-69661-dup-0,OerErken5chwick,Citi,f
+25075,rec-3869-dup-0,Lancaxire,Subdivisoin,f
+25076,rec-68486-dup-0,Grenoblje,Citv,f
+25077,rec-69685-dup-0,OstdrholzScharmbeck,Cjty,f
+25078,rec-12314-dup-0,Miam'l,Ci6y,f
+25079,rec-89455-dup-0,Novl Sad,Citv,f
+25080,rec-97-dup-0,Hungari,Count4y,f
+25081,rec-117235-dup-0,Montrela,Munisipality,f
+25082,rec-86219-dup-0,Kazn,Cit6,f
+25083,rec-93564-dup-0,Benjon,Citqy,f
+25084,rec-29528-dup-0,Morpet,City,f
+25085,rec-5099-dup-0,Chicag0,Cidy,f
+25086,rec-90926-dup-0,Mount Klsco,Cijy,f
+25087,rec-23035-dup-0,Berri,Ciyt,f
+25088,rec-5213-dup-0,Najhville,City,f
+25089,rec-5241-dup-0,Cleyeland,Ci5y,f
+25090,rec-22399-dup-0,Glentale,Citi,f
+25091,rec-331-dup-0,Hampurg,City,f
+25092,rec-8258-dup-0,Wivenhle,Ciyt,f
+25093,rec-83392-dup-0,New Port Ricey,Ci5y,f
+25094,rec-10-dup-0,Argen6ina,Countri,f
+25095,rec-5075-dup-0,Bosotn,Citv,f
+25096,rec-2230-dup-0,Chiş8nău,Cidy,f
+25097,rec-118456-dup-0,Kingdom of the Netherladns,Countrie,f
+25098,rec-5331-dup-0,Jonesbcoro,Citv,f
+25099,rec-10422-dup-0,at ssa,,f
+25100,rec-138-dup-0,Mexiczo,Country,f
+25101,rec-68706-dup-0,Aben5berg,City,f
+25102,rec-53025-dup-0,Chevfeuse,Ciyt,f
+25103,rec-89433-dup-0,Amerssam,Cidy,f
+25104,rec-5131-dup-0,Münwter,Citv,f
+25105,rec-5198-dup-0,Columbu5,Ciyt,f
+25106,rec-11712-dup-0,Chūōiu,D'lstrict,f
+25107,rec-13235-dup-0,Vilgnius,Citv,f
+25108,rec-205-dup-0,Taiwbn,Counrty,f
+25109,rec-5282-dup-0,Ricmond,Citv,f
+25110,rec-67590-dup-0,Laual,C9ty,f
+25111,rec-31088-dup-0,Atens,Cjty,f
+25112,rec-7278-dup-0,Milanp,Ci5y,f
+25113,rec-29637-dup-0,Lagosx,Cidy,f
+25114,rec-116160-dup-0,Borgehrout,Dist4ict,f
+25115,rec-7731-dup-0,Pho4nix,Citv,f
+25116,rec-11117-dup-0,Baeel,Citv,f
+25117,rec-7703-dup-0,Los Amgeles,Citi,f
+25118,rec-23737-dup-0,Gelsenk:rchen,Citv,f
+25119,rec-435-dup-0,Wale5,Subdivjsion,f
+25120,rec-23910-dup-0,Saratga,Citv,f
+25121,rec-22373-dup-0,Modeste,Cit6,f
+25122,rec-62242-dup-0,Hoxt0n,Districet,f
+25123,rec-63-dup-0,Egytp,Couritry,f
+25124,rec-98-dup-0,Icekand,Country,f
+25125,rec-7706-dup-0,Amstredam,Citv,f
+25126,rec-5057-dup-0,Lzubljana,Citv,f
+25127,rec-95884-dup-0,Carlislqe,City,f
+25128,rec-188-dup-0,Singaproe,Coutry,f
+25129,rec-60189-dup-0,Asury Park,Cihy,f
+25130,rec-5107-dup-0,Ottaqa,Cidy,f
+25131,rec-70176-dup-0,Wismsr,Ciyt,f
+25132,rec-5782-dup-0,Roan0ke,Citi,f
+25133,rec-96-dup-0,Hong Kobg,Supdivision,f
+25134,rec-23204-dup-0,St Catbarines,City,f
+25135,rec-8105-dup-0,Stoc1<port,City,f
+25136,rec-326-dup-0,Belin,Ciyt,f
+25137,rec-3887-dup-0,Haringev,Subdivisiohn,f
+25138,rec-52-dup-0,Côte sIvoire,Countrv,f
+25139,rec-13310-dup-0,Caravagg'lo,Muniipality,f
+25140,rec-67-dup-0,Estomia,Co7ntry,f
+25141,rec-119391-dup-0,Berrydale,City,f
+25142,rec-99-dup-0,Indka,Countri,f
+25143,rec-2531-dup-0,Seol,City,f
+25144,rec-8393-dup-0,Sibuya,Citv,f
+25145,rec-113-dup-0,Soudh Korea,Coutry,f
+25146,rec-117367-dup-0,Les Laurentides Regiona1 County Municipality,Conty,f
+25147,rec-273-dup-0,Hawpii,Subdivisjon,f
+25148,rec-7711-dup-0,Hanouer,Cidy,f
+25149,rec-12030-dup-0,Lyno,City,f
+25150,rec-8854-dup-0,Ma:nz,C'lty,f
+25151,rec-116890-dup-0,Higasbi,District,f
+25152,rec-7953-dup-0,Cincinnadi,Cidy,f
+25153,rec-112783-dup-0,Neubay,Distrct,f
+25154,rec-99854-dup-0,Coalvill,City,f
+25155,rec-19680-dup-0,Salisbvry,Cidy,f
+25156,rec-69821-dup-0,Rötba,Citv,f
+25157,rec-2159-dup-0,Fiorentimo,Subtivision,f
+25158,rec-12336-dup-0,Sarpssorg,Municipaity,f
+25159,rec-3992-dup-0,Southamptori,Cith,f
+25160,rec-33-dup-0,Bulgarua,Country,f
+25161,rec-12730-dup-0,Gjersdad,Municipaligy,f
+25162,rec-5147-dup-0,Portlancl,Cit,f
+25163,rec-82351-dup-0,Los Altow Hills,Cit7,f
+25164,rec-43994-dup-0,Engleood,Citv,f
+25165,rec-7710-dup-0,Munlch,C:ty,f
+25166,rec-3821-dup-0,Bristoo,Citey,f
+25167,rec-115582-dup-0,Qveensbridge,Di5trict,f
+25168,rec-5194-dup-0,Tucsno,City,f
+25169,rec-29612-dup-0,Prayteln,Citv,f
+25170,rec-71662-dup-0,Heh|en,Municipality,f
+25171,rec-3831-dup-0,Darlinglon,Subdivision,f
+25172,rec-7503-dup-0,Santa Barpara,Cit,f
+25173,rec-5303-dup-0,R9chester,Citp,f
+25174,rec-5353-dup-0,Christchrch,Cidy,f
+25175,rec-12766-dup-0,Brigeport,Citv,f
+25176,rec-8852-dup-0,Potsdsm,Citv,f
+25177,rec-80664-dup-0,São Pajlo,City,f
+25178,rec-88625-dup-0,Port D0ver,Cidy,f
+25179,rec-961-dup-0,Valleta,Subodivision,f
+25180,rec-67482-dup-0,Wimbleeon,Distrikt,f
+25181,rec-7948-dup-0,Frankfurd am Main,Citv,f
+25182,rec-62241-dup-0,Tomigaay,Ciyt,f
+25183,rec-651-dup-0,Tiroo,Subdivision,f
+25184,rec-4000-dup-0,Svrrey,Subdiv'lsion,f
+25185,rec-5056-dup-0,Warsavv,City,f
+25186,rec-98224-dup-0,Simveropol,Ciyy,f
+25187,rec-2759-dup-0,Kuala Luiiipur,Citv,f
+25188,rec-14228-dup-0,Lvcca,Municipalidy,f
+25189,rec-397-dup-0,T0kyo,Subdividion,f
+25190,rec-5197-dup-0,Deriver,Cityz,f
+25191,rec-82034-dup-0,MkCrory,Cityr,f
+25192,rec-79463-dup-0,Long Island Cit,Cit,f
+25193,rec-29508-dup-0,Chel6enham,Citi,f
+25194,rec-8908-dup-0,Wolfspurg,City,f
+25195,rec-44676-dup-0,Chapel Hil,Citi,f
+25196,rec-7960-dup-0,Northamoton,Citv,f
+25197,rec-64334-dup-0,Stockwelo,Distkict,f
+25198,rec-299-dup-0,Pennsylvnia,Sudivision,f
+25199,rec-102118-dup-0,Anne Arundeo County,Coumty,f
+25200,rec-7296-dup-0,Kyot0,Citu,f
+25201,rec-80914-dup-0,Waterforcl,City,f
+25202,rec-12988-dup-0,Fredensgorg Municipality,Munici0ality,f
+25203,rec-12799-dup-0,Salsmanca,Cidy,f
+25204,rec-12930-dup-0,Arboga Muncipality,Municipalitv,f
+25205,rec-5230-dup-0,Lansink,Ciyt,f
+25206,rec-5769-dup-0,Ann Arpor,Cjty,f
+25207,rec-26627-dup-0,Kópafogur,Cidy,f
+25208,rec-8966-dup-0,Weimaf,Citi,f
+25209,rec-1872-dup-0,Zakreb,Ciity,f
+25210,rec-8391-dup-0,Louisevile,City,f
+25211,rec-3925-dup-0,Mancester,Cith,f
+25212,rec-411-dup-0,Osalca,Subdiwvision,f
+25213,rec-7324-dup-0,Long Beah,Citi,f
+25214,rec-3-dup-0,Algerya,Country,f
+25215,rec-118630-dup-0,Taiyūjjchō,Distnct,f
+25216,rec-7279-dup-0,Montréai,City,f
+25217,rec-7712-dup-0,Copenagen,Citi,f
+25218,rec-69750-dup-0,Radoofzell,Citi,f
+25219,rec-156-dup-0,Nigerya,Countey,f
+25220,rec-11811-dup-0,Nackaku,District,f
+25221,rec-99496-dup-0,Vitória da Conquistta,City,f
+25222,rec-7705-dup-0,Groninken,Citv,f
+25223,rec-66426-dup-0,Eastu Orange,City,f
+25224,rec-68698-dup-0,Guekph,City,f
+25225,rec-68649-dup-0,Vajence,Cit7,f
+25226,rec-1503-dup-0,Ciudad de Méxixo,Cit,f
+25227,rec-221-dup-0,United Kungdom,Countrie,f
+25228,rec-721-dup-0,Budwpest,C'lty,f
+25229,rec-48334-dup-0,Lonqjumeau,Citt,f
+25230,rec-116010-dup-0,Rigewood,Dijtrict,f
+25231,rec-82790-dup-0,Veneda,City,f
+25232,rec-292-dup-0,New Jetsey,Subdivislon,f
+25233,rec-15556-dup-0,Badh,Citv,f
+25234,rec-46231-dup-0,SaindÉmilion,Citg,f
+25235,rec-481-dup-0,Hallant,Subdivizion,f
+25236,rec-55341-dup-0,Putnye,Dist4ict,f
+25237,rec-5121-dup-0,Melboume,Cidy,f
+25238,rec-12762-dup-0,Ahtens,Cit7,f
+25239,rec-15123-dup-0,Firenzed,Citv,f
+25240,rec-204-dup-0,Syriw,Country,f
+25241,rec-89187-dup-0,São Vicetne,City,f
+25242,rec-40602-dup-0,Amherjt,City,f
+25243,rec-87960-dup-0,Meicali,City,f
+25244,rec-670-dup-0,Karnadaka,Subdivision,f
+25245,rec-12047-dup-0,Nurmiäjrvi,Cidy,f
+25246,rec-115565-dup-0,Ven'lce,District,f
+25247,rec-327-dup-0,BadenWürtemberg,Subdivision,f
+25248,rec-53-dup-0,Croadia,Country,f
+25249,rec-262-dup-0,Alascka,Subdivision,f
+25250,rec-241-dup-0,Euroie,,f
+25251,rec-10971-dup-0,Burbanl<,Citi,f
+25252,rec-3834-dup-0,Derbvshire,Subdivisioj,f
+25253,rec-117103-dup-0,Boondakl,Distr:ct,f
+25254,rec-88668-dup-0,Haye5,Citv,f
+25255,rec-5184-dup-0,Sant'lago de Compostela,City,f
+25256,rec-219-dup-0,Ukrain,Country,f
+25257,rec-12021-dup-0,New Orlans,City,f
+25258,rec-7715-dup-0,Québec Ci5y,Cith,f
+25259,rec-107042-dup-0,Vivelro,Municipality,f
+25260,rec-103-dup-0,Irelanc,Country,f
+25261,rec-322-dup-0,Quél>ec,Subdiyision,f
+25262,rec-9625-dup-0,Iowa C'lty,Citi,f
+25263,rec-5130-dup-0,Trie,Citi,f
+25264,rec-7734-dup-0,Jerjey City,City,f
+25265,rec-47-dup-0,Colornbia,Countrv,f
+25266,rec-115611-dup-0,W:lliamsburg,Distrikt,f
+25267,rec-102372-dup-0,Oceah County,County,f
+25268,rec-12057-dup-0,Milwokee,City,f
+25269,rec-271-dup-0,Florica,Subdivisiin,f
+25270,rec-242-dup-0,Serbia and Montenetro,Country,t
+25271,rec-3926-dup-0,Newcasdle upon Tyne,City,f

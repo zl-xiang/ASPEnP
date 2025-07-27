@@ -1,0 +1,4101 @@
+tid,ability,local_language,name
+4502,rec-10016-dup-0,9,Warm Blanket
+4503,rec-221-dup-0,3,컬리헤어
+4504,rec-221-dup-0,6,Lockenkopf
+4505,rec-221-dup-0,8,Boccolidoro
+4506,rec-221-dup-0,12,卷发
+4507,rec-221-dup-0,7,Rizos Rebeldes
+4508,rec-221-dup-0,9,Tangling Hair
+4509,rec-221-dup-0,11,カーリーヘアー
+4510,rec-221-dup-0,1,カーリーヘアー
+4511,rec-221-dup-0,5,Mèche Rebelle
+4512,rec-221-dup-0,4,捲髮
+4513,rec-196-dup-1,5,Cruauté
+4514,rec-196-dup-1,11,ひとでなし
+4515,rec-196-dup-1,9,Merciless
+4516,rec-196-dup-1,1,ひとでなし
+4517,rec-196-dup-1,4,不仁不義
+4518,rec-196-dup-1,12,不仁不义
+4519,rec-196-dup-1,7,Ensañamiento
+4520,rec-196-dup-1,8,Spietatezza
+4521,rec-196-dup-1,3,무도한행동
+4522,rec-196-dup-1,6,Quälerei
+4523,rec-23-dup-1,12,踩影
+4524,rec-23-dup-1,4,踩影
+4525,rec-23-dup-1,5,Marque Ombre
+4526,rec-23-dup-1,3,그림자밟기
+4527,rec-23-dup-1,8,Pedinombra
+4528,rec-23-dup-1,11,かげふみ
+4529,rec-23-dup-1,6,Wegsperre
+4530,rec-23-dup-1,9,Shadow Tag
+4531,rec-23-dup-1,7,Sombra Trampa
+4532,rec-23-dup-1,1,かげふみ
+4533,rec-91-dup-0,9,Adaptability
+4534,rec-91-dup-0,11,てきおうりょく
+4535,rec-91-dup-0,4,適應力
+4536,rec-91-dup-0,1,てきおうりょく
+4537,rec-91-dup-0,6,Anpassung
+4538,rec-91-dup-0,12,适应力
+4539,rec-91-dup-0,3,적응력
+4540,rec-91-dup-0,5,Adaptabilité
+4541,rec-91-dup-0,7,Adaptable
+4542,rec-91-dup-0,8,Adattabilità
+4543,rec-221-dup-1,3,컬리헤어
+4544,rec-221-dup-1,6,Lockenkopf
+4545,rec-221-dup-1,8,Boccolidoro
+4546,rec-221-dup-1,12,卷发
+4547,rec-221-dup-1,7,Rizos Rebeldes
+4548,rec-221-dup-1,9,Tangling Hair
+4549,rec-221-dup-1,11,カーリーヘアー
+4550,rec-221-dup-1,1,カーリーヘアー
+4551,rec-221-dup-1,5,Mèche Rebelle
+4552,rec-221-dup-1,4,捲髮
+4553,rec-22-dup-1,12,威吓
+4554,rec-22-dup-1,1,いかく
+4555,rec-22-dup-1,7,Intimidación
+4556,rec-22-dup-1,9,Intimidate
+4557,rec-22-dup-1,4,威嚇
+4558,rec-22-dup-1,6,Bedroher
+4559,rec-22-dup-1,8,Prepotenza
+4560,rec-22-dup-1,11,いかく
+4561,rec-22-dup-1,3,위협
+4562,rec-22-dup-1,5,Intimidation
+4563,rec-108-dup-1,4,預知夢
+4564,rec-108-dup-1,9,Forewarn
+4565,rec-108-dup-1,1,よちむ
+4566,rec-108-dup-1,3,예지몽
+4567,rec-108-dup-1,8,Premonizione
+4568,rec-108-dup-1,7,Alerta
+4569,rec-108-dup-1,5,Prédiction
+4570,rec-108-dup-1,6,Vorwarnung
+4571,rec-108-dup-1,11,よちむ
+4572,rec-108-dup-1,12,预知梦
+4573,rec-92-dup-0,6,Wertelink
+4574,rec-92-dup-0,11,スキルリンク
+4575,rec-92-dup-0,12,连续攻击
+4576,rec-92-dup-0,9,Skill Link
+4577,rec-92-dup-0,5,Multi-Coups
+4578,rec-92-dup-0,8,Abillegame
+4579,rec-92-dup-0,4,連續攻擊
+4580,rec-92-dup-0,1,スキルリンク
+4581,rec-92-dup-0,3,스킬링크
+4582,rec-92-dup-0,7,Encadenado
+4583,rec-189-dup-0,1,はじまりのうみ
+4584,rec-189-dup-0,3,시작의바다
+4585,rec-189-dup-0,6,Urmeer
+4586,rec-189-dup-0,4,始源之海
+4587,rec-189-dup-0,11,はじまりのうみ
+4588,rec-189-dup-0,12,始源之海
+4589,rec-189-dup-0,7,Mar del Albor
+4590,rec-189-dup-0,5,Mer Primaire
+4591,rec-189-dup-0,8,Mare Primordiale
+4592,rec-189-dup-0,9,Primordial Sea
+4593,rec-227-dup-0,6,Psycho-Erzeuger
+4594,rec-227-dup-0,7,Psicogénesis
+4595,rec-227-dup-0,1,サイコメイカー
+4596,rec-227-dup-0,3,사이코메이커
+4597,rec-227-dup-0,12,精神制造者
+4598,rec-227-dup-0,4,精神製造者
+4599,rec-227-dup-0,8,Psicogenesi
+4600,rec-227-dup-0,9,Psychic Surge
+4601,rec-227-dup-0,5,Créa-Psy
+4602,rec-227-dup-0,11,サイコメイカー
+4603,rec-224-dup-1,1,ビーストブースト
+4604,rec-224-dup-1,3,비스트부스트
+4605,rec-224-dup-1,7,Ultraimpulso
+4606,rec-224-dup-1,8,Ultraboost
+4607,rec-224-dup-1,6,Bestien-Boost
+4608,rec-224-dup-1,5,Boost Chimère
+4609,rec-224-dup-1,9,Beast Boost
+4610,rec-224-dup-1,11,ビーストブースト
+4611,rec-224-dup-1,12,异兽提升
+4612,rec-224-dup-1,4,異獸提升
+4613,rec-10017-dup-0,9,Gulp
+4614,rec-198-dup-1,4,監視
+4615,rec-198-dup-1,7,Vigilante
+4616,rec-198-dup-1,8,Sorveglianza
+4617,rec-198-dup-1,3,잠복
+4618,rec-198-dup-1,1,はりこみ
+4619,rec-198-dup-1,12,蹲守
+4620,rec-198-dup-1,9,Stakeout
+4621,rec-198-dup-1,5,Filature
+4622,rec-198-dup-1,6,Beschattung
+4623,rec-198-dup-1,11,はりこみ
+4624,rec-143-dup-1,6,Giftgriff
+4625,rec-143-dup-1,3,독수
+4626,rec-143-dup-1,7,Toque Tóxico
+4627,rec-143-dup-1,1,どくしゅ
+4628,rec-143-dup-1,12,毒手
+4629,rec-143-dup-1,5,Toxitouche
+4630,rec-143-dup-1,11,どくしゅ
+4631,rec-143-dup-1,9,Poison Touch
+4632,rec-143-dup-1,4,毒手
+4633,rec-143-dup-1,8,Velentocco
+4634,rec-225-dup-1,5,Système Alpha
+4635,rec-225-dup-1,11,ＡＲシステム
+4636,rec-225-dup-1,3,AR시스템
+4637,rec-225-dup-1,6,Alpha-System
+4638,rec-225-dup-1,12,ＡＲ系统
+4639,rec-225-dup-1,1,ＡＲシステム
+4640,rec-225-dup-1,7,Sistema Alfa
+4641,rec-225-dup-1,8,Sistema Primevo
+4642,rec-225-dup-1,9,RKS System
+4643,rec-225-dup-1,4,ＡＲ系統
+4644,rec-147-dup-0,12,奇迹皮肤
+4645,rec-147-dup-0,1,ミラクルスキン
+4646,rec-147-dup-0,11,ミラクルスキン
+4647,rec-147-dup-0,3,미라클스킨
+4648,rec-147-dup-0,7,Piel Milagro
+4649,rec-147-dup-0,4,奇跡皮膚
+4650,rec-147-dup-0,5,Peau Miracle
+4651,rec-147-dup-0,6,Wunderhaut
+4652,rec-147-dup-0,9,Wonder Skin
+4653,rec-147-dup-0,8,Splendicute
+4654,rec-212-dup-1,3,부식
+4655,rec-212-dup-1,6,Korrosion
+4656,rec-212-dup-1,4,腐蝕
+4657,rec-212-dup-1,5,Corrosion
+4658,rec-212-dup-1,8,Corrosione
+4659,rec-212-dup-1,1,ふしょく
+4660,rec-212-dup-1,7,Corrosión
+4661,rec-212-dup-1,9,Corrosion
+4662,rec-212-dup-1,11,ふしょく
+4663,rec-212-dup-1,12,腐蚀
+4664,rec-2-dup-0,3,잔비
+4665,rec-2-dup-0,11,あめふらし
+4666,rec-2-dup-0,8,Piovischio
+4667,rec-2-dup-0,12,降雨
+4668,rec-2-dup-0,9,Drizzle
+4669,rec-2-dup-0,5,Crachin
+4670,rec-2-dup-0,7,Llovizna
+4671,rec-2-dup-0,1,あめふらし
+4672,rec-2-dup-0,6,Niesel
+4673,rec-2-dup-0,4,降雨
+4674,rec-108-dup-0,4,預知夢
+4675,rec-108-dup-0,9,Forewarn
+4676,rec-108-dup-0,1,よちむ
+4677,rec-108-dup-0,3,예지몽
+4678,rec-108-dup-0,8,Premonizione
+4679,rec-108-dup-0,7,Alerta
+4680,rec-108-dup-0,5,Prédiction
+4681,rec-108-dup-0,6,Vorwarnung
+4682,rec-108-dup-0,11,よちむ
+4683,rec-108-dup-0,12,预知梦
+4684,rec-95-dup-0,11,はやあし
+4685,rec-95-dup-0,7,Pies Rápidos
+4686,rec-95-dup-0,9,Quick Feet
+4687,rec-95-dup-0,8,Piedisvelti
+4688,rec-95-dup-0,5,Pied Véloce
+4689,rec-95-dup-0,1,はやあし
+4690,rec-95-dup-0,3,속보
+4691,rec-95-dup-0,12,飞毛腿
+4692,rec-95-dup-0,6,Rasanz
+4693,rec-95-dup-0,4,飛毛腿
+4694,rec-185-dup-1,5,Amour Filial
+4695,rec-185-dup-1,3,부자유친
+4696,rec-185-dup-1,4,親子愛
+4697,rec-185-dup-1,12,亲子爱
+4698,rec-185-dup-1,11,おやこあい
+4699,rec-185-dup-1,7,Amor Filial
+4700,rec-185-dup-1,9,Parental Bond
+4701,rec-185-dup-1,1,おやこあい
+4702,rec-185-dup-1,8,Amorefiliale
+4703,rec-185-dup-1,6,Familienbande
+4704,rec-209-dup-1,8,Fantasmanto
+4705,rec-209-dup-1,4,畫皮
+4706,rec-209-dup-1,7,Disfraz
+4707,rec-209-dup-1,1,ばけのかわ
+4708,rec-209-dup-1,3,탈
+4709,rec-209-dup-1,6,Kostümspuk
+4710,rec-209-dup-1,9,Disguise
+4711,rec-209-dup-1,5,Fantômasque
+4712,rec-209-dup-1,12,画皮
+4713,rec-209-dup-1,11,ばけのかわ
+4714,rec-126-dup-1,3,심술꾸러기
+4715,rec-126-dup-1,1,あまのじゃく
+4716,rec-126-dup-1,4,唱反調
+4717,rec-126-dup-1,11,あまのじゃく
+4718,rec-126-dup-1,5,Contestation
+4719,rec-126-dup-1,12,唱反调
+4720,rec-126-dup-1,6,Umkehrung
+4721,rec-126-dup-1,8,Inversione
+4722,rec-126-dup-1,7,Respondón
+4723,rec-126-dup-1,9,Contrary
+4724,rec-225-dup-0,5,Système Alpha
+4725,rec-225-dup-0,11,ＡＲシステム
+4726,rec-225-dup-0,3,AR시스템
+4727,rec-225-dup-0,6,Alpha-System
+4728,rec-225-dup-0,12,ＡＲ系统
+4729,rec-225-dup-0,1,ＡＲシステム
+4730,rec-225-dup-0,7,Sistema Alfa
+4731,rec-225-dup-0,8,Sistema Primevo
+4732,rec-225-dup-0,9,RKS System
+4733,rec-225-dup-0,4,ＡＲ系統
+4734,rec-262-dup-1,11,トランジスタ
+4735,rec-262-dup-1,1,トランジスタ
+4736,rec-262-dup-1,5,Transistor
+4737,rec-262-dup-1,4,電晶體
+4738,rec-262-dup-1,12,电晶体
+4739,rec-262-dup-1,8,Transistor
+4740,rec-262-dup-1,6,Transistor
+4741,rec-262-dup-1,3,트랜지스터
+4742,rec-262-dup-1,9,Transistor
+4743,rec-262-dup-1,7,Transistor
+4744,rec-241-dup-1,6,Würggeschoss
+4745,rec-241-dup-1,5,Dégobage
+4746,rec-241-dup-1,3,그대로꿀꺽미사일
+4747,rec-241-dup-1,4,一口飛彈
+4748,rec-241-dup-1,1,うのミサイル
+4749,rec-241-dup-1,11,うのミサイル
+4750,rec-241-dup-1,9,Gulp Missile
+4751,rec-241-dup-1,8,Inghiottimissile
+4752,rec-241-dup-1,12,一口导弹
+4753,rec-241-dup-1,7,Tragamisil
+4754,rec-73-dup-0,1,しろいけむり
+4755,rec-73-dup-0,6,Pulverrauch
+4756,rec-73-dup-0,8,Fumochiaro
+4757,rec-73-dup-0,4,白色煙霧
+4758,rec-73-dup-0,12,白色烟雾
+4759,rec-73-dup-0,11,しろいけむり
+4760,rec-73-dup-0,9,White Smoke
+4761,rec-73-dup-0,5,Écran Fumée
+4762,rec-73-dup-0,3,하얀연기
+4763,rec-73-dup-0,7,Humo Blanco
+4764,rec-10045-dup-0,9,Explode
+4765,rec-185-dup-0,5,Amour Filial
+4766,rec-185-dup-0,3,부자유친
+4767,rec-185-dup-0,4,親子愛
+4768,rec-185-dup-0,12,亲子爱
+4769,rec-185-dup-0,11,おやこあい
+4770,rec-185-dup-0,7,Amor Filial
+4771,rec-185-dup-0,9,Parental Bond
+4772,rec-185-dup-0,1,おやこあい
+4773,rec-185-dup-0,8,Amorefiliale
+4774,rec-185-dup-0,6,Familienbande
+4775,rec-173-dup-0,6,Titankiefer
+4776,rec-173-dup-0,4,強壯之顎
+4777,rec-173-dup-0,7,Mandíbula Fuerte
+4778,rec-173-dup-0,11,がんじょうあご
+4779,rec-173-dup-0,12,强壮之颚
+4780,rec-173-dup-0,9,Strong Jaw
+4781,rec-173-dup-0,1,がんじょうあご
+4782,rec-173-dup-0,8,Ferromascella
+4783,rec-173-dup-0,3,옹골찬턱
+4784,rec-173-dup-0,5,Prognathe
+4785,rec-126-dup-0,3,심술꾸러기
+4786,rec-126-dup-0,1,あまのじゃく
+4787,rec-126-dup-0,4,唱反調
+4788,rec-126-dup-0,11,あまのじゃく
+4789,rec-126-dup-0,5,Contestation
+4790,rec-126-dup-0,12,唱反调
+4791,rec-126-dup-0,6,Umkehrung
+4792,rec-126-dup-0,8,Inversione
+4793,rec-126-dup-0,7,Respondón
+4794,rec-126-dup-0,9,Contrary
+4795,rec-12-dup-1,6,Dösigkeit
+4796,rec-12-dup-1,7,Despiste
+4797,rec-12-dup-1,3,둔감
+4798,rec-12-dup-1,9,Oblivious
+4799,rec-12-dup-1,8,Indifferenza
+4800,rec-12-dup-1,4,遲鈍
+4801,rec-12-dup-1,12,迟钝
+4802,rec-12-dup-1,1,どんかん
+4803,rec-12-dup-1,5,Benêt
+4804,rec-12-dup-1,11,どんかん
+4805,rec-118-dup-0,8,Mielincetta
+4806,rec-118-dup-0,6,Honigmaul
+4807,rec-118-dup-0,7,Recogemiel
+4808,rec-118-dup-0,1,みつあつめ
+4809,rec-118-dup-0,4,採蜜
+4810,rec-118-dup-0,9,Honey Gather
+4811,rec-118-dup-0,12,采蜜
+4812,rec-118-dup-0,11,みつあつめ
+4813,rec-118-dup-0,5,Cherche Miel
+4814,rec-118-dup-0,3,꿀모으기
+4815,rec-228-dup-0,1,ミストメイカー
+4816,rec-228-dup-0,5,Créa-Brume
+4817,rec-228-dup-0,9,Misty Surge
+4818,rec-228-dup-0,7,Nebulogénesis
+4819,rec-228-dup-0,6,Nebel-Erzeuger
+4820,rec-228-dup-0,8,Nebbiogenesi
+4821,rec-228-dup-0,4,薄霧製造者
+4822,rec-228-dup-0,12,薄雾制造者
+4823,rec-228-dup-0,3,미스트메이커
+4824,rec-228-dup-0,11,ミストメイカー
+4825,rec-214-dup-1,12,女王的威严
+4826,rec-214-dup-1,4,女王的威嚴
+4827,rec-214-dup-1,8,Regalità
+4828,rec-214-dup-1,11,じょおうのいげん
+4829,rec-214-dup-1,6,Majestät
+4830,rec-214-dup-1,3,여왕의위엄
+4831,rec-214-dup-1,1,じょおうのいげん
+4832,rec-214-dup-1,9,Queenly Majesty
+4833,rec-214-dup-1,7,Regia Presencia
+4834,rec-214-dup-1,5,Prestance Royale
+4835,rec-157-dup-0,12,食草
+4836,rec-157-dup-0,9,Sap Sipper
+4837,rec-157-dup-0,4,食草
+4838,rec-157-dup-0,8,Mangiaerba
+4839,rec-157-dup-0,7,Herbívoro
+4840,rec-157-dup-0,5,Herbivore
+4841,rec-157-dup-0,6,Vegetarier
+4842,rec-157-dup-0,3,초식
+4843,rec-157-dup-0,1,そうしょく
+4844,rec-157-dup-0,11,そうしょく
+4845,rec-77-dup-1,12,蹒跚
+4846,rec-77-dup-1,4,蹣跚
+4847,rec-77-dup-1,3,갈지자걸음
+4848,rec-77-dup-1,11,ちどりあし
+4849,rec-77-dup-1,8,Intricopiedi
+4850,rec-77-dup-1,7,Tumbos
+4851,rec-77-dup-1,5,Pieds Confus
+4852,rec-77-dup-1,6,Fußangel
+4853,rec-77-dup-1,1,ちどりあし
+4854,rec-77-dup-1,9,Tangled Feet
+4855,rec-10013-dup-0,9,Deep Sleep
+4856,rec-94-dup-0,7,Poder Solar
+4857,rec-94-dup-0,3,선파워
+4858,rec-94-dup-0,12,太阳之力
+4859,rec-94-dup-0,1,サンパワー
+4860,rec-94-dup-0,5,Force Soleil
+4861,rec-94-dup-0,8,Solarpotere
+4862,rec-94-dup-0,9,Solar Power
+4863,rec-94-dup-0,4,太陽之力
+4864,rec-94-dup-0,6,Solarkraft
+4865,rec-94-dup-0,11,サンパワー
+4866,rec-59-dup-0,5,Météo
+4867,rec-59-dup-0,9,Forecast
+4868,rec-59-dup-0,1,てんきや
+4869,rec-59-dup-0,12,阴晴不定
+4870,rec-59-dup-0,7,Predicción
+4871,rec-59-dup-0,4,陰晴不定
+4872,rec-59-dup-0,3,기분파
+4873,rec-59-dup-0,6,Prognose
+4874,rec-59-dup-0,8,Previsioni
+4875,rec-59-dup-0,11,てんきや
+4876,rec-144-dup-0,6,Belebekraft
+4877,rec-144-dup-0,12,再生力
+4878,rec-144-dup-0,4,再生力
+4879,rec-144-dup-0,1,さいせいりょく
+4880,rec-144-dup-0,8,Rigenergia
+4881,rec-144-dup-0,9,Regenerator
+4882,rec-144-dup-0,7,Regeneración
+4883,rec-144-dup-0,3,재생력
+4884,rec-144-dup-0,11,さいせいりょく
+4885,rec-144-dup-0,5,Régé-Force
+4886,rec-20-dup-0,4,我行我素
+4887,rec-20-dup-0,8,Mente Locale
+4888,rec-20-dup-0,5,Tempo Perso
+4889,rec-20-dup-0,6,Tempomacher
+4890,rec-20-dup-0,12,我行我素
+4891,rec-20-dup-0,3,마이페이스
+4892,rec-20-dup-0,9,Own Tempo
+4893,rec-20-dup-0,7,Ritmo Propio
+4894,rec-20-dup-0,11,マイペース
+4895,rec-20-dup-0,1,マイペース
+4896,rec-10051-dup-0,9,Disgust
+4897,rec-39-dup-0,7,Foco Interno
+4898,rec-39-dup-0,6,Konzentrator
+4899,rec-39-dup-0,4,精神力
+4900,rec-39-dup-0,11,せいしんりょく
+4901,rec-39-dup-0,3,정신력
+4902,rec-39-dup-0,1,せいしんりょく
+4903,rec-39-dup-0,8,Forza Interiore
+4904,rec-39-dup-0,9,Inner Focus
+4905,rec-39-dup-0,12,精神力
+4906,rec-39-dup-0,5,Attention
+4907,rec-8-dup-1,9,Sand Veil
+4908,rec-8-dup-1,7,Velo Arena
+4909,rec-8-dup-1,8,Sabbiavelo
+4910,rec-8-dup-1,6,Sandschleier
+4911,rec-8-dup-1,1,すながくれ
+4912,rec-8-dup-1,5,Voile Sable
+4913,rec-8-dup-1,12,沙隐
+4914,rec-8-dup-1,4,沙隱
+4915,rec-8-dup-1,11,すながくれ
+4916,rec-8-dup-1,3,모래숨기
+4917,rec-209-dup-0,8,Fantasmanto
+4918,rec-209-dup-0,4,畫皮
+4919,rec-209-dup-0,7,Disfraz
+4920,rec-209-dup-0,1,ばけのかわ
+4921,rec-209-dup-0,3,탈
+4922,rec-209-dup-0,6,Kostümspuk
+4923,rec-209-dup-0,9,Disguise
+4924,rec-209-dup-0,5,Fantômasque
+4925,rec-209-dup-0,12,画皮
+4926,rec-209-dup-0,11,ばけのかわ
+4927,rec-35-dup-0,3,발광
+4928,rec-35-dup-0,8,Risplendi
+4929,rec-35-dup-0,11,はっこう
+4930,rec-35-dup-0,12,发光
+4931,rec-35-dup-0,5,Lumiattirance
+4932,rec-35-dup-0,9,Illuminate
+4933,rec-35-dup-0,6,Erleuchtung
+4934,rec-35-dup-0,4,發光
+4935,rec-35-dup-0,7,Iluminación
+4936,rec-35-dup-0,1,はっこう
+4937,rec-240-dup-1,6,Spiegelrüstung
+4938,rec-240-dup-1,12,镜甲
+4939,rec-240-dup-1,7,Coraza Reflejo
+4940,rec-240-dup-1,5,Armure Miroir
+4941,rec-240-dup-1,8,Blindospecchio
+4942,rec-240-dup-1,1,ミラーアーマー
+4943,rec-240-dup-1,11,ミラーアーマー
+4944,rec-240-dup-1,3,미러아머
+4945,rec-240-dup-1,9,Mirror Armor
+4946,rec-240-dup-1,4,鏡甲
+4947,rec-123-dup-1,8,Sogniamari
+4948,rec-123-dup-1,11,ナイトメア
+4949,rec-123-dup-1,4,夢魘
+4950,rec-123-dup-1,1,ナイトメア
+4951,rec-123-dup-1,3,나이트메어
+4952,rec-123-dup-1,12,梦魇
+4953,rec-123-dup-1,6,Alptraum
+4954,rec-123-dup-1,5,Mauvais Rêve
+4955,rec-123-dup-1,9,Bad Dreams
+4956,rec-123-dup-1,7,Mal Sueño
+4957,rec-10046-dup-0,9,Omnipotent
+4958,rec-10022-dup-0,9,Life Force
+4959,rec-5-dup-0,5,Fermeté
+4960,rec-5-dup-0,12,结实
+4961,rec-5-dup-0,11,がんじょう
+4962,rec-5-dup-0,3,옹골참
+4963,rec-5-dup-0,7,Robustez
+4964,rec-5-dup-0,9,Sturdy
+4965,rec-5-dup-0,4,結實
+4966,rec-5-dup-0,6,Robustheit
+4967,rec-5-dup-0,8,Vigore
+4968,rec-5-dup-0,1,がんじょう
+4969,rec-144-dup-1,6,Belebekraft
+4970,rec-144-dup-1,12,再生力
+4971,rec-144-dup-1,4,再生力
+4972,rec-144-dup-1,1,さいせいりょく
+4973,rec-144-dup-1,8,Rigenergia
+4974,rec-144-dup-1,9,Regenerator
+4975,rec-144-dup-1,7,Regeneración
+4976,rec-144-dup-1,3,재생력
+4977,rec-144-dup-1,11,さいせいりょく
+4978,rec-144-dup-1,5,Régé-Force
+4979,rec-31-dup-0,9,Lightning Rod
+4980,rec-31-dup-0,12,避雷针
+4981,rec-31-dup-0,8,Parafulmine
+4982,rec-31-dup-0,7,Pararrayos
+4983,rec-31-dup-0,4,避雷針
+4984,rec-31-dup-0,5,Paratonnerre
+4985,rec-31-dup-0,11,ひらいしん
+4986,rec-31-dup-0,1,ひらいしん
+4987,rec-31-dup-0,6,Blitzfänger
+4988,rec-31-dup-0,3,피뢰침
+4989,rec-231-dup-0,9,Shadow Shield
+4990,rec-231-dup-0,6,Phantomschutz
+4991,rec-231-dup-0,1,ファントムガード
+4992,rec-231-dup-0,12,幻影防守
+4993,rec-231-dup-0,11,ファントムガード
+4994,rec-231-dup-0,8,Spettroguardia
+4995,rec-231-dup-0,5,Spectro-Bouclier
+4996,rec-231-dup-0,3,스펙터가드
+4997,rec-231-dup-0,4,幻影防守
+4998,rec-231-dup-0,7,Guardia Espectro
+4999,rec-212-dup-0,3,부식
+5000,rec-212-dup-0,6,Korrosion
+5001,rec-212-dup-0,4,腐蝕
+5002,rec-212-dup-0,5,Corrosion
+5003,rec-212-dup-0,8,Corrosione
+5004,rec-212-dup-0,1,ふしょく
+5005,rec-212-dup-0,7,Corrosión
+5006,rec-212-dup-0,9,Corrosion
+5007,rec-212-dup-0,11,ふしょく
+5008,rec-212-dup-0,12,腐蚀
+5009,rec-10011-dup-1,9,Tenacity
+5010,rec-240-dup-0,6,Spiegelrüstung
+5011,rec-240-dup-0,12,镜甲
+5012,rec-240-dup-0,7,Coraza Reflejo
+5013,rec-240-dup-0,5,Armure Miroir
+5014,rec-240-dup-0,8,Blindospecchio
+5015,rec-240-dup-0,1,ミラーアーマー
+5016,rec-240-dup-0,11,ミラーアーマー
+5017,rec-240-dup-0,3,미러아머
+5018,rec-240-dup-0,9,Mirror Armor
+5019,rec-240-dup-0,4,鏡甲
+5020,rec-243-dup-1,7,Combustible
+5021,rec-243-dup-1,4,蒸汽機
+5022,rec-243-dup-1,5,Turbine
+5023,rec-243-dup-1,8,Vapormacchina
+5024,rec-243-dup-1,11,じょうききかん
+5025,rec-243-dup-1,1,じょうききかん
+5026,rec-243-dup-1,3,증기기관
+5027,rec-243-dup-1,12,蒸汽机
+5028,rec-243-dup-1,9,Steam Engine
+5029,rec-243-dup-1,6,Dampfantrieb
+5030,rec-129-dup-0,6,Schwächling
+5031,rec-129-dup-0,8,Sconforto
+5032,rec-129-dup-0,1,よわき
+5033,rec-129-dup-0,11,よわき
+5034,rec-129-dup-0,5,Défaitiste
+5035,rec-129-dup-0,3,무기력
+5036,rec-129-dup-0,9,Defeatist
+5037,rec-129-dup-0,12,软弱
+5038,rec-129-dup-0,4,軟弱
+5039,rec-129-dup-0,7,Flaqueza
+5040,rec-186-dup-0,12,暗黑气场
+5041,rec-186-dup-0,11,ダークオーラ
+5042,rec-186-dup-0,1,ダークオーラ
+5043,rec-186-dup-0,6,Dunkelaura
+5044,rec-186-dup-0,3,다크오라
+5045,rec-186-dup-0,8,Auratetra
+5046,rec-186-dup-0,7,Aura Oscura
+5047,rec-186-dup-0,4,暗黑氣場
+5048,rec-186-dup-0,5,Aura Ténébreuse
+5049,rec-186-dup-0,9,Dark Aura
+5050,rec-10031-dup-0,9,Vanguard
+5051,rec-10022-dup-1,9,Life Force
+5052,rec-60-dup-0,6,Klebekörper
+5053,rec-60-dup-0,8,Antifurto
+5054,rec-60-dup-0,9,Sticky Hold
+5055,rec-60-dup-0,7,Viscosidad
+5056,rec-60-dup-0,11,ねんちゃく
+5057,rec-60-dup-0,12,黏着
+5058,rec-60-dup-0,3,점착
+5059,rec-60-dup-0,5,Glu
+5060,rec-60-dup-0,4,黏著
+5061,rec-60-dup-0,1,ねんちゃく
+5062,rec-138-dup-0,11,ねつぼうそう
+5063,rec-138-dup-0,3,열폭주
+5064,rec-138-dup-0,7,Ímpetu Ardiente
+5065,rec-138-dup-0,12,受热激升
+5066,rec-138-dup-0,8,Bruciaimpeto
+5067,rec-138-dup-0,6,Hitzewahn
+5068,rec-138-dup-0,9,Flare Boost
+5069,rec-138-dup-0,1,ねつぼうそう
+5070,rec-138-dup-0,5,Rage Brûlure
+5071,rec-138-dup-0,4,受熱激升
+5072,rec-190-dup-0,7,Tierra del Ocaso
+5073,rec-190-dup-0,5,Terre Finale
+5074,rec-190-dup-0,12,终结之地
+5075,rec-190-dup-0,8,Terra Estrema
+5076,rec-190-dup-0,1,おわりのだいち
+5077,rec-190-dup-0,6,Endland
+5078,rec-190-dup-0,9,Desolate Land
+5079,rec-190-dup-0,3,끝의대지
+5080,rec-190-dup-0,11,おわりのだいち
+5081,rec-190-dup-0,4,終結之地
+5082,rec-10003-dup-0,9,Skater
+5083,rec-52-dup-0,7,Corte Fuerte
+5084,rec-52-dup-0,8,Ipertaglio
+5085,rec-52-dup-0,4,怪力鉗
+5086,rec-52-dup-0,5,Hyper Cutter
+5087,rec-52-dup-0,11,かいりきバサミ
+5088,rec-52-dup-0,1,かいりきバサミ
+5089,rec-52-dup-0,9,Hyper Cutter
+5090,rec-52-dup-0,12,怪力钳
+5091,rec-52-dup-0,3,괴력집게
+5092,rec-52-dup-0,6,Scherenmacht
+5093,rec-253-dup-1,12,灭亡之躯
+5094,rec-253-dup-1,4,滅亡之軀
+5095,rec-253-dup-1,8,Ultimotocco
+5096,rec-253-dup-1,6,Unheilskörper
+5097,rec-253-dup-1,11,ほろびのボディ
+5098,rec-253-dup-1,5,Corps Condamné
+5099,rec-253-dup-1,9,Perish Body
+5100,rec-253-dup-1,7,Cuerpo Mortal
+5101,rec-253-dup-1,3,멸망의바디
+5102,rec-253-dup-1,1,ほろびのボディ
+5103,rec-10053-dup-0,9,Climber
+5104,rec-147-dup-1,12,奇迹皮肤
+5105,rec-147-dup-1,1,ミラクルスキン
+5106,rec-147-dup-1,11,ミラクルスキン
+5107,rec-147-dup-1,3,미라클스킨
+5108,rec-147-dup-1,7,Piel Milagro
+5109,rec-147-dup-1,4,奇跡皮膚
+5110,rec-147-dup-1,5,Peau Miracle
+5111,rec-147-dup-1,6,Wunderhaut
+5112,rec-147-dup-1,9,Wonder Skin
+5113,rec-147-dup-1,8,Splendicute
+5114,rec-123-dup-0,8,Sogniamari
+5115,rec-123-dup-0,11,ナイトメア
+5116,rec-123-dup-0,4,夢魘
+5117,rec-123-dup-0,1,ナイトメア
+5118,rec-123-dup-0,3,나이트메어
+5119,rec-123-dup-0,12,梦魇
+5120,rec-123-dup-0,6,Alptraum
+5121,rec-123-dup-0,5,Mauvais Rêve
+5122,rec-123-dup-0,9,Bad Dreams
+5123,rec-123-dup-0,7,Mal Sueño
+5124,rec-30-dup-0,5,Médic Nature
+5125,rec-30-dup-0,4,自然回復
+5126,rec-30-dup-0,6,Innere Kraft
+5127,rec-30-dup-0,11,しぜんかいふく
+5128,rec-30-dup-0,7,Cura Natural
+5129,rec-30-dup-0,3,자연회복
+5130,rec-30-dup-0,8,Alternacura
+5131,rec-30-dup-0,9,Natural Cure
+5132,rec-30-dup-0,12,自然回复
+5133,rec-30-dup-0,1,しぜんかいふく
+5134,rec-10025-dup-0,9,Melee
+5135,rec-15-dup-0,8,Insonnia
+5136,rec-15-dup-0,6,Insomnia
+5137,rec-15-dup-0,7,Insomnio
+5138,rec-15-dup-0,9,Insomnia
+5139,rec-15-dup-0,1,ふみん
+5140,rec-15-dup-0,11,ふみん
+5141,rec-15-dup-0,3,불면
+5142,rec-15-dup-0,5,Insomnia
+5143,rec-15-dup-0,4,不眠
+5144,rec-15-dup-0,12,不眠
+5145,rec-23-dup-0,12,踩影
+5146,rec-23-dup-0,4,踩影
+5147,rec-23-dup-0,5,Marque Ombre
+5148,rec-23-dup-0,3,그림자밟기
+5149,rec-23-dup-0,8,Pedinombra
+5150,rec-23-dup-0,11,かげふみ
+5151,rec-23-dup-0,6,Wegsperre
+5152,rec-23-dup-0,9,Shadow Tag
+5153,rec-23-dup-0,7,Sombra Trampa
+5154,rec-23-dup-0,1,かげふみ
+5155,rec-262-dup-0,11,トランジスタ
+5156,rec-262-dup-0,1,トランジスタ
+5157,rec-262-dup-0,5,Transistor
+5158,rec-262-dup-0,4,電晶體
+5159,rec-262-dup-0,12,电晶体
+5160,rec-262-dup-0,8,Transistor
+5161,rec-262-dup-0,6,Transistor
+5162,rec-262-dup-0,3,트랜지스터
+5163,rec-262-dup-0,9,Transistor
+5164,rec-262-dup-0,7,Transistor
+5165,rec-10046-dup-1,9,Omnipotent
+5166,rec-124-dup-0,11,わるいてぐせ
+5167,rec-124-dup-0,6,Langfinger
+5168,rec-124-dup-0,1,わるいてぐせ
+5169,rec-124-dup-0,9,Pickpocket
+5170,rec-124-dup-0,5,Pickpocket
+5171,rec-124-dup-0,7,Hurto
+5172,rec-124-dup-0,12,顺手牵羊
+5173,rec-124-dup-0,8,Arraffalesto
+5174,rec-124-dup-0,3,나쁜손버릇
+5175,rec-124-dup-0,4,順手牽羊
+5176,rec-132-dup-0,1,フレンドガード
+5177,rec-132-dup-0,11,フレンドガード
+5178,rec-132-dup-0,4,友情防守
+5179,rec-132-dup-0,8,Amicoscudo
+5180,rec-132-dup-0,3,프렌드가드
+5181,rec-132-dup-0,6,Freundeshut
+5182,rec-132-dup-0,5,Garde-Ami
+5183,rec-132-dup-0,12,友情防守
+5184,rec-132-dup-0,7,Compiescolta
+5185,rec-132-dup-0,9,Friend Guard
+5186,rec-77-dup-0,12,蹒跚
+5187,rec-77-dup-0,4,蹣跚
+5188,rec-77-dup-0,3,갈지자걸음
+5189,rec-77-dup-0,11,ちどりあし
+5190,rec-77-dup-0,8,Intricopiedi
+5191,rec-77-dup-0,7,Tumbos
+5192,rec-77-dup-0,5,Pieds Confus
+5193,rec-77-dup-0,6,Fußangel
+5194,rec-77-dup-0,1,ちどりあし
+5195,rec-77-dup-0,9,Tangled Feet
+5196,rec-224-dup-0,1,ビーストブースト
+5197,rec-224-dup-0,3,비스트부스트
+5198,rec-224-dup-0,7,Ultraimpulso
+5199,rec-224-dup-0,8,Ultraboost
+5200,rec-224-dup-0,6,Bestien-Boost
+5201,rec-224-dup-0,5,Boost Chimère
+5202,rec-224-dup-0,9,Beast Boost
+5203,rec-224-dup-0,11,ビーストブースト
+5204,rec-224-dup-0,12,异兽提升
+5205,rec-224-dup-0,4,異獸提升
+5206,rec-10021-dup-0,9,Medic
+5207,rec-10040-dup-1,9,Interference
+5208,rec-101-dup-0,9,Technician
+5209,rec-101-dup-0,3,테크니션
+5210,rec-101-dup-0,8,Tecnico
+5211,rec-101-dup-0,5,Technicien
+5212,rec-101-dup-0,11,テクニシャン
+5213,rec-101-dup-0,1,テクニシャン
+5214,rec-101-dup-0,4,技術高手
+5215,rec-101-dup-0,6,Techniker
+5216,rec-101-dup-0,7,Experto
+5217,rec-101-dup-0,12,技术高手
+5218,rec-239-dup-0,1,スクリューおびれ
+5219,rec-239-dup-0,6,Schraubflosse
+5220,rec-239-dup-0,5,Propulseur
+5221,rec-239-dup-0,11,スクリューおびれ
+5222,rec-239-dup-0,9,Propeller Tail
+5223,rec-239-dup-0,4,螺旋尾鰭
+5224,rec-239-dup-0,12,螺旋尾鳍
+5225,rec-239-dup-0,8,Elicopinna
+5226,rec-239-dup-0,3,스크루지느러미
+5227,rec-239-dup-0,7,Hélice Caudal
+5228,rec-198-dup-0,4,監視
+5229,rec-198-dup-0,7,Vigilante
+5230,rec-198-dup-0,8,Sorveglianza
+5231,rec-198-dup-0,3,잠복
+5232,rec-198-dup-0,1,はりこみ
+5233,rec-198-dup-0,12,蹲守
+5234,rec-198-dup-0,9,Stakeout
+5235,rec-198-dup-0,5,Filature
+5236,rec-198-dup-0,6,Beschattung
+5237,rec-198-dup-0,11,はりこみ
+5238,rec-114-dup-0,5,Lavabo
+5239,rec-114-dup-0,11,よびみず
+5240,rec-114-dup-0,6,Sturmsog
+5241,rec-114-dup-0,1,よびみず
+5242,rec-114-dup-0,4,引水
+5243,rec-114-dup-0,7,Colector
+5244,rec-114-dup-0,3,마중물
+5245,rec-114-dup-0,12,引水
+5246,rec-114-dup-0,9,Storm Drain
+5247,rec-114-dup-0,8,Acquascolo
+5248,rec-10019-dup-0,9,Sandpit
+5249,rec-117-dup-1,4,降雪
+5250,rec-117-dup-1,11,ゆきふらし
+5251,rec-117-dup-1,6,Hagelalarm
+5252,rec-117-dup-1,1,ゆきふらし
+5253,rec-117-dup-1,12,降雪
+5254,rec-117-dup-1,3,눈퍼뜨리기
+5255,rec-117-dup-1,8,Scendineve
+5256,rec-117-dup-1,7,Nevada
+5257,rec-117-dup-1,5,Alerte Neige
+5258,rec-117-dup-1,9,Snow Warning
+5259,rec-174-dup-0,4,冰凍皮膚
+5260,rec-174-dup-0,8,Pellegelo
+5261,rec-174-dup-0,3,프리즈스킨
+5262,rec-174-dup-0,7,Piel Helada
+5263,rec-174-dup-0,6,Frostschicht
+5264,rec-174-dup-0,11,フリーズスキン
+5265,rec-174-dup-0,1,フリーズスキン
+5266,rec-174-dup-0,5,Peau Gelée
+5267,rec-174-dup-0,12,冰冻皮肤
+5268,rec-174-dup-0,9,Refrigerate
+5269,rec-22-dup-0,12,威吓
+5270,rec-22-dup-0,1,いかく
+5271,rec-22-dup-0,7,Intimidación
+5272,rec-22-dup-0,9,Intimidate
+5273,rec-22-dup-0,4,威嚇
+5274,rec-22-dup-0,6,Bedroher
+5275,rec-22-dup-0,8,Prepotenza
+5276,rec-22-dup-0,11,いかく
+5277,rec-22-dup-0,3,위협
+5278,rec-22-dup-0,5,Intimidation
+5279,rec-59-dup-1,5,Météo
+5280,rec-59-dup-1,9,Forecast
+5281,rec-59-dup-1,1,てんきや
+5282,rec-59-dup-1,12,阴晴不定
+5283,rec-59-dup-1,7,Predicción
+5284,rec-59-dup-1,4,陰晴不定
+5285,rec-59-dup-1,3,기분파
+5286,rec-59-dup-1,6,Prognose
+5287,rec-59-dup-1,8,Previsioni
+5288,rec-59-dup-1,11,てんきや
+5289,rec-36-dup-1,12,复制
+5290,rec-36-dup-1,1,トレース
+5291,rec-36-dup-1,3,트레이스
+5292,rec-36-dup-1,7,Rastro
+5293,rec-36-dup-1,9,Trace
+5294,rec-36-dup-1,8,Traccia
+5295,rec-36-dup-1,6,Erfassen
+5296,rec-36-dup-1,11,トレース
+5297,rec-36-dup-1,4,複製
+5298,rec-36-dup-1,5,Calque
+5299,rec-207-dup-0,11,サーフテール
+5300,rec-207-dup-0,12,冲浪之尾
+5301,rec-207-dup-0,7,Cola Surf
+5302,rec-207-dup-0,8,Codasurf
+5303,rec-207-dup-0,3,서핑테일
+5304,rec-207-dup-0,6,Surf-Schweif
+5305,rec-207-dup-0,5,Surf Caudal
+5306,rec-207-dup-0,9,Surge Surfer
+5307,rec-207-dup-0,4,衝浪之尾
+5308,rec-207-dup-0,1,サーフテール
+5309,rec-96-dup-0,3,노말스킨
+5310,rec-96-dup-0,11,ノーマルスキン
+5311,rec-96-dup-0,5,Normalise
+5312,rec-96-dup-0,1,ノーマルスキン
+5313,rec-96-dup-0,6,Regulierung
+5314,rec-96-dup-0,7,Normalidad
+5315,rec-96-dup-0,8,Normalità
+5316,rec-96-dup-0,9,Normalize
+5317,rec-96-dup-0,12,一般皮肤
+5318,rec-96-dup-0,4,一般皮膚
+5319,rec-63-dup-0,1,ふしぎなうろこ
+5320,rec-63-dup-0,6,Notschutz
+5321,rec-63-dup-0,7,Escama Especial
+5322,rec-63-dup-0,5,Écaille Spéciale
+5323,rec-63-dup-0,4,神奇鱗片
+5324,rec-63-dup-0,8,Pelledura
+5325,rec-63-dup-0,11,ふしぎなうろこ
+5326,rec-63-dup-0,9,Marvel Scale
+5327,rec-63-dup-0,3,이상한비늘
+5328,rec-63-dup-0,12,神奇鳞片
+5329,rec-253-dup-0,12,灭亡之躯
+5330,rec-253-dup-0,4,滅亡之軀
+5331,rec-253-dup-0,8,Ultimotocco
+5332,rec-253-dup-0,6,Unheilskörper
+5333,rec-253-dup-0,11,ほろびのボディ
+5334,rec-253-dup-0,5,Corps Condamné
+5335,rec-253-dup-0,9,Perish Body
+5336,rec-253-dup-0,7,Cuerpo Mortal
+5337,rec-253-dup-0,3,멸망의바디
+5338,rec-253-dup-0,1,ほろびのボディ
+5339,rec-113-dup-0,4,膽量
+5340,rec-113-dup-0,11,きもったま
+5341,rec-113-dup-0,12,胆量
+5342,rec-113-dup-0,7,Intrépido
+5343,rec-113-dup-0,3,배짱
+5344,rec-113-dup-0,1,きもったま
+5345,rec-113-dup-0,8,Nervisaldi
+5346,rec-113-dup-0,9,Scrappy
+5347,rec-113-dup-0,5,Querelleur
+5348,rec-113-dup-0,6,Rauflust
+5349,rec-163-dup-1,5,Turbo Brasier
+5350,rec-163-dup-1,3,터보블레이즈
+5351,rec-163-dup-1,7,Turbollama
+5352,rec-163-dup-1,4,渦輪火焰
+5353,rec-163-dup-1,8,Piroturbina
+5354,rec-163-dup-1,6,Turbobrand
+5355,rec-163-dup-1,12,涡轮火焰
+5356,rec-163-dup-1,1,ターボブレイズ
+5357,rec-163-dup-1,11,ターボブレイズ
+5358,rec-163-dup-1,9,Turboblaze
+5359,rec-229-dup-1,5,Créa-Herbe
+5360,rec-229-dup-1,3,그래스메이커
+5361,rec-229-dup-1,11,グラスメイカー
+5362,rec-229-dup-1,7,Herbogénesis
+5363,rec-229-dup-1,6,Gras-Erzeuger
+5364,rec-229-dup-1,8,Erbogenesi
+5365,rec-229-dup-1,12,青草制造者
+5366,rec-229-dup-1,4,青草製造者
+5367,rec-229-dup-1,1,グラスメイカー
+5368,rec-229-dup-1,9,Grassy Surge
+5369,rec-69-dup-0,4,堅硬腦袋
+5370,rec-69-dup-0,6,Steinhaupt
+5371,rec-69-dup-0,11,いしあたま
+5372,rec-69-dup-0,1,いしあたま
+5373,rec-69-dup-0,8,Testadura
+5374,rec-69-dup-0,12,坚硬脑袋
+5375,rec-69-dup-0,7,Cabeza Roca
+5376,rec-69-dup-0,9,Rock Head
+5377,rec-69-dup-0,3,돌머리
+5378,rec-69-dup-0,5,Tête de Roc
+5379,rec-143-dup-0,6,Giftgriff
+5380,rec-143-dup-0,3,독수
+5381,rec-143-dup-0,7,Toque Tóxico
+5382,rec-143-dup-0,1,どくしゅ
+5383,rec-143-dup-0,12,毒手
+5384,rec-143-dup-0,5,Toxitouche
+5385,rec-143-dup-0,11,どくしゅ
+5386,rec-143-dup-0,9,Poison Touch
+5387,rec-143-dup-0,4,毒手
+5388,rec-143-dup-0,8,Velentocco
+5389,rec-157-dup-1,12,食草
+5390,rec-157-dup-1,9,Sap Sipper
+5391,rec-157-dup-1,4,食草
+5392,rec-157-dup-1,8,Mangiaerba
+5393,rec-157-dup-1,7,Herbívoro
+5394,rec-157-dup-1,5,Herbivore
+5395,rec-157-dup-1,6,Vegetarier
+5396,rec-157-dup-1,3,초식
+5397,rec-157-dup-1,1,そうしょく
+5398,rec-157-dup-1,11,そうしょく
+5399,rec-81-dup-1,9,Snow Cloak
+5400,rec-81-dup-1,7,Manto Níveo
+5401,rec-81-dup-1,11,ゆきがくれ
+5402,rec-81-dup-1,12,雪隐
+5403,rec-81-dup-1,3,눈숨기
+5404,rec-81-dup-1,4,雪隱
+5405,rec-81-dup-1,8,Mantelneve
+5406,rec-81-dup-1,1,ゆきがくれ
+5407,rec-81-dup-1,6,Schneemantel
+5408,rec-81-dup-1,5,Rideau Neige
+5409,rec-66-dup-0,7,Mar Llamas
+5410,rec-66-dup-0,9,Blaze
+5411,rec-66-dup-0,3,맹화
+5412,rec-66-dup-0,5,Brasier
+5413,rec-66-dup-0,6,Großbrand
+5414,rec-66-dup-0,12,猛火
+5415,rec-66-dup-0,11,もうか
+5416,rec-66-dup-0,1,もうか
+5417,rec-66-dup-0,8,Aiutofuoco
+5418,rec-66-dup-0,4,猛火
+5419,rec-234-dup-1,9,Intrepid Sword
+5420,rec-234-dup-1,5,Lame Indomptable
+5421,rec-234-dup-1,7,Espada Indómita
+5422,rec-234-dup-1,12,不挠之剑
+5423,rec-234-dup-1,1,ふとうのけん
+5424,rec-234-dup-1,6,Kühnes Schwert
+5425,rec-234-dup-1,11,ふとうのけん
+5426,rec-234-dup-1,8,Spada Indomita
+5427,rec-234-dup-1,4,不撓之劍
+5428,rec-234-dup-1,3,불요의검
+5429,rec-114-dup-1,5,Lavabo
+5430,rec-114-dup-1,11,よびみず
+5431,rec-114-dup-1,6,Sturmsog
+5432,rec-114-dup-1,1,よびみず
+5433,rec-114-dup-1,4,引水
+5434,rec-114-dup-1,7,Colector
+5435,rec-114-dup-1,3,마중물
+5436,rec-114-dup-1,12,引水
+5437,rec-114-dup-1,9,Storm Drain
+5438,rec-114-dup-1,8,Acquascolo
+5439,rec-10005-dup-0,9,Perception
+5440,rec-10018-dup-1,9,Herbivore
+5441,rec-50-dup-0,3,도주
+5442,rec-50-dup-0,5,Fuite
+5443,rec-50-dup-0,1,にげあし
+5444,rec-50-dup-0,9,Run Away
+5445,rec-50-dup-0,8,Fugafacile
+5446,rec-50-dup-0,4,逃跑
+5447,rec-50-dup-0,12,逃跑
+5448,rec-50-dup-0,7,Fuga
+5449,rec-50-dup-0,11,にげあし
+5450,rec-50-dup-0,6,Angsthase
+5451,rec-81-dup-0,9,Snow Cloak
+5452,rec-81-dup-0,7,Manto Níveo
+5453,rec-81-dup-0,11,ゆきがくれ
+5454,rec-81-dup-0,12,雪隐
+5455,rec-81-dup-0,3,눈숨기
+5456,rec-81-dup-0,4,雪隱
+5457,rec-81-dup-0,8,Mantelneve
+5458,rec-81-dup-0,1,ゆきがくれ
+5459,rec-81-dup-0,6,Schneemantel
+5460,rec-81-dup-0,5,Rideau Neige
+5461,rec-10054-dup-0,9,Flame Boost
+5462,rec-16-dup-0,9,Color Change
+5463,rec-16-dup-0,7,Cambio Color
+5464,rec-16-dup-0,8,Cambiacolore
+5465,rec-16-dup-0,3,변색
+5466,rec-16-dup-0,4,變色
+5467,rec-16-dup-0,6,Farbwechsel
+5468,rec-16-dup-0,12,变色
+5469,rec-16-dup-0,1,へんしょく
+5470,rec-16-dup-0,11,へんしょく
+5471,rec-16-dup-0,5,Homochromie
+5472,rec-36-dup-0,12,复制
+5473,rec-36-dup-0,1,トレース
+5474,rec-36-dup-0,3,트레이스
+5475,rec-36-dup-0,7,Rastro
+5476,rec-36-dup-0,9,Trace
+5477,rec-36-dup-0,8,Traccia
+5478,rec-36-dup-0,6,Erfassen
+5479,rec-36-dup-0,11,トレース
+5480,rec-36-dup-0,4,複製
+5481,rec-36-dup-0,5,Calque
+5482,rec-45-dup-0,9,Sand Stream
+5483,rec-45-dup-0,12,扬沙
+5484,rec-45-dup-0,8,Sabbiafiume
+5485,rec-45-dup-0,6,Sandsturm
+5486,rec-45-dup-0,3,모래날림
+5487,rec-45-dup-0,11,すなおこし
+5488,rec-45-dup-0,5,Sable Volant
+5489,rec-45-dup-0,4,揚沙
+5490,rec-45-dup-0,1,すなおこし
+5491,rec-45-dup-0,7,Chorro Arena
+5492,rec-10058-dup-0,9,Shackle
+5493,rec-10026-dup-0,9,Sponge
+5494,rec-100-dup-0,3,시간벌기
+5495,rec-100-dup-0,6,Zeitspiel
+5496,rec-100-dup-0,8,Rallentatore
+5497,rec-100-dup-0,4,慢出
+5498,rec-100-dup-0,9,Stall
+5499,rec-100-dup-0,11,あとだし
+5500,rec-100-dup-0,1,あとだし
+5501,rec-100-dup-0,7,Rezagado
+5502,rec-100-dup-0,5,Frein
+5503,rec-100-dup-0,12,慢出
+5504,rec-250-dup-0,7,Mimetismo
+5505,rec-250-dup-0,9,Mimicry
+5506,rec-250-dup-0,12,拟态
+5507,rec-250-dup-0,6,Mimese
+5508,rec-250-dup-0,1,ぎたい
+5509,rec-250-dup-0,11,ぎたい
+5510,rec-250-dup-0,8,Mimetismo
+5511,rec-250-dup-0,3,의태
+5512,rec-250-dup-0,5,Mimétisme
+5513,rec-250-dup-0,4,擬態
+5514,rec-173-dup-1,6,Titankiefer
+5515,rec-173-dup-1,4,強壯之顎
+5516,rec-173-dup-1,7,Mandíbula Fuerte
+5517,rec-173-dup-1,11,がんじょうあご
+5518,rec-173-dup-1,12,强壮之颚
+5519,rec-173-dup-1,9,Strong Jaw
+5520,rec-173-dup-1,1,がんじょうあご
+5521,rec-173-dup-1,8,Ferromascella
+5522,rec-173-dup-1,3,옹골찬턱
+5523,rec-173-dup-1,5,Prognathe
+5524,rec-261-dup-0,8,Stranofarmaco
+5525,rec-261-dup-0,12,怪药
+5526,rec-261-dup-0,4,怪藥
+5527,rec-261-dup-0,6,Kuriose Arznei
+5528,rec-261-dup-0,1,きみょうなくすり
+5529,rec-261-dup-0,9,Curious Medicine
+5530,rec-261-dup-0,11,きみょうなくすり
+5531,rec-261-dup-0,3,기묘한약
+5532,rec-261-dup-0,5,Breuvage Suspect
+5533,rec-261-dup-0,7,Medicina Extraña
+5534,rec-214-dup-0,12,女王的威严
+5535,rec-214-dup-0,4,女王的威嚴
+5536,rec-214-dup-0,8,Regalità
+5537,rec-214-dup-0,11,じょおうのいげん
+5538,rec-214-dup-0,6,Majestät
+5539,rec-214-dup-0,3,여왕의위엄
+5540,rec-214-dup-0,1,じょおうのいげん
+5541,rec-214-dup-0,9,Queenly Majesty
+5542,rec-214-dup-0,7,Regia Presencia
+5543,rec-214-dup-0,5,Prestance Royale
+5544,rec-10040-dup-0,9,Interference
+5545,rec-9-dup-0,7,Elec. Estática
+5546,rec-9-dup-0,11,せいでんき
+5547,rec-9-dup-0,12,静电
+5548,rec-9-dup-0,3,정전기
+5549,rec-9-dup-0,1,せいでんき
+5550,rec-9-dup-0,5,Statik
+5551,rec-9-dup-0,8,Statico
+5552,rec-9-dup-0,9,Static
+5553,rec-9-dup-0,4,靜電
+5554,rec-9-dup-0,6,Statik
+5555,rec-243-dup-0,7,Combustible
+5556,rec-243-dup-0,4,蒸汽機
+5557,rec-243-dup-0,5,Turbine
+5558,rec-243-dup-0,8,Vapormacchina
+5559,rec-243-dup-0,11,じょうききかん
+5560,rec-243-dup-0,1,じょうききかん
+5561,rec-243-dup-0,3,증기기관
+5562,rec-243-dup-0,12,蒸汽机
+5563,rec-243-dup-0,9,Steam Engine
+5564,rec-243-dup-0,6,Dampfantrieb
+5565,rec-117-dup-0,4,降雪
+5566,rec-117-dup-0,11,ゆきふらし
+5567,rec-117-dup-0,6,Hagelalarm
+5568,rec-117-dup-0,1,ゆきふらし
+5569,rec-117-dup-0,12,降雪
+5570,rec-117-dup-0,3,눈퍼뜨리기
+5571,rec-117-dup-0,8,Scendineve
+5572,rec-117-dup-0,7,Nevada
+5573,rec-117-dup-0,5,Alerte Neige
+5574,rec-117-dup-0,9,Snow Warning
+5575,rec-161-dup-1,9,Zen Mode
+5576,rec-161-dup-1,3,달마모드
+5577,rec-161-dup-1,4,達摩模式
+5578,rec-161-dup-1,11,ダルマモード
+5579,rec-161-dup-1,1,ダルマモード
+5580,rec-161-dup-1,6,Trance-Modus
+5581,rec-161-dup-1,5,Mode Transe
+5582,rec-161-dup-1,7,Modo Daruma
+5583,rec-161-dup-1,12,达摩模式
+5584,rec-161-dup-1,8,Stato Zen
+5585,rec-233-dup-0,6,Zerebralmacht
+5586,rec-233-dup-0,5,Cérébro-Force
+5587,rec-233-dup-0,7,Fuerza Cerebral
+5588,rec-233-dup-0,1,ブレインフォース
+5589,rec-233-dup-0,11,ブレインフォース
+5590,rec-233-dup-0,8,Cerebroforza
+5591,rec-233-dup-0,4,腦核之力
+5592,rec-233-dup-0,12,脑核之力
+5593,rec-233-dup-0,3,브레인포스
+5594,rec-233-dup-0,9,Neuroforce
+5595,rec-197-dup-1,9,Shields Down
+5596,rec-197-dup-1,8,Scudosoglia
+5597,rec-197-dup-1,6,Limitschild
+5598,rec-197-dup-1,4,界限盾殼
+5599,rec-197-dup-1,1,リミットシールド
+5600,rec-197-dup-1,11,リミットシールド
+5601,rec-197-dup-1,12,界限盾壳
+5602,rec-197-dup-1,5,Bouclier-Carcan
+5603,rec-197-dup-1,3,리밋실드
+5604,rec-197-dup-1,7,Escudo Limitado
+5605,rec-47-dup-0,9,Thick Fat
+5606,rec-47-dup-0,11,あついしぼう
+5607,rec-47-dup-0,6,Speckschicht
+5608,rec-47-dup-0,1,あついしぼう
+5609,rec-47-dup-0,3,두꺼운지방
+5610,rec-47-dup-0,4,厚脂肪
+5611,rec-47-dup-0,8,Grassospesso
+5612,rec-47-dup-0,5,Isograisse
+5613,rec-47-dup-0,12,厚脂肪
+5614,rec-47-dup-0,7,Sebo
+5615,rec-10020-dup-0,9,Hot Blooded
+5616,rec-90-dup-0,12,毒疗
+5617,rec-90-dup-0,1,ポイズンヒール
+5618,rec-90-dup-0,9,Poison Heal
+5619,rec-90-dup-0,11,ポイズンヒール
+5620,rec-90-dup-0,7,Antídoto
+5621,rec-90-dup-0,3,포이즌힐
+5622,rec-90-dup-0,5,Soin Poison
+5623,rec-90-dup-0,4,毒療
+5624,rec-90-dup-0,8,Velencura
+5625,rec-90-dup-0,6,Aufheber
+5626,rec-234-dup-0,9,Intrepid Sword
+5627,rec-234-dup-0,5,Lame Indomptable
+5628,rec-234-dup-0,7,Espada Indómita
+5629,rec-234-dup-0,12,不挠之剑
+5630,rec-234-dup-0,1,ふとうのけん
+5631,rec-234-dup-0,6,Kühnes Schwert
+5632,rec-234-dup-0,11,ふとうのけん
+5633,rec-234-dup-0,8,Spada Indomita
+5634,rec-234-dup-0,4,不撓之劍
+5635,rec-234-dup-0,3,불요의검
+5636,rec-10050-dup-0,9,Sprint
+5637,rec-242-dup-0,4,堅毅
+5638,rec-242-dup-0,8,Volontà di Ferro
+5639,rec-242-dup-0,1,すじがねいり
+5640,rec-242-dup-0,11,すじがねいり
+5641,rec-242-dup-0,3,굳건한신념
+5642,rec-242-dup-0,12,坚毅
+5643,rec-242-dup-0,9,Stalwart
+5644,rec-242-dup-0,6,Stahlrückgrat
+5645,rec-242-dup-0,5,Nerfs dAcier
+5646,rec-242-dup-0,7,Acérrimo
+5647,rec-177-dup-0,9,Gale Wings
+5648,rec-177-dup-0,1,はやてのつばさ
+5649,rec-177-dup-0,3,질풍날개
+5650,rec-177-dup-0,5,Ailes Bourrasque
+5651,rec-177-dup-0,12,疾风之翼
+5652,rec-177-dup-0,7,Alas Vendaval
+5653,rec-177-dup-0,6,Orkanschwingen
+5654,rec-177-dup-0,8,Aliraffica
+5655,rec-177-dup-0,11,はやてのつばさ
+5656,rec-177-dup-0,4,疾風之翼
+5657,rec-109-dup-0,12,纯朴
+5658,rec-109-dup-0,4,純樸
+5659,rec-109-dup-0,7,Ignorante
+5660,rec-109-dup-0,5,Inconscient
+5661,rec-109-dup-0,6,Unkenntnis
+5662,rec-109-dup-0,11,てんねん
+5663,rec-109-dup-0,3,천진
+5664,rec-109-dup-0,9,Unaware
+5665,rec-109-dup-0,8,Imprudenza
+5666,rec-109-dup-0,1,てんねん
+5667,rec-8-dup-0,9,Sand Veil
+5668,rec-8-dup-0,7,Velo Arena
+5669,rec-8-dup-0,8,Sabbiavelo
+5670,rec-8-dup-0,6,Sandschleier
+5671,rec-8-dup-0,1,すながくれ
+5672,rec-8-dup-0,5,Voile Sable
+5673,rec-8-dup-0,12,沙隐
+5674,rec-8-dup-0,4,沙隱
+5675,rec-8-dup-0,11,すながくれ
+5676,rec-8-dup-0,3,모래숨기
+5677,rec-174-dup-1,4,冰凍皮膚
+5678,rec-174-dup-1,8,Pellegelo
+5679,rec-174-dup-1,3,프리즈스킨
+5680,rec-174-dup-1,7,Piel Helada
+5681,rec-174-dup-1,6,Frostschicht
+5682,rec-174-dup-1,11,フリーズスキン
+5683,rec-174-dup-1,1,フリーズスキン
+5684,rec-174-dup-1,5,Peau Gelée
+5685,rec-174-dup-1,12,冰冻皮肤
+5686,rec-174-dup-1,9,Refrigerate
+5687,rec-10021-dup-1,9,Medic
+5688,rec-5-dup-1,5,Fermeté
+5689,rec-5-dup-1,12,结实
+5690,rec-5-dup-1,11,がんじょう
+5691,rec-5-dup-1,3,옹골참
+5692,rec-5-dup-1,7,Robustez
+5693,rec-5-dup-1,9,Sturdy
+5694,rec-5-dup-1,4,結實
+5695,rec-5-dup-1,6,Robustheit
+5696,rec-5-dup-1,8,Vigore
+5697,rec-5-dup-1,1,がんじょう
+5698,rec-206-dup-0,11,エレキスキン
+5699,rec-206-dup-0,6,Elektrohaut
+5700,rec-206-dup-0,4,電氣皮膚
+5701,rec-206-dup-0,5,Peau Électrique
+5702,rec-206-dup-0,3,일렉트릭스킨
+5703,rec-206-dup-0,12,电气皮肤
+5704,rec-206-dup-0,8,Pellelettro
+5705,rec-206-dup-0,9,Galvanize
+5706,rec-206-dup-0,1,エレキスキン
+5707,rec-206-dup-0,7,Piel Eléctrica
+5708,rec-188-dup-0,8,Frangiaura
+5709,rec-188-dup-0,4,氣場破壞
+5710,rec-188-dup-0,9,Aura Break
+5711,rec-188-dup-0,12,气场破坏
+5712,rec-188-dup-0,6,Aura-Umkehr
+5713,rec-188-dup-0,11,オーラブレイク
+5714,rec-188-dup-0,7,Rompeaura
+5715,rec-188-dup-0,5,Aura Inversée
+5716,rec-188-dup-0,1,オーラブレイク
+5717,rec-188-dup-0,3,오라브레이크
+5718,rec-128-dup-0,8,Agonismo
+5719,rec-128-dup-0,4,不服輸
+5720,rec-128-dup-0,6,Siegeswille
+5721,rec-128-dup-0,3,오기
+5722,rec-128-dup-0,1,まけんき
+5723,rec-128-dup-0,11,まけんき
+5724,rec-128-dup-0,12,不服输
+5725,rec-128-dup-0,5,Acharné
+5726,rec-128-dup-0,9,Defiant
+5727,rec-128-dup-0,7,Competitivo
+5728,rec-197-dup-0,9,Shields Down
+5729,rec-197-dup-0,8,Scudosoglia
+5730,rec-197-dup-0,6,Limitschild
+5731,rec-197-dup-0,4,界限盾殼
+5732,rec-197-dup-0,1,リミットシールド
+5733,rec-197-dup-0,11,リミットシールド
+5734,rec-197-dup-0,12,界限盾壳
+5735,rec-197-dup-0,5,Bouclier-Carcan
+5736,rec-197-dup-0,3,리밋실드
+5737,rec-197-dup-0,7,Escudo Limitado
+5738,rec-10035-dup-0,9,Celebrate
+5739,rec-250-dup-1,7,Mimetismo
+5740,rec-250-dup-1,9,Mimicry
+5741,rec-250-dup-1,12,拟态
+5742,rec-250-dup-1,6,Mimese
+5743,rec-250-dup-1,1,ぎたい
+5744,rec-250-dup-1,11,ぎたい
+5745,rec-250-dup-1,8,Mimetismo
+5746,rec-250-dup-1,3,의태
+5747,rec-250-dup-1,5,Mimétisme
+5748,rec-250-dup-1,4,擬態
+5749,rec-231-dup-1,9,Shadow Shield
+5750,rec-231-dup-1,6,Phantomschutz
+5751,rec-231-dup-1,1,ファントムガード
+5752,rec-231-dup-1,12,幻影防守
+5753,rec-231-dup-1,11,ファントムガード
+5754,rec-231-dup-1,8,Spettroguardia
+5755,rec-231-dup-1,5,Spectro-Bouclier
+5756,rec-231-dup-1,3,스펙터가드
+5757,rec-231-dup-1,4,幻影防守
+5758,rec-231-dup-1,7,Guardia Espectro
+5759,rec-51-dup-0,11,するどいめ
+5760,rec-51-dup-0,3,날카로운눈
+5761,rec-51-dup-0,9,Keen Eye
+5762,rec-51-dup-0,5,Regard Vif
+5763,rec-51-dup-0,4,銳利目光
+5764,rec-51-dup-0,1,するどいめ
+5765,rec-51-dup-0,12,锐利目光
+5766,rec-51-dup-0,6,Adlerauge
+5767,rec-51-dup-0,7,Vista Lince
+5768,rec-51-dup-0,8,Sguardofermo
+5769,rec-45-dup-1,9,Sand Stream
+5770,rec-45-dup-1,12,扬沙
+5771,rec-45-dup-1,8,Sabbiafiume
+5772,rec-45-dup-1,6,Sandsturm
+5773,rec-45-dup-1,3,모래날림
+5774,rec-45-dup-1,11,すなおこし
+5775,rec-45-dup-1,5,Sable Volant
+5776,rec-45-dup-1,4,揚沙
+5777,rec-45-dup-1,1,すなおこし
+5778,rec-45-dup-1,7,Chorro Arena
+5779,rec-10011-dup-0,9,Tenacity
+5780,rec-230-dup-0,12,金属防护
+5781,rec-230-dup-0,11,メタルプロテクト
+5782,rec-230-dup-0,5,Métallo-Garde
+5783,rec-230-dup-0,8,Metalprotezione
+5784,rec-230-dup-0,7,Guardia Metálica
+5785,rec-230-dup-0,6,Metallprotektor
+5786,rec-230-dup-0,9,Full Metal Body
+5787,rec-230-dup-0,3,메탈프로텍트
+5788,rec-230-dup-0,1,メタルプロテクト
+5789,rec-230-dup-0,4,金屬防護
+5790,rec-132-dup-1,1,フレンドガード
+5791,rec-132-dup-1,11,フレンドガード
+5792,rec-132-dup-1,4,友情防守
+5793,rec-132-dup-1,8,Amicoscudo
+5794,rec-132-dup-1,3,프렌드가드
+5795,rec-132-dup-1,6,Freundeshut
+5796,rec-132-dup-1,5,Garde-Ami
+5797,rec-132-dup-1,12,友情防守
+5798,rec-132-dup-1,7,Compiescolta
+5799,rec-132-dup-1,9,Friend Guard
+5800,rec-229-dup-0,5,Créa-Herbe
+5801,rec-229-dup-0,3,그래스메이커
+5802,rec-229-dup-0,11,グラスメイカー
+5803,rec-229-dup-0,7,Herbogénesis
+5804,rec-229-dup-0,6,Gras-Erzeuger
+5805,rec-229-dup-0,8,Erbogenesi
+5806,rec-229-dup-0,12,青草制造者
+5807,rec-229-dup-0,4,青草製造者
+5808,rec-229-dup-0,1,グラスメイカー
+5809,rec-229-dup-0,9,Grassy Surge
+5810,rec-241-dup-0,6,Würggeschoss
+5811,rec-241-dup-0,5,Dégobage
+5812,rec-241-dup-0,3,그대로꿀꺽미사일
+5813,rec-241-dup-0,4,一口飛彈
+5814,rec-241-dup-0,1,うのミサイル
+5815,rec-241-dup-0,11,うのミサイル
+5816,rec-241-dup-0,9,Gulp Missile
+5817,rec-241-dup-0,8,Inghiottimissile
+5818,rec-241-dup-0,12,一口导弹
+5819,rec-241-dup-0,7,Tragamisil
+5820,rec-10009-dup-0,9,Jagged Edge
+5821,rec-9-dup-1,7,Elec. Estática
+5822,rec-9-dup-1,11,せいでんき
+5823,rec-9-dup-1,12,静电
+5824,rec-9-dup-1,3,정전기
+5825,rec-9-dup-1,1,せいでんき
+5826,rec-9-dup-1,5,Statik
+5827,rec-9-dup-1,8,Statico
+5828,rec-9-dup-1,9,Static
+5829,rec-9-dup-1,4,靜電
+5830,rec-9-dup-1,6,Statik
+5831,rec-163-dup-0,5,Turbo Brasier
+5832,rec-163-dup-0,3,터보블레이즈
+5833,rec-163-dup-0,7,Turbollama
+5834,rec-163-dup-0,4,渦輪火焰
+5835,rec-163-dup-0,8,Piroturbina
+5836,rec-163-dup-0,6,Turbobrand
+5837,rec-163-dup-0,12,涡轮火焰
+5838,rec-163-dup-0,1,ターボブレイズ
+5839,rec-163-dup-0,11,ターボブレイズ
+5840,rec-163-dup-0,9,Turboblaze
+5841,rec-196-dup-0,5,Cruauté
+5842,rec-196-dup-0,11,ひとでなし
+5843,rec-196-dup-0,9,Merciless
+5844,rec-196-dup-0,1,ひとでなし
+5845,rec-196-dup-0,4,不仁不義
+5846,rec-196-dup-0,12,不仁不义
+5847,rec-196-dup-0,7,Ensañamiento
+5848,rec-196-dup-0,8,Spietatezza
+5849,rec-196-dup-0,3,무도한행동
+5850,rec-196-dup-0,6,Quälerei
+5851,rec-10018-dup-0,9,Herbivore
+5852,rec-161-dup-0,9,Zen Mode
+5853,rec-161-dup-0,3,달마모드
+5854,rec-161-dup-0,4,達摩模式
+5855,rec-161-dup-0,11,ダルマモード
+5856,rec-161-dup-0,1,ダルマモード
+5857,rec-161-dup-0,6,Trance-Modus
+5858,rec-161-dup-0,5,Mode Transe
+5859,rec-161-dup-0,7,Modo Daruma
+5860,rec-161-dup-0,12,达摩模式
+5861,rec-161-dup-0,8,Stato Zen
+5862,rec-12-dup-0,6,Dösigkeit
+5863,rec-12-dup-0,7,Despiste
+5864,rec-12-dup-0,3,둔감
+5865,rec-12-dup-0,9,Oblivious
+5866,rec-12-dup-0,8,Indifferenza
+5867,rec-12-dup-0,4,遲鈍
+5868,rec-12-dup-0,12,迟钝
+5869,rec-12-dup-0,1,どんかん
+5870,rec-12-dup-0,5,Benêt
+5871,rec-12-dup-0,11,どんかん
+5872,id-1,1,あくしゅう
+5873,id-1,3,악취
+5874,id-1,4,惡臭
+5875,id-1,5,Puanteur
+5876,id-1,6,Duftnote
+5877,id-1,7,Hedor
+5878,id-1,8,Tanfo
+5879,id-1,9,Stench
+5880,id-1,11,あくしゅう
+5881,id-1,12,恶臭
+5882,id-2,1,あめふらし
+5883,id-2,3,잔비
+5884,id-2,4,降雨
+5885,id-2,5,Crachin
+5886,id-2,6,Niesel
+5887,id-2,7,Llovizna
+5888,id-2,8,Piovischio
+5889,id-2,9,Drizzle
+5890,id-2,11,あめふらし
+5891,id-2,12,降雨
+5892,id-3,1,かそく
+5893,id-3,3,가속
+5894,id-3,4,加速
+5895,id-3,5,Turbo
+5896,id-3,6,Temposchub
+5897,id-3,7,Impulso
+5898,id-3,8,Acceleratore
+5899,id-3,9,Speed Boost
+5900,id-3,11,かそく
+5901,id-3,12,加速
+5902,id-4,1,カブトアーマー
+5903,id-4,3,전투무장
+5904,id-4,4,戰鬥盔甲
+5905,id-4,5,Armurbaston
+5906,id-4,6,Kampfpanzer
+5907,id-4,7,Armadura Batalla
+5908,id-4,8,Lottascudo
+5909,id-4,9,Battle Armor
+5910,id-4,11,カブトアーマー
+5911,id-4,12,战斗盔甲
+5912,id-5,1,がんじょう
+5913,id-5,3,옹골참
+5914,id-5,4,結實
+5915,id-5,5,Fermeté
+5916,id-5,6,Robustheit
+5917,id-5,7,Robustez
+5918,id-5,8,Vigore
+5919,id-5,9,Sturdy
+5920,id-5,11,がんじょう
+5921,id-5,12,结实
+5922,id-6,1,しめりけ
+5923,id-6,3,습기
+5924,id-6,4,濕氣
+5925,id-6,5,Moiteur
+5926,id-6,6,Feuchtigkeit
+5927,id-6,7,Humedad
+5928,id-6,8,Umidità
+5929,id-6,9,Damp
+5930,id-6,11,しめりけ
+5931,id-6,12,湿气
+5932,id-7,1,じゅうなん
+5933,id-7,3,유연
+5934,id-7,4,柔軟
+5935,id-7,5,Échauffement
+5936,id-7,6,Flexibilität
+5937,id-7,7,Flexibilidad
+5938,id-7,8,Scioltezza
+5939,id-7,9,Limber
+5940,id-7,11,じゅうなん
+5941,id-7,12,柔软
+5942,id-8,1,すながくれ
+5943,id-8,3,모래숨기
+5944,id-8,4,沙隱
+5945,id-8,5,Voile Sable
+5946,id-8,6,Sandschleier
+5947,id-8,7,Velo Arena
+5948,id-8,8,Sabbiavelo
+5949,id-8,9,Sand Veil
+5950,id-8,11,すながくれ
+5951,id-8,12,沙隐
+5952,id-9,1,せいでんき
+5953,id-9,3,정전기
+5954,id-9,4,靜電
+5955,id-9,5,Statik
+5956,id-9,6,Statik
+5957,id-9,7,Elec. Estática
+5958,id-9,8,Statico
+5959,id-9,9,Static
+5960,id-9,11,せいでんき
+5961,id-9,12,静电
+5962,id-10,1,ちくでん
+5963,id-10,3,축전
+5964,id-10,4,蓄電
+5965,id-10,5,Absorbe-Volt
+5966,id-10,6,Voltabsorber
+5967,id-10,7,Absorbe Elec
+5968,id-10,8,Assorbivolt
+5969,id-10,9,Volt Absorb
+5970,id-10,11,ちくでん
+5971,id-10,12,蓄电
+5972,id-11,1,ちょすい
+5973,id-11,3,저수
+5974,id-11,4,儲水
+5975,id-11,5,Absorbe-Eau
+5976,id-11,6,H2O-Absorber
+5977,id-11,7,Absorbe Agua
+5978,id-11,8,Assorbacqua
+5979,id-11,9,Water Absorb
+5980,id-11,11,ちょすい
+5981,id-11,12,储水
+5982,id-12,1,どんかん
+5983,id-12,3,둔감
+5984,id-12,4,遲鈍
+5985,id-12,5,Benêt
+5986,id-12,6,Dösigkeit
+5987,id-12,7,Despiste
+5988,id-12,8,Indifferenza
+5989,id-12,9,Oblivious
+5990,id-12,11,どんかん
+5991,id-12,12,迟钝
+5992,id-13,1,ノーてんき
+5993,id-13,3,날씨부정
+5994,id-13,4,無關天氣
+5995,id-13,5,Ciel Gris
+5996,id-13,6,Wolke Sieben
+5997,id-13,7,Aclimatación
+5998,id-13,8,Antimeteo
+5999,id-13,9,Cloud Nine
+6000,id-13,11,ノーてんき
+6001,id-13,12,无关天气
+6002,id-14,1,ふくがん
+6003,id-14,3,복안
+6004,id-14,4,複眼
+6005,id-14,5,Œil Composé
+6006,id-14,6,Facettenauge
+6007,id-14,7,Ojo Compuesto
+6008,id-14,8,Insettocchi
+6009,id-14,9,Compound Eyes
+6010,id-14,11,ふくがん
+6011,id-14,12,复眼
+6012,id-15,1,ふみん
+6013,id-15,3,불면
+6014,id-15,4,不眠
+6015,id-15,5,Insomnia
+6016,id-15,6,Insomnia
+6017,id-15,7,Insomnio
+6018,id-15,8,Insonnia
+6019,id-15,9,Insomnia
+6020,id-15,11,ふみん
+6021,id-15,12,不眠
+6022,id-16,1,へんしょく
+6023,id-16,3,변색
+6024,id-16,4,變色
+6025,id-16,5,Homochromie
+6026,id-16,6,Farbwechsel
+6027,id-16,7,Cambio Color
+6028,id-16,8,Cambiacolore
+6029,id-16,9,Color Change
+6030,id-16,11,へんしょく
+6031,id-16,12,变色
+6032,id-17,1,めんえき
+6033,id-17,3,면역
+6034,id-17,4,免疫
+6035,id-17,5,Vaccin
+6036,id-17,6,Immunität
+6037,id-17,7,Inmunidad
+6038,id-17,8,Immunità
+6039,id-17,9,Immunity
+6040,id-17,11,めんえき
+6041,id-17,12,免疫
+6042,id-18,1,もらいび
+6043,id-18,3,타오르는불꽃
+6044,id-18,4,引火
+6045,id-18,5,Torche
+6046,id-18,6,Feuerfänger
+6047,id-18,7,Absorbe Fuego
+6048,id-18,8,Fuocardore
+6049,id-18,9,Flash Fire
+6050,id-18,11,もらいび
+6051,id-18,12,引火
+6052,id-19,1,りんぷん
+6053,id-19,3,인분
+6054,id-19,4,鱗粉
+6055,id-19,5,Écran Poudre
+6056,id-19,6,Puderabwehr
+6057,id-19,7,Polvo Escudo
+6058,id-19,8,Polvoscudo
+6059,id-19,9,Shield Dust
+6060,id-19,11,りんぷん
+6061,id-19,12,鳞粉
+6062,id-20,1,マイペース
+6063,id-20,3,마이페이스
+6064,id-20,4,我行我素
+6065,id-20,5,Tempo Perso
+6066,id-20,6,Tempomacher
+6067,id-20,7,Ritmo Propio
+6068,id-20,8,Mente Locale
+6069,id-20,9,Own Tempo
+6070,id-20,11,マイペース
+6071,id-20,12,我行我素
+6072,id-21,1,きゅうばん
+6073,id-21,3,흡반
+6074,id-21,4,吸盤
+6075,id-21,5,Ventouse
+6076,id-21,6,Saugnapf
+6077,id-21,7,Ventosas
+6078,id-21,8,Ventose
+6079,id-21,9,Suction Cups
+6080,id-21,11,きゅうばん
+6081,id-21,12,吸盘
+6082,id-22,1,いかく
+6083,id-22,3,위협
+6084,id-22,4,威嚇
+6085,id-22,5,Intimidation
+6086,id-22,6,Bedroher
+6087,id-22,7,Intimidación
+6088,id-22,8,Prepotenza
+6089,id-22,9,Intimidate
+6090,id-22,11,いかく
+6091,id-22,12,威吓
+6092,id-23,1,かげふみ
+6093,id-23,3,그림자밟기
+6094,id-23,4,踩影
+6095,id-23,5,Marque Ombre
+6096,id-23,6,Wegsperre
+6097,id-23,7,Sombra Trampa
+6098,id-23,8,Pedinombra
+6099,id-23,9,Shadow Tag
+6100,id-23,11,かげふみ
+6101,id-23,12,踩影
+6102,id-24,1,さめはだ
+6103,id-24,3,까칠한피부
+6104,id-24,4,粗糙皮膚
+6105,id-24,5,Peau Dure
+6106,id-24,6,Rauhaut
+6107,id-24,7,Piel Tosca
+6108,id-24,8,Cartavetro
+6109,id-24,9,Rough Skin
+6110,id-24,11,さめはだ
+6111,id-24,12,粗糙皮肤
+6112,id-25,1,ふしぎなまもり
+6113,id-25,3,불가사의부적
+6114,id-25,4,神奇守護
+6115,id-25,5,Garde Mystik
+6116,id-25,6,Wunderwache
+6117,id-25,7,Superguarda
+6118,id-25,8,Magidifesa
+6119,id-25,9,Wonder Guard
+6120,id-25,11,ふしぎなまもり
+6121,id-25,12,神奇守护
+6122,id-26,1,ふゆう
+6123,id-26,3,부유
+6124,id-26,4,飄浮
+6125,id-26,5,Lévitation
+6126,id-26,6,Schwebe
+6127,id-26,7,Levitación
+6128,id-26,8,Levitazione
+6129,id-26,9,Levitate
+6130,id-26,11,ふゆう
+6131,id-26,12,飘浮
+6132,id-27,1,ほうし
+6133,id-27,3,포자
+6134,id-27,4,孢子
+6135,id-27,5,Pose Spore
+6136,id-27,6,Sporenwirt
+6137,id-27,7,Efecto Espora
+6138,id-27,8,Spargispora
+6139,id-27,9,Effect Spore
+6140,id-27,11,ほうし
+6141,id-27,12,孢子
+6142,id-28,1,シンクロ
+6143,id-28,3,싱크로
+6144,id-28,4,同步
+6145,id-28,5,Synchro
+6146,id-28,6,Synchro
+6147,id-28,7,Sincronía
+6148,id-28,8,Sincronismo
+6149,id-28,9,Synchronize
+6150,id-28,11,シンクロ
+6151,id-28,12,同步
+6152,id-29,1,クリアボディ
+6153,id-29,3,클리어바디
+6154,id-29,4,恆淨之軀
+6155,id-29,5,Corps Sain
+6156,id-29,6,Neutraltorso
+6157,id-29,7,Cuerpo Puro
+6158,id-29,8,Corpochiaro
+6159,id-29,9,Clear Body
+6160,id-29,11,クリアボディ
+6161,id-29,12,恒净之躯
+6162,id-30,1,しぜんかいふく
+6163,id-30,3,자연회복
+6164,id-30,4,自然回復
+6165,id-30,5,Médic Nature
+6166,id-30,6,Innere Kraft
+6167,id-30,7,Cura Natural
+6168,id-30,8,Alternacura
+6169,id-30,9,Natural Cure
+6170,id-30,11,しぜんかいふく
+6171,id-30,12,自然回复
+6172,id-31,1,ひらいしん
+6173,id-31,3,피뢰침
+6174,id-31,4,避雷針
+6175,id-31,5,Paratonnerre
+6176,id-31,6,Blitzfänger
+6177,id-31,7,Pararrayos
+6178,id-31,8,Parafulmine
+6179,id-31,9,Lightning Rod
+6180,id-31,11,ひらいしん
+6181,id-31,12,避雷针
+6182,id-32,1,てんのめぐみ
+6183,id-32,3,하늘의은총
+6184,id-32,4,天恩
+6185,id-32,5,Sérénité
+6186,id-32,6,Edelmut
+6187,id-32,7,Dicha
+6188,id-32,8,Leggiadro
+6189,id-32,9,Serene Grace
+6190,id-32,11,てんのめぐみ
+6191,id-32,12,天恩
+6192,id-33,1,すいすい
+6193,id-33,3,쓱쓱
+6194,id-33,4,悠游自如
+6195,id-33,5,Glissade
+6196,id-33,6,Wassertempo
+6197,id-33,7,Nado Rápido
+6198,id-33,8,Nuotovelox
+6199,id-33,9,Swift Swim
+6200,id-33,11,すいすい
+6201,id-33,12,悠游自如
+6202,id-34,1,ようりょくそ
+6203,id-34,3,엽록소
+6204,id-34,4,葉綠素
+6205,id-34,5,Chlorophylle
+6206,id-34,6,Chlorophyll
+6207,id-34,7,Clorofila
+6208,id-34,8,Clorofilla
+6209,id-34,9,Chlorophyll
+6210,id-34,11,ようりょくそ
+6211,id-34,12,叶绿素
+6212,id-35,1,はっこう
+6213,id-35,3,발광
+6214,id-35,4,發光
+6215,id-35,5,Lumiattirance
+6216,id-35,6,Erleuchtung
+6217,id-35,7,Iluminación
+6218,id-35,8,Risplendi
+6219,id-35,9,Illuminate
+6220,id-35,11,はっこう
+6221,id-35,12,发光
+6222,id-36,1,トレース
+6223,id-36,3,트레이스
+6224,id-36,4,複製
+6225,id-36,5,Calque
+6226,id-36,6,Erfassen
+6227,id-36,7,Rastro
+6228,id-36,8,Traccia
+6229,id-36,9,Trace
+6230,id-36,11,トレース
+6231,id-36,12,复制
+6232,id-37,1,ちからもち
+6233,id-37,3,천하장사
+6234,id-37,4,大力士
+6235,id-37,5,Coloforce
+6236,id-37,6,Kraftkoloss
+6237,id-37,7,Potencia
+6238,id-37,8,Macroforza
+6239,id-37,9,Huge Power
+6240,id-37,11,ちからもち
+6241,id-37,12,大力士
+6242,id-38,1,どくのトゲ
+6243,id-38,3,독가시
+6244,id-38,4,毒刺
+6245,id-38,5,Point Poison
+6246,id-38,6,Giftdorn
+6247,id-38,7,Punto Tóxico
+6248,id-38,8,Velenopunto
+6249,id-38,9,Poison Point
+6250,id-38,11,どくのトゲ
+6251,id-38,12,毒刺
+6252,id-39,1,せいしんりょく
+6253,id-39,3,정신력
+6254,id-39,4,精神力
+6255,id-39,5,Attention
+6256,id-39,6,Konzentrator
+6257,id-39,7,Foco Interno
+6258,id-39,8,Forza Interiore
+6259,id-39,9,Inner Focus
+6260,id-39,11,せいしんりょく
+6261,id-39,12,精神力
+6262,id-40,1,マグマのよろい
+6263,id-40,3,마그마의무장
+6264,id-40,4,熔岩鎧甲
+6265,id-40,5,Armumagma
+6266,id-40,6,Magmapanzer
+6267,id-40,7,Escudo Magma
+6268,id-40,8,Magmascudo
+6269,id-40,9,Magma Armor
+6270,id-40,11,マグマのよろい
+6271,id-40,12,熔岩铠甲
+6272,id-41,1,みずのベール
+6273,id-41,3,수의베일
+6274,id-41,4,水幕
+6275,id-41,5,Ignifu-Voile
+6276,id-41,6,Aquahülle
+6277,id-41,7,Velo Agua
+6278,id-41,8,Idrovelo
+6279,id-41,9,Water Veil
+6280,id-41,11,みずのベール
+6281,id-41,12,水幕
+6282,id-42,1,じりょく
+6283,id-42,3,자력
+6284,id-42,4,磁力
+6285,id-42,5,Magnépiège
+6286,id-42,6,Magnetfalle
+6287,id-42,7,Imán
+6288,id-42,8,Magnetismo
+6289,id-42,9,Magnet Pull
+6290,id-42,11,じりょく
+6291,id-42,12,磁力
+6292,id-43,1,ぼうおん
+6293,id-43,3,방음
+6294,id-43,4,隔音
+6295,id-43,5,Anti-Bruit
+6296,id-43,6,Lärmschutz
+6297,id-43,7,Insonorizar
+6298,id-43,8,Antisuono
+6299,id-43,9,Soundproof
+6300,id-43,11,ぼうおん
+6301,id-43,12,隔音
+6302,id-44,1,あめうけざら
+6303,id-44,3,젖은접시
+6304,id-44,4,雨盤
+6305,id-44,5,Cuvette
+6306,id-44,6,Regengenuss
+6307,id-44,7,Cura Lluvia
+6308,id-44,8,Copripioggia
+6309,id-44,9,Rain Dish
+6310,id-44,11,あめうけざら
+6311,id-44,12,雨盘
+6312,id-45,1,すなおこし
+6313,id-45,3,모래날림
+6314,id-45,4,揚沙
+6315,id-45,5,Sable Volant
+6316,id-45,6,Sandsturm
+6317,id-45,7,Chorro Arena
+6318,id-45,8,Sabbiafiume
+6319,id-45,9,Sand Stream
+6320,id-45,11,すなおこし
+6321,id-45,12,扬沙
+6322,id-46,1,プレッシャー
+6323,id-46,3,프레셔
+6324,id-46,4,壓迫感
+6325,id-46,5,Pression
+6326,id-46,6,Erzwinger
+6327,id-46,7,Presión
+6328,id-46,8,Pressione
+6329,id-46,9,Pressure
+6330,id-46,11,プレッシャー
+6331,id-46,12,压迫感
+6332,id-47,1,あついしぼう
+6333,id-47,3,두꺼운지방
+6334,id-47,4,厚脂肪
+6335,id-47,5,Isograisse
+6336,id-47,6,Speckschicht
+6337,id-47,7,Sebo
+6338,id-47,8,Grassospesso
+6339,id-47,9,Thick Fat
+6340,id-47,11,あついしぼう
+6341,id-47,12,厚脂肪
+6342,id-48,1,はやおき
+6343,id-48,3,일찍기상
+6344,id-48,4,早起
+6345,id-48,5,Matinal
+6346,id-48,6,Frühwecker
+6347,id-48,7,Madrugar
+6348,id-48,8,Sveglialampo
+6349,id-48,9,Early Bird
+6350,id-48,11,はやおき
+6351,id-48,12,早起
+6352,id-49,1,ほのおのからだ
+6353,id-49,3,불꽃몸
+6354,id-49,4,火焰之軀
+6355,id-49,5,Corps Ardent
+6356,id-49,6,Flammkörper
+6357,id-49,7,Cuerpo Llama
+6358,id-49,8,Corpodifuoco
+6359,id-49,9,Flame Body
+6360,id-49,11,ほのおのからだ
+6361,id-49,12,火焰之躯
+6362,id-50,1,にげあし
+6363,id-50,3,도주
+6364,id-50,4,逃跑
+6365,id-50,5,Fuite
+6366,id-50,6,Angsthase
+6367,id-50,7,Fuga
+6368,id-50,8,Fugafacile
+6369,id-50,9,Run Away
+6370,id-50,11,にげあし
+6371,id-50,12,逃跑
+6372,id-51,1,するどいめ
+6373,id-51,3,날카로운눈
+6374,id-51,4,銳利目光
+6375,id-51,5,Regard Vif
+6376,id-51,6,Adlerauge
+6377,id-51,7,Vista Lince
+6378,id-51,8,Sguardofermo
+6379,id-51,9,Keen Eye
+6380,id-51,11,するどいめ
+6381,id-51,12,锐利目光
+6382,id-52,1,かいりきバサミ
+6383,id-52,3,괴력집게
+6384,id-52,4,怪力鉗
+6385,id-52,5,Hyper Cutter
+6386,id-52,6,Scherenmacht
+6387,id-52,7,Corte Fuerte
+6388,id-52,8,Ipertaglio
+6389,id-52,9,Hyper Cutter
+6390,id-52,11,かいりきバサミ
+6391,id-52,12,怪力钳
+6392,id-53,1,ものひろい
+6393,id-53,3,픽업
+6394,id-53,4,撿拾
+6395,id-53,5,Ramassage
+6396,id-53,6,Mitnahme
+6397,id-53,7,Recogida
+6398,id-53,8,Raccolta
+6399,id-53,9,Pickup
+6400,id-53,11,ものひろい
+6401,id-53,12,捡拾
+6402,id-54,1,なまけ
+6403,id-54,3,게으름
+6404,id-54,4,懶惰
+6405,id-54,5,Absentéisme
+6406,id-54,6,Schnarchnase
+6407,id-54,7,Ausente
+6408,id-54,8,Pigrone
+6409,id-54,9,Truant
+6410,id-54,11,なまけ
+6411,id-54,12,懒惰
+6412,id-55,1,はりきり
+6413,id-55,3,의욕
+6414,id-55,4,活力
+6415,id-55,5,Agitation
+6416,id-55,6,Übereifer
+6417,id-55,7,Entusiasmo
+6418,id-55,8,Tuttafretta
+6419,id-55,9,Hustle
+6420,id-55,11,はりきり
+6421,id-55,12,活力
+6422,id-56,1,メロメロボディ
+6423,id-56,3,헤롱헤롱바디
+6424,id-56,4,迷人之軀
+6425,id-56,5,Joli Sourire
+6426,id-56,6,Charmebolzen
+6427,id-56,7,Gran Encanto
+6428,id-56,8,Incantevole
+6429,id-56,9,Cute Charm
+6430,id-56,11,メロメロボディ
+6431,id-56,12,迷人之躯
+6432,id-57,1,プラス
+6433,id-57,3,플러스
+6434,id-57,4,正電
+6435,id-57,5,Plus
+6436,id-57,6,Plus
+6437,id-57,7,Más
+6438,id-57,8,Più
+6439,id-57,9,Plus
+6440,id-57,11,プラス
+6441,id-57,12,正电
+6442,id-58,1,マイナス
+6443,id-58,3,마이너스
+6444,id-58,4,負電
+6445,id-58,5,Moins
+6446,id-58,6,Minus
+6447,id-58,7,Menos
+6448,id-58,8,Meno
+6449,id-58,9,Minus
+6450,id-58,11,マイナス
+6451,id-58,12,负电
+6452,id-59,1,てんきや
+6453,id-59,3,기분파
+6454,id-59,4,陰晴不定
+6455,id-59,5,Météo
+6456,id-59,6,Prognose
+6457,id-59,7,Predicción
+6458,id-59,8,Previsioni
+6459,id-59,9,Forecast
+6460,id-59,11,てんきや
+6461,id-59,12,阴晴不定
+6462,id-60,1,ねんちゃく
+6463,id-60,3,점착
+6464,id-60,4,黏著
+6465,id-60,5,Glu
+6466,id-60,6,Klebekörper
+6467,id-60,7,Viscosidad
+6468,id-60,8,Antifurto
+6469,id-60,9,Sticky Hold
+6470,id-60,11,ねんちゃく
+6471,id-60,12,黏着
+6472,id-61,1,だっぴ
+6473,id-61,3,탈피
+6474,id-61,4,蛻皮
+6475,id-61,5,Mue
+6476,id-61,6,Expidermis
+6477,id-61,7,Mudar
+6478,id-61,8,Muta
+6479,id-61,9,Shed Skin
+6480,id-61,11,だっぴ
+6481,id-61,12,蜕皮
+6482,id-62,1,こんじょう
+6483,id-62,3,근성
+6484,id-62,4,毅力
+6485,id-62,5,Cran
+6486,id-62,6,Adrenalin
+6487,id-62,7,Agallas
+6488,id-62,8,Dentistretti
+6489,id-62,9,Guts
+6490,id-62,11,こんじょう
+6491,id-62,12,毅力
+6492,id-63,1,ふしぎなうろこ
+6493,id-63,3,이상한비늘
+6494,id-63,4,神奇鱗片
+6495,id-63,5,Écaille Spéciale
+6496,id-63,6,Notschutz
+6497,id-63,7,Escama Especial
+6498,id-63,8,Pelledura
+6499,id-63,9,Marvel Scale
+6500,id-63,11,ふしぎなうろこ
+6501,id-63,12,神奇鳞片
+6502,id-64,1,ヘドロえき
+6503,id-64,3,해감액
+6504,id-64,4,污泥漿
+6505,id-64,5,Suintement
+6506,id-64,6,Kloakensoße
+6507,id-64,7,Lodo Líquido
+6508,id-64,8,Melma
+6509,id-64,9,Liquid Ooze
+6510,id-64,11,ヘドロえき
+6511,id-64,12,污泥浆
+6512,id-65,1,しんりょく
+6513,id-65,3,심록
+6514,id-65,4,茂盛
+6515,id-65,5,Engrais
+6516,id-65,6,Notdünger
+6517,id-65,7,Espesura
+6518,id-65,8,Erbaiuto
+6519,id-65,9,Overgrow
+6520,id-65,11,しんりょく
+6521,id-65,12,茂盛
+6522,id-66,1,もうか
+6523,id-66,3,맹화
+6524,id-66,4,猛火
+6525,id-66,5,Brasier
+6526,id-66,6,Großbrand
+6527,id-66,7,Mar Llamas
+6528,id-66,8,Aiutofuoco
+6529,id-66,9,Blaze
+6530,id-66,11,もうか
+6531,id-66,12,猛火
+6532,id-67,1,げきりゅう
+6533,id-67,3,급류
+6534,id-67,4,激流
+6535,id-67,5,Torrent
+6536,id-67,6,Sturzbach
+6537,id-67,7,Torrente
+6538,id-67,8,Acquaiuto
+6539,id-67,9,Torrent
+6540,id-67,11,げきりゅう
+6541,id-67,12,激流
+6542,id-68,1,むしのしらせ
+6543,id-68,3,벌레의알림
+6544,id-68,4,蟲之預感
+6545,id-68,5,Essaim
+6546,id-68,6,Hexaplaga
+6547,id-68,7,Enjambre
+6548,id-68,8,Aiutinsetto
+6549,id-68,9,Swarm
+6550,id-68,11,むしのしらせ
+6551,id-68,12,虫之预感
+6552,id-69,1,いしあたま
+6553,id-69,3,돌머리
+6554,id-69,4,堅硬腦袋
+6555,id-69,5,Tête de Roc
+6556,id-69,6,Steinhaupt
+6557,id-69,7,Cabeza Roca
+6558,id-69,8,Testadura
+6559,id-69,9,Rock Head
+6560,id-69,11,いしあたま
+6561,id-69,12,坚硬脑袋
+6562,id-70,1,ひでり
+6563,id-70,3,가뭄
+6564,id-70,4,日照
+6565,id-70,5,Sécheresse
+6566,id-70,6,Dürre
+6567,id-70,7,Sequía
+6568,id-70,8,Siccità
+6569,id-70,9,Drought
+6570,id-70,11,ひでり
+6571,id-70,12,日照
+6572,id-71,1,ありじごく
+6573,id-71,3,개미지옥
+6574,id-71,4,沙穴
+6575,id-71,5,Piège Sable
+6576,id-71,6,Ausweglos
+6577,id-71,7,Trampa Arena
+6578,id-71,8,Trappoarena
+6579,id-71,9,Arena Trap
+6580,id-71,11,ありじごく
+6581,id-71,12,沙穴
+6582,id-72,1,やるき
+6583,id-72,3,의기양양
+6584,id-72,4,幹勁
+6585,id-72,5,Esprit Vital
+6586,id-72,6,Munterkeit
+6587,id-72,7,Espíritu Vital
+6588,id-72,8,Spiritovivo
+6589,id-72,9,Vital Spirit
+6590,id-72,11,やるき
+6591,id-72,12,干劲
+6592,id-73,1,しろいけむり
+6593,id-73,3,하얀연기
+6594,id-73,4,白色煙霧
+6595,id-73,5,Écran Fumée
+6596,id-73,6,Pulverrauch
+6597,id-73,7,Humo Blanco
+6598,id-73,8,Fumochiaro
+6599,id-73,9,White Smoke
+6600,id-73,11,しろいけむり
+6601,id-73,12,白色烟雾
+6602,id-74,1,ヨガパワー
+6603,id-74,3,순수한힘
+6604,id-74,4,瑜伽之力
+6605,id-74,5,Force Pure
+6606,id-74,6,Mentalkraft
+6607,id-74,7,Energía Pura
+6608,id-74,8,Forzapura
+6609,id-74,9,Pure Power
+6610,id-74,11,ヨガパワー
+6611,id-74,12,瑜伽之力
+6612,id-75,1,シェルアーマー
+6613,id-75,3,조가비갑옷
+6614,id-75,4,硬殼盔甲
+6615,id-75,5,Coque Armure
+6616,id-75,6,Panzerhaut
+6617,id-75,7,Caparazón
+6618,id-75,8,Guscioscudo
+6619,id-75,9,Shell Armor
+6620,id-75,11,シェルアーマー
+6621,id-75,12,硬壳盔甲
+6622,id-76,1,エアロック
+6623,id-76,3,에어록
+6624,id-76,4,氣閘
+6625,id-76,5,Air Lock
+6626,id-76,6,Klimaschutz
+6627,id-76,7,Bucle Aire
+6628,id-76,8,Riparo
+6629,id-76,9,Air Lock
+6630,id-76,11,エアロック
+6631,id-76,12,气闸
+6632,id-77,1,ちどりあし
+6633,id-77,3,갈지자걸음
+6634,id-77,4,蹣跚
+6635,id-77,5,Pieds Confus
+6636,id-77,6,Fußangel
+6637,id-77,7,Tumbos
+6638,id-77,8,Intricopiedi
+6639,id-77,9,Tangled Feet
+6640,id-77,11,ちどりあし
+6641,id-77,12,蹒跚
+6642,id-78,1,でんきエンジン
+6643,id-78,3,전기엔진
+6644,id-78,4,電氣引擎
+6645,id-78,5,Motorisé
+6646,id-78,6,Starthilfe
+6647,id-78,7,Electromotor
+6648,id-78,8,Elettrorapid
+6649,id-78,9,Motor Drive
+6650,id-78,11,でんきエンジン
+6651,id-78,12,电气引擎
+6652,id-79,1,とうそうしん
+6653,id-79,3,투쟁심
+6654,id-79,4,鬥爭心
+6655,id-79,5,Rivalité
+6656,id-79,6,Rivalität
+6657,id-79,7,Rivalidad
+6658,id-79,8,Antagonismo
+6659,id-79,9,Rivalry
+6660,id-79,11,とうそうしん
+6661,id-79,12,斗争心
+6662,id-80,1,ふくつのこころ
+6663,id-80,3,불굴의마음
+6664,id-80,4,不屈之心
+6665,id-80,5,Impassible
+6666,id-80,6,Felsenfest
+6667,id-80,7,Impasible
+6668,id-80,8,Cuordeciso
+6669,id-80,9,Steadfast
+6670,id-80,11,ふくつのこころ
+6671,id-80,12,不屈之心
+6672,id-81,1,ゆきがくれ
+6673,id-81,3,눈숨기
+6674,id-81,4,雪隱
+6675,id-81,5,Rideau Neige
+6676,id-81,6,Schneemantel
+6677,id-81,7,Manto Níveo
+6678,id-81,8,Mantelneve
+6679,id-81,9,Snow Cloak
+6680,id-81,11,ゆきがくれ
+6681,id-81,12,雪隐
+6682,id-82,1,くいしんぼう
+6683,id-82,3,먹보
+6684,id-82,4,貪吃鬼
+6685,id-82,5,Gloutonnerie
+6686,id-82,6,Völlerei
+6687,id-82,7,Gula
+6688,id-82,8,Voracità
+6689,id-82,9,Gluttony
+6690,id-82,11,くいしんぼう
+6691,id-82,12,贪吃鬼
+6692,id-83,1,いかりのつぼ
+6693,id-83,3,분노의경혈
+6694,id-83,4,憤怒穴位
+6695,id-83,5,Colérique
+6696,id-83,6,Kurzschluss
+6697,id-83,7,Irascible
+6698,id-83,8,Grancollera
+6699,id-83,9,Anger Point
+6700,id-83,11,いかりのつぼ
+6701,id-83,12,愤怒穴位
+6702,id-84,1,かるわざ
+6703,id-84,3,곡예
+6704,id-84,4,輕裝
+6705,id-84,5,Délestage
+6706,id-84,6,Entlastung
+6707,id-84,7,Liviano
+6708,id-84,8,Agiltecnica
+6709,id-84,9,Unburden
+6710,id-84,11,かるわざ
+6711,id-84,12,轻装
+6712,id-85,1,たいねつ
+6713,id-85,3,내열
+6714,id-85,4,耐熱
+6715,id-85,5,Ignifugé
+6716,id-85,6,Hitzeschutz
+6717,id-85,7,Ignífugo
+6718,id-85,8,Antifuoco
+6719,id-85,9,Heatproof
+6720,id-85,11,たいねつ
+6721,id-85,12,耐热
+6722,id-86,1,たんじゅん
+6723,id-86,3,단순
+6724,id-86,4,單純
+6725,id-86,5,Simple
+6726,id-86,6,Wankelmut
+6727,id-86,7,Simple
+6728,id-86,8,Disinvoltura
+6729,id-86,9,Simple
+6730,id-86,11,たんじゅん
+6731,id-86,12,单纯
+6732,id-87,1,かんそうはだ
+6733,id-87,3,건조피부
+6734,id-87,4,乾燥皮膚
+6735,id-87,5,Peau Sèche
+6736,id-87,6,Trockenheit
+6737,id-87,7,Piel Seca
+6738,id-87,8,Pellearsa
+6739,id-87,9,Dry Skin
+6740,id-87,11,かんそうはだ
+6741,id-87,12,干燥皮肤
+6742,id-88,1,ダウンロード
+6743,id-88,3,다운로드
+6744,id-88,4,下載
+6745,id-88,5,Télécharge
+6746,id-88,6,Download
+6747,id-88,7,Descarga
+6748,id-88,8,Download
+6749,id-88,9,Download
+6750,id-88,11,ダウンロード
+6751,id-88,12,下载
+6752,id-89,1,てつのこぶし
+6753,id-89,3,철주먹
+6754,id-89,4,鐵拳
+6755,id-89,5,Poing de Fer
+6756,id-89,6,Eisenfaust
+6757,id-89,7,Puño Férreo
+6758,id-89,8,Ferropugno
+6759,id-89,9,Iron Fist
+6760,id-89,11,てつのこぶし
+6761,id-89,12,铁拳
+6762,id-90,1,ポイズンヒール
+6763,id-90,3,포이즌힐
+6764,id-90,4,毒療
+6765,id-90,5,Soin Poison
+6766,id-90,6,Aufheber
+6767,id-90,7,Antídoto
+6768,id-90,8,Velencura
+6769,id-90,9,Poison Heal
+6770,id-90,11,ポイズンヒール
+6771,id-90,12,毒疗
+6772,id-91,1,てきおうりょく
+6773,id-91,3,적응력
+6774,id-91,4,適應力
+6775,id-91,5,Adaptabilité
+6776,id-91,6,Anpassung
+6777,id-91,7,Adaptable
+6778,id-91,8,Adattabilità
+6779,id-91,9,Adaptability
+6780,id-91,11,てきおうりょく
+6781,id-91,12,适应力
+6782,id-92,1,スキルリンク
+6783,id-92,3,스킬링크
+6784,id-92,4,連續攻擊
+6785,id-92,5,Multi-Coups
+6786,id-92,6,Wertelink
+6787,id-92,7,Encadenado
+6788,id-92,8,Abillegame
+6789,id-92,9,Skill Link
+6790,id-92,11,スキルリンク
+6791,id-92,12,连续攻击
+6792,id-93,1,うるおいボディ
+6793,id-93,3,촉촉바디
+6794,id-93,4,濕潤之軀
+6795,id-93,5,Hydratation
+6796,id-93,6,Hydration
+6797,id-93,7,Hidratación
+6798,id-93,8,Idratazione
+6799,id-93,9,Hydration
+6800,id-93,11,うるおいボディ
+6801,id-93,12,湿润之躯
+6802,id-94,1,サンパワー
+6803,id-94,3,선파워
+6804,id-94,4,太陽之力
+6805,id-94,5,Force Soleil
+6806,id-94,6,Solarkraft
+6807,id-94,7,Poder Solar
+6808,id-94,8,Solarpotere
+6809,id-94,9,Solar Power
+6810,id-94,11,サンパワー
+6811,id-94,12,太阳之力
+6812,id-95,1,はやあし
+6813,id-95,3,속보
+6814,id-95,4,飛毛腿
+6815,id-95,5,Pied Véloce
+6816,id-95,6,Rasanz
+6817,id-95,7,Pies Rápidos
+6818,id-95,8,Piedisvelti
+6819,id-95,9,Quick Feet
+6820,id-95,11,はやあし
+6821,id-95,12,飞毛腿
+6822,id-96,1,ノーマルスキン
+6823,id-96,3,노말스킨
+6824,id-96,4,一般皮膚
+6825,id-96,5,Normalise
+6826,id-96,6,Regulierung
+6827,id-96,7,Normalidad
+6828,id-96,8,Normalità
+6829,id-96,9,Normalize
+6830,id-96,11,ノーマルスキン
+6831,id-96,12,一般皮肤
+6832,id-97,1,スナイパー
+6833,id-97,3,스나이퍼
+6834,id-97,4,狙擊手
+6835,id-97,5,Sniper
+6836,id-97,6,Superschütze
+6837,id-97,7,Francotirador
+6838,id-97,8,Cecchino
+6839,id-97,9,Sniper
+6840,id-97,11,スナイパー
+6841,id-97,12,狙击手
+6842,id-98,1,マジックガード
+6843,id-98,3,매직가드
+6844,id-98,4,魔法防守
+6845,id-98,5,Garde Magik
+6846,id-98,6,Magieschild
+6847,id-98,7,Muro Mágico
+6848,id-98,8,Magicscudo
+6849,id-98,9,Magic Guard
+6850,id-98,11,マジックガード
+6851,id-98,12,魔法防守
+6852,id-99,1,ノーガード
+6853,id-99,3,노가드
+6854,id-99,4,無防守
+6855,id-99,5,Annule Garde
+6856,id-99,6,Schildlos
+6857,id-99,7,Indefenso
+6858,id-99,8,Nullodifesa
+6859,id-99,9,No Guard
+6860,id-99,11,ノーガード
+6861,id-99,12,无防守
+6862,id-100,1,あとだし
+6863,id-100,3,시간벌기
+6864,id-100,4,慢出
+6865,id-100,5,Frein
+6866,id-100,6,Zeitspiel
+6867,id-100,7,Rezagado
+6868,id-100,8,Rallentatore
+6869,id-100,9,Stall
+6870,id-100,11,あとだし
+6871,id-100,12,慢出
+6872,id-101,1,テクニシャン
+6873,id-101,3,테크니션
+6874,id-101,4,技術高手
+6875,id-101,5,Technicien
+6876,id-101,6,Techniker
+6877,id-101,7,Experto
+6878,id-101,8,Tecnico
+6879,id-101,9,Technician
+6880,id-101,11,テクニシャン
+6881,id-101,12,技术高手
+6882,id-102,1,リーフガード
+6883,id-102,3,리프가드
+6884,id-102,4,葉子防守
+6885,id-102,5,Feuille Garde
+6886,id-102,6,Floraschild
+6887,id-102,7,Defensa Hoja
+6888,id-102,8,Fogliamanto
+6889,id-102,9,Leaf Guard
+6890,id-102,11,リーフガード
+6891,id-102,12,叶子防守
+6892,id-103,1,ぶきよう
+6893,id-103,3,서투름
+6894,id-103,4,笨拙
+6895,id-103,5,Maladresse
+6896,id-103,6,Tollpatsch
+6897,id-103,7,Zoquete
+6898,id-103,8,Impaccio
+6899,id-103,9,Klutz
+6900,id-103,11,ぶきよう
+6901,id-103,12,笨拙
+6902,id-104,1,かたやぶり
+6903,id-104,3,틀깨기
+6904,id-104,4,破格
+6905,id-104,5,Brise Moule
+6906,id-104,6,Überbrückung
+6907,id-104,7,Rompemoldes
+6908,id-104,8,Rompiforma
+6909,id-104,9,Mold Breaker
+6910,id-104,11,かたやぶり
+6911,id-104,12,破格
+6912,id-105,1,きょううん
+6913,id-105,3,대운
+6914,id-105,4,超幸運
+6915,id-105,5,Chanceux
+6916,id-105,6,Glückspilz
+6917,id-105,7,Afortunado
+6918,id-105,8,Supersorte
+6919,id-105,9,Super Luck
+6920,id-105,11,きょううん
+6921,id-105,12,超幸运
+6922,id-106,1,ゆうばく
+6923,id-106,3,유폭
+6924,id-106,4,引爆
+6925,id-106,5,Boom Final
+6926,id-106,6,Finalschlag
+6927,id-106,7,Detonación
+6928,id-106,8,Scoppio
+6929,id-106,9,Aftermath
+6930,id-106,11,ゆうばく
+6931,id-106,12,引爆
+6932,id-107,1,きけんよち
+6933,id-107,3,위험예지
+6934,id-107,4,危險預知
+6935,id-107,5,Anticipation
+6936,id-107,6,Vorahnung
+6937,id-107,7,Anticipación
+6938,id-107,8,Presagio
+6939,id-107,9,Anticipation
+6940,id-107,11,きけんよち
+6941,id-107,12,危险预知
+6942,id-108,1,よちむ
+6943,id-108,3,예지몽
+6944,id-108,4,預知夢
+6945,id-108,5,Prédiction
+6946,id-108,6,Vorwarnung
+6947,id-108,7,Alerta
+6948,id-108,8,Premonizione
+6949,id-108,9,Forewarn
+6950,id-108,11,よちむ
+6951,id-108,12,预知梦
+6952,id-109,1,てんねん
+6953,id-109,3,천진
+6954,id-109,4,純樸
+6955,id-109,5,Inconscient
+6956,id-109,6,Unkenntnis
+6957,id-109,7,Ignorante
+6958,id-109,8,Imprudenza
+6959,id-109,9,Unaware
+6960,id-109,11,てんねん
+6961,id-109,12,纯朴
+6962,id-110,1,いろめがね
+6963,id-110,3,색안경
+6964,id-110,4,有色眼鏡
+6965,id-110,5,Lentiteintée
+6966,id-110,6,Aufwertung
+6967,id-110,7,Cromolente
+6968,id-110,8,Lentifumé
+6969,id-110,9,Tinted Lens
+6970,id-110,11,いろめがね
+6971,id-110,12,有色眼镜
+6972,id-111,1,フィルター
+6973,id-111,3,필터
+6974,id-111,4,過濾
+6975,id-111,5,Filtre
+6976,id-111,6,Filter
+6977,id-111,7,Filtro
+6978,id-111,8,Filtro
+6979,id-111,9,Filter
+6980,id-111,11,フィルター
+6981,id-111,12,过滤
+6982,id-112,1,スロースタート
+6983,id-112,3,슬로스타트
+6984,id-112,4,慢啟動
+6985,id-112,5,Début Calme
+6986,id-112,6,Saumselig
+6987,id-112,7,Inicio Lento
+6988,id-112,8,Lentoinizio
+6989,id-112,9,Slow Start
+6990,id-112,11,スロースタート
+6991,id-112,12,慢启动
+6992,id-113,1,きもったま
+6993,id-113,3,배짱
+6994,id-113,4,膽量
+6995,id-113,5,Querelleur
+6996,id-113,6,Rauflust
+6997,id-113,7,Intrépido
+6998,id-113,8,Nervisaldi
+6999,id-113,9,Scrappy
+7000,id-113,11,きもったま
+7001,id-113,12,胆量
+7002,id-114,1,よびみず
+7003,id-114,3,마중물
+7004,id-114,4,引水
+7005,id-114,5,Lavabo
+7006,id-114,6,Sturmsog
+7007,id-114,7,Colector
+7008,id-114,8,Acquascolo
+7009,id-114,9,Storm Drain
+7010,id-114,11,よびみず
+7011,id-114,12,引水
+7012,id-115,1,アイスボディ
+7013,id-115,3,아이스바디
+7014,id-115,4,冰凍之軀
+7015,id-115,5,Corps Gel
+7016,id-115,6,Eishaut
+7017,id-115,7,Gélido
+7018,id-115,8,Corpogelo
+7019,id-115,9,Ice Body
+7020,id-115,11,アイスボディ
+7021,id-115,12,冰冻之躯
+7022,id-116,1,ハードロック
+7023,id-116,3,하드록
+7024,id-116,4,堅硬岩石
+7025,id-116,5,Solide Roc
+7026,id-116,6,Felskern
+7027,id-116,7,Roca Sólida
+7028,id-116,8,Solidroccia
+7029,id-116,9,Solid Rock
+7030,id-116,11,ハードロック
+7031,id-116,12,坚硬岩石
+7032,id-117,1,ゆきふらし
+7033,id-117,3,눈퍼뜨리기
+7034,id-117,4,降雪
+7035,id-117,5,Alerte Neige
+7036,id-117,6,Hagelalarm
+7037,id-117,7,Nevada
+7038,id-117,8,Scendineve
+7039,id-117,9,Snow Warning
+7040,id-117,11,ゆきふらし
+7041,id-117,12,降雪
+7042,id-118,1,みつあつめ
+7043,id-118,3,꿀모으기
+7044,id-118,4,採蜜
+7045,id-118,5,Cherche Miel
+7046,id-118,6,Honigmaul
+7047,id-118,7,Recogemiel
+7048,id-118,8,Mielincetta
+7049,id-118,9,Honey Gather
+7050,id-118,11,みつあつめ
+7051,id-118,12,采蜜
+7052,id-119,1,おみとおし
+7053,id-119,3,통찰
+7054,id-119,4,察覺
+7055,id-119,5,Fouille
+7056,id-119,6,Schnüffler
+7057,id-119,7,Cacheo
+7058,id-119,8,Indagine
+7059,id-119,9,Frisk
+7060,id-119,11,おみとおし
+7061,id-119,12,察觉
+7062,id-120,1,すてみ
+7063,id-120,3,이판사판
+7064,id-120,4,捨身
+7065,id-120,5,Téméraire
+7066,id-120,6,Achtlos
+7067,id-120,7,Audaz
+7068,id-120,8,Temerarietà
+7069,id-120,9,Reckless
+7070,id-120,11,すてみ
+7071,id-120,12,舍身
+7072,id-121,1,マルチタイプ
+7073,id-121,3,멀티타입
+7074,id-121,4,多屬性
+7075,id-121,5,Multi-Type
+7076,id-121,6,Variabilität
+7077,id-121,7,Multitipo
+7078,id-121,8,Multitipo
+7079,id-121,9,Multitype
+7080,id-121,11,マルチタイプ
+7081,id-121,12,多属性
+7082,id-122,1,フラワーギフト
+7083,id-122,3,플라워기프트
+7084,id-122,4,花之禮
+7085,id-122,5,Don Floral
+7086,id-122,6,Pflanzengabe
+7087,id-122,7,Don Floral
+7088,id-122,8,Regalfiore
+7089,id-122,9,Flower Gift
+7090,id-122,11,フラワーギフト
+7091,id-122,12,花之礼
+7092,id-123,1,ナイトメア
+7093,id-123,3,나이트메어
+7094,id-123,4,夢魘
+7095,id-123,5,Mauvais Rêve
+7096,id-123,6,Alptraum
+7097,id-123,7,Mal Sueño
+7098,id-123,8,Sogniamari
+7099,id-123,9,Bad Dreams
+7100,id-123,11,ナイトメア
+7101,id-123,12,梦魇
+7102,id-124,1,わるいてぐせ
+7103,id-124,3,나쁜손버릇
+7104,id-124,4,順手牽羊
+7105,id-124,5,Pickpocket
+7106,id-124,6,Langfinger
+7107,id-124,7,Hurto
+7108,id-124,8,Arraffalesto
+7109,id-124,9,Pickpocket
+7110,id-124,11,わるいてぐせ
+7111,id-124,12,顺手牵羊
+7112,id-125,1,ちからずく
+7113,id-125,3,우격다짐
+7114,id-125,4,強行
+7115,id-125,5,Sans Limite
+7116,id-125,6,Rohe Gewalt
+7117,id-125,7,Potencia Bruta
+7118,id-125,8,Forzabruta
+7119,id-125,9,Sheer Force
+7120,id-125,11,ちからずく
+7121,id-125,12,强行
+7122,id-126,1,あまのじゃく
+7123,id-126,3,심술꾸러기
+7124,id-126,4,唱反調
+7125,id-126,5,Contestation
+7126,id-126,6,Umkehrung
+7127,id-126,7,Respondón
+7128,id-126,8,Inversione
+7129,id-126,9,Contrary
+7130,id-126,11,あまのじゃく
+7131,id-126,12,唱反调
+7132,id-127,1,きんちょうかん
+7133,id-127,3,긴장감
+7134,id-127,4,緊張感
+7135,id-127,5,Tension
+7136,id-127,6,Anspannung
+7137,id-127,7,Nerviosismo
+7138,id-127,8,Agitazione
+7139,id-127,9,Unnerve
+7140,id-127,11,きんちょうかん
+7141,id-127,12,紧张感
+7142,id-128,1,まけんき
+7143,id-128,3,오기
+7144,id-128,4,不服輸
+7145,id-128,5,Acharné
+7146,id-128,6,Siegeswille
+7147,id-128,7,Competitivo
+7148,id-128,8,Agonismo
+7149,id-128,9,Defiant
+7150,id-128,11,まけんき
+7151,id-128,12,不服输
+7152,id-129,1,よわき
+7153,id-129,3,무기력
+7154,id-129,4,軟弱
+7155,id-129,5,Défaitiste
+7156,id-129,6,Schwächling
+7157,id-129,7,Flaqueza
+7158,id-129,8,Sconforto
+7159,id-129,9,Defeatist
+7160,id-129,11,よわき
+7161,id-129,12,软弱
+7162,id-130,1,のろわれボディ
+7163,id-130,3,저주받은바디
+7164,id-130,4,詛咒之軀
+7165,id-130,5,Corps Maudit
+7166,id-130,6,Tastfluch
+7167,id-130,7,Cuerpo Maldito
+7168,id-130,8,Corpofunesto
+7169,id-130,9,Cursed Body
+7170,id-130,11,のろわれボディ
+7171,id-130,12,诅咒之躯
+7172,id-131,1,いやしのこころ
+7173,id-131,3,치유의마음
+7174,id-131,4,治癒之心
+7175,id-131,5,Cœur Soin
+7176,id-131,6,Heilherz
+7177,id-131,7,Alma Cura
+7178,id-131,8,Curacuore
+7179,id-131,9,Healer
+7180,id-131,11,いやしのこころ
+7181,id-131,12,治愈之心
+7182,id-132,1,フレンドガード
+7183,id-132,3,프렌드가드
+7184,id-132,4,友情防守
+7185,id-132,5,Garde-Ami
+7186,id-132,6,Freundeshut
+7187,id-132,7,Compiescolta
+7188,id-132,8,Amicoscudo
+7189,id-132,9,Friend Guard
+7190,id-132,11,フレンドガード
+7191,id-132,12,友情防守
+7192,id-133,1,くだけるよろい
+7193,id-133,3,깨어진갑옷
+7194,id-133,4,碎裂鎧甲
+7195,id-133,5,Armurouillée
+7196,id-133,6,Bruchrüstung
+7197,id-133,7,Armadura Frágil
+7198,id-133,8,Sottilguscio
+7199,id-133,9,Weak Armor
+7200,id-133,11,くだけるよろい
+7201,id-133,12,碎裂铠甲
+7202,id-134,1,ヘヴィメタル
+7203,id-134,3,헤비메탈
+7204,id-134,4,重金屬
+7205,id-134,5,Heavy Metal
+7206,id-134,6,Schwermetall
+7207,id-134,7,Metal Pesado
+7208,id-134,8,Metalpesante
+7209,id-134,9,Heavy Metal
+7210,id-134,11,ヘヴィメタル
+7211,id-134,12,重金属
+7212,id-135,1,ライトメタル
+7213,id-135,3,라이트메탈
+7214,id-135,4,輕金屬
+7215,id-135,5,Light Metal
+7216,id-135,6,Leichtmetall
+7217,id-135,7,Metal Liviano
+7218,id-135,8,Metalleggero
+7219,id-135,9,Light Metal
+7220,id-135,11,ライトメタル
+7221,id-135,12,轻金属
+7222,id-136,1,マルチスケイル
+7223,id-136,3,멀티스케일
+7224,id-136,4,多重鱗片
+7225,id-136,5,Multiécaille
+7226,id-136,6,Multischuppe
+7227,id-136,7,Multiescamas
+7228,id-136,8,Multisquame
+7229,id-136,9,Multiscale
+7230,id-136,11,マルチスケイル
+7231,id-136,12,多重鳞片
+7232,id-137,1,どくぼうそう
+7233,id-137,3,독폭주
+7234,id-137,4,中毒激升
+7235,id-137,5,Rage Poison
+7236,id-137,6,Giftwahn
+7237,id-137,7,Ímpetu Tóxico
+7238,id-137,8,Velenimpeto
+7239,id-137,9,Toxic Boost
+7240,id-137,11,どくぼうそう
+7241,id-137,12,中毒激升
+7242,id-138,1,ねつぼうそう
+7243,id-138,3,열폭주
+7244,id-138,4,受熱激升
+7245,id-138,5,Rage Brûlure
+7246,id-138,6,Hitzewahn
+7247,id-138,7,Ímpetu Ardiente
+7248,id-138,8,Bruciaimpeto
+7249,id-138,9,Flare Boost
+7250,id-138,11,ねつぼうそう
+7251,id-138,12,受热激升
+7252,id-139,1,しゅうかく
+7253,id-139,3,수확
+7254,id-139,4,收穫
+7255,id-139,5,Récolte
+7256,id-139,6,Reiche Ernte
+7257,id-139,7,Cosecha
+7258,id-139,8,Coglibacche
+7259,id-139,9,Harvest
+7260,id-139,11,しゅうかく
+7261,id-139,12,收获
+7262,id-140,1,テレパシー
+7263,id-140,3,텔레파시
+7264,id-140,4,心靈感應
+7265,id-140,5,Télépathe
+7266,id-140,6,Telepathie
+7267,id-140,7,Telepatía
+7268,id-140,8,Telepatia
+7269,id-140,9,Telepathy
+7270,id-140,11,テレパシー
+7271,id-140,12,心灵感应
+7272,id-141,1,ムラっけ
+7273,id-141,3,변덕쟁이
+7274,id-141,4,心情不定
+7275,id-141,5,Lunatique
+7276,id-141,6,Gefühlswippe
+7277,id-141,7,Veleta
+7278,id-141,8,Altalena
+7279,id-141,9,Moody
+7280,id-141,11,ムラっけ
+7281,id-141,12,心情不定
+7282,id-142,1,ぼうじん
+7283,id-142,3,방진
+7284,id-142,4,防塵
+7285,id-142,5,Envelocape
+7286,id-142,6,Partikelschutz
+7287,id-142,7,Funda
+7288,id-142,8,Copricapo
+7289,id-142,9,Overcoat
+7290,id-142,11,ぼうじん
+7291,id-142,12,防尘
+7292,id-143,1,どくしゅ
+7293,id-143,3,독수
+7294,id-143,4,毒手
+7295,id-143,5,Toxitouche
+7296,id-143,6,Giftgriff
+7297,id-143,7,Toque Tóxico
+7298,id-143,8,Velentocco
+7299,id-143,9,Poison Touch
+7300,id-143,11,どくしゅ
+7301,id-143,12,毒手
+7302,id-144,1,さいせいりょく
+7303,id-144,3,재생력
+7304,id-144,4,再生力
+7305,id-144,5,Régé-Force
+7306,id-144,6,Belebekraft
+7307,id-144,7,Regeneración
+7308,id-144,8,Rigenergia
+7309,id-144,9,Regenerator
+7310,id-144,11,さいせいりょく
+7311,id-144,12,再生力
+7312,id-145,1,はとむね
+7313,id-145,3,부풀린가슴
+7314,id-145,4,健壯胸肌
+7315,id-145,5,Cœur de Coq
+7316,id-145,6,Brustbieter
+7317,id-145,7,Sacapecho
+7318,id-145,8,Pettinfuori
+7319,id-145,9,Big Pecks
+7320,id-145,11,はとむね
+7321,id-145,12,健壮胸肌
+7322,id-146,1,すなかき
+7323,id-146,3,모래헤치기
+7324,id-146,4,撥沙
+7325,id-146,5,Baigne Sable
+7326,id-146,6,Sandscharrer
+7327,id-146,7,Ímpetu Arena
+7328,id-146,8,Remasabbia
+7329,id-146,9,Sand Rush
+7330,id-146,11,すなかき
+7331,id-146,12,拨沙
+7332,id-147,1,ミラクルスキン
+7333,id-147,3,미라클스킨
+7334,id-147,4,奇跡皮膚
+7335,id-147,5,Peau Miracle
+7336,id-147,6,Wunderhaut
+7337,id-147,7,Piel Milagro
+7338,id-147,8,Splendicute
+7339,id-147,9,Wonder Skin
+7340,id-147,11,ミラクルスキン
+7341,id-147,12,奇迹皮肤
+7342,id-148,1,アナライズ
+7343,id-148,3,애널라이즈
+7344,id-148,4,分析
+7345,id-148,5,Analyste
+7346,id-148,6,Analyse
+7347,id-148,7,Cálculo Final
+7348,id-148,8,Ponderazione
+7349,id-148,9,Analytic
+7350,id-148,11,アナライズ
+7351,id-148,12,分析
+7352,id-149,1,イリュージョン
+7353,id-149,3,일루전
+7354,id-149,4,幻覺
+7355,id-149,5,Illusion
+7356,id-149,6,Trugbild
+7357,id-149,7,Ilusión
+7358,id-149,8,Illusione
+7359,id-149,9,Illusion
+7360,id-149,11,イリュージョン
+7361,id-149,12,幻觉
+7362,id-150,1,かわりもの
+7363,id-150,3,괴짜
+7364,id-150,4,變身者
+7365,id-150,5,Imposteur
+7366,id-150,6,Doppelgänger
+7367,id-150,7,Impostor
+7368,id-150,8,Sosia
+7369,id-150,9,Imposter
+7370,id-150,11,かわりもの
+7371,id-150,12,变身者
+7372,id-151,1,すりぬけ
+7373,id-151,3,틈새포착
+7374,id-151,4,穿透
+7375,id-151,5,Infiltration
+7376,id-151,6,Schwebedurch
+7377,id-151,7,Allanamiento
+7378,id-151,8,Intrapasso
+7379,id-151,9,Infiltrator
+7380,id-151,11,すりぬけ
+7381,id-151,12,穿透
+7382,id-152,1,ミイラ
+7383,id-152,3,미라
+7384,id-152,4,木乃伊
+7385,id-152,5,Momie
+7386,id-152,6,Mumie
+7387,id-152,7,Momia
+7388,id-152,8,Mummia
+7389,id-152,9,Mummy
+7390,id-152,11,ミイラ
+7391,id-152,12,木乃伊
+7392,id-153,1,じしんかじょう
+7393,id-153,3,자기과신
+7394,id-153,4,自信過度
+7395,id-153,5,Impudence
+7396,id-153,6,Hochmut
+7397,id-153,7,Autoestima
+7398,id-153,8,Arroganza
+7399,id-153,9,Moxie
+7400,id-153,11,じしんかじょう
+7401,id-153,12,自信过度
+7402,id-154,1,せいぎのこころ
+7403,id-154,3,정의의마음
+7404,id-154,4,正義之心
+7405,id-154,5,Cœur Noble
+7406,id-154,6,Redlichkeit
+7407,id-154,7,Justiciero
+7408,id-154,8,Giustizia
+7409,id-154,9,Justified
+7410,id-154,11,せいぎのこころ
+7411,id-154,12,正义之心
+7412,id-155,1,びびり
+7413,id-155,3,주눅
+7414,id-155,4,膽怯
+7415,id-155,5,Phobique
+7416,id-155,6,Hasenfuß
+7417,id-155,7,Cobardía
+7418,id-155,8,Paura
+7419,id-155,9,Rattled
+7420,id-155,11,びびり
+7421,id-155,12,胆怯
+7422,id-156,1,マジックミラー
+7423,id-156,3,매직미러
+7424,id-156,4,魔法鏡
+7425,id-156,5,Miroir Magik
+7426,id-156,6,Magiespiegel
+7427,id-156,7,Espejo Mágico
+7428,id-156,8,Magispecchio
+7429,id-156,9,Magic Bounce
+7430,id-156,11,マジックミラー
+7431,id-156,12,魔法镜
+7432,id-157,1,そうしょく
+7433,id-157,3,초식
+7434,id-157,4,食草
+7435,id-157,5,Herbivore
+7436,id-157,6,Vegetarier
+7437,id-157,7,Herbívoro
+7438,id-157,8,Mangiaerba
+7439,id-157,9,Sap Sipper
+7440,id-157,11,そうしょく
+7441,id-157,12,食草
+7442,id-158,1,いたずらごころ
+7443,id-158,3,짓궂은마음
+7444,id-158,4,惡作劇之心
+7445,id-158,5,Farceur
+7446,id-158,6,Strolch
+7447,id-158,7,Bromista
+7448,id-158,8,Burla
+7449,id-158,9,Prankster
+7450,id-158,11,いたずらごころ
+7451,id-158,12,恶作剧之心
+7452,id-159,1,すなのちから
+7453,id-159,3,모래의힘
+7454,id-159,4,沙之力
+7455,id-159,5,Force Sable
+7456,id-159,6,Sandgewalt
+7457,id-159,7,Poder Arena
+7458,id-159,8,Silicoforza
+7459,id-159,9,Sand Force
+7460,id-159,11,すなのちから
+7461,id-159,12,沙之力
+7462,id-160,1,てつのトゲ
+7463,id-160,3,철가시
+7464,id-160,4,鐵刺
+7465,id-160,5,Épine de Fer
+7466,id-160,6,Eisenstachel
+7467,id-160,7,Punta Acero
+7468,id-160,8,Spineferrate
+7469,id-160,9,Iron Barbs
+7470,id-160,11,てつのトゲ
+7471,id-160,12,铁刺
+7472,id-161,1,ダルマモード
+7473,id-161,3,달마모드
+7474,id-161,4,達摩模式
+7475,id-161,5,Mode Transe
+7476,id-161,6,Trance-Modus
+7477,id-161,7,Modo Daruma
+7478,id-161,8,Stato Zen
+7479,id-161,9,Zen Mode
+7480,id-161,11,ダルマモード
+7481,id-161,12,达摩模式
+7482,id-162,1,しょうりのほし
+7483,id-162,3,승리의별
+7484,id-162,4,勝利之星
+7485,id-162,5,Victorieux
+7486,id-162,6,Triumphstern
+7487,id-162,7,Tinovictoria
+7488,id-162,8,Vittorstella
+7489,id-162,9,Victory Star
+7490,id-162,11,しょうりのほし
+7491,id-162,12,胜利之星
+7492,id-163,1,ターボブレイズ
+7493,id-163,3,터보블레이즈
+7494,id-163,4,渦輪火焰
+7495,id-163,5,Turbo Brasier
+7496,id-163,6,Turbobrand
+7497,id-163,7,Turbollama
+7498,id-163,8,Piroturbina
+7499,id-163,9,Turboblaze
+7500,id-163,11,ターボブレイズ
+7501,id-163,12,涡轮火焰
+7502,id-164,1,テラボルテージ
+7503,id-164,3,테라볼티지
+7504,id-164,4,兆級電壓
+7505,id-164,5,Téra-Voltage
+7506,id-164,6,Teravolt
+7507,id-164,7,Terravoltaje
+7508,id-164,8,Teravolt
+7509,id-164,9,Teravolt
+7510,id-164,11,テラボルテージ
+7511,id-164,12,兆级电压
+7512,id-165,1,アロマベール
+7513,id-165,3,아로마베일
+7514,id-165,4,芳香幕
+7515,id-165,5,Aroma-Voile
+7516,id-165,6,Dufthülle
+7517,id-165,7,Velo Aroma
+7518,id-165,8,Aromavelo
+7519,id-165,9,Aroma Veil
+7520,id-165,11,アロマベール
+7521,id-165,12,芳香幕
+7522,id-166,1,フラワーベール
+7523,id-166,3,플라워베일
+7524,id-166,4,花幕
+7525,id-166,5,Flora-Voile
+7526,id-166,6,Blütenhülle
+7527,id-166,7,Velo Flor
+7528,id-166,8,Fiorvelo
+7529,id-166,9,Flower Veil
+7530,id-166,11,フラワーベール
+7531,id-166,12,花幕
+7532,id-167,1,ほおぶくろ
+7533,id-167,3,볼주머니
+7534,id-167,4,頰囊
+7535,id-167,5,Bajoues
+7536,id-167,6,Backentaschen
+7537,id-167,7,Carrillo
+7538,id-167,8,Guancegonfie
+7539,id-167,9,Cheek Pouch
+7540,id-167,11,ほおぶくろ
+7541,id-167,12,颊囊
+7542,id-168,1,へんげんじざい
+7543,id-168,3,변환자재
+7544,id-168,4,變幻自如
+7545,id-168,5,Protéen
+7546,id-168,6,Wandlungskunst
+7547,id-168,7,Mutatipo
+7548,id-168,8,Mutatipo
+7549,id-168,9,Protean
+7550,id-168,11,へんげんじざい
+7551,id-168,12,变幻自如
+7552,id-169,1,ファーコート
+7553,id-169,3,퍼코트
+7554,id-169,4,毛皮大衣
+7555,id-169,5,Toison Épaisse
+7556,id-169,6,Fellkleid
+7557,id-169,7,Pelaje Recio
+7558,id-169,8,Foltopelo
+7559,id-169,9,Fur Coat
+7560,id-169,11,ファーコート
+7561,id-169,12,毛皮大衣
+7562,id-170,1,マジシャン
+7563,id-170,3,매지션
+7564,id-170,4,魔術師
+7565,id-170,5,Magicien
+7566,id-170,6,Zauberer
+7567,id-170,7,Prestidigitador
+7568,id-170,8,Prestigiatore
+7569,id-170,9,Magician
+7570,id-170,11,マジシャン
+7571,id-170,12,魔术师
+7572,id-171,1,ぼうだん
+7573,id-171,3,방탄
+7574,id-171,4,防彈
+7575,id-171,5,Pare-Balles
+7576,id-171,6,Kugelsicher
+7577,id-171,7,Antibalas
+7578,id-171,8,Antiproiettile
+7579,id-171,9,Bulletproof
+7580,id-171,11,ぼうだん
+7581,id-171,12,防弹
+7582,id-172,1,かちき
+7583,id-172,3,승기
+7584,id-172,4,好勝
+7585,id-172,5,Battant
+7586,id-172,6,Unbeugsamkeit
+7587,id-172,7,Tenacidad
+7588,id-172,8,Tenacia
+7589,id-172,9,Competitive
+7590,id-172,11,かちき
+7591,id-172,12,好胜
+7592,id-173,1,がんじょうあご
+7593,id-173,3,옹골찬턱
+7594,id-173,4,強壯之顎
+7595,id-173,5,Prognathe
+7596,id-173,6,Titankiefer
+7597,id-173,7,Mandíbula Fuerte
+7598,id-173,8,Ferromascella
+7599,id-173,9,Strong Jaw
+7600,id-173,11,がんじょうあご
+7601,id-173,12,强壮之颚
+7602,id-174,1,フリーズスキン
+7603,id-174,3,프리즈스킨
+7604,id-174,4,冰凍皮膚
+7605,id-174,5,Peau Gelée
+7606,id-174,6,Frostschicht
+7607,id-174,7,Piel Helada
+7608,id-174,8,Pellegelo
+7609,id-174,9,Refrigerate
+7610,id-174,11,フリーズスキン
+7611,id-174,12,冰冻皮肤
+7612,id-175,1,スイートベール
+7613,id-175,3,스위트베일
+7614,id-175,4,甜幕
+7615,id-175,5,Gluco-Voile
+7616,id-175,6,Zuckerhülle
+7617,id-175,7,Velo Dulce
+7618,id-175,8,Dolcevelo
+7619,id-175,9,Sweet Veil
+7620,id-175,11,スイートベール
+7621,id-175,12,甜幕
+7622,id-176,1,バトルスイッチ
+7623,id-176,3,배틀스위치
+7624,id-176,4,戰鬥切換
+7625,id-176,5,Déclic Tactique
+7626,id-176,6,Taktikwechsel
+7627,id-176,7,Cambio Táctico
+7628,id-176,8,Accendilotta
+7629,id-176,9,Stance Change
+7630,id-176,11,バトルスイッチ
+7631,id-176,12,战斗切换
+7632,id-177,1,はやてのつばさ
+7633,id-177,3,질풍날개
+7634,id-177,4,疾風之翼
+7635,id-177,5,Ailes Bourrasque
+7636,id-177,6,Orkanschwingen
+7637,id-177,7,Alas Vendaval
+7638,id-177,8,Aliraffica
+7639,id-177,9,Gale Wings
+7640,id-177,11,はやてのつばさ
+7641,id-177,12,疾风之翼
+7642,id-178,1,メガランチャー
+7643,id-178,3,메가런처
+7644,id-178,4,超級發射器
+7645,id-178,5,Méga Blaster
+7646,id-178,6,Megawumme
+7647,id-178,7,Megadisparador
+7648,id-178,8,Megalancio
+7649,id-178,9,Mega Launcher
+7650,id-178,11,メガランチャー
+7651,id-178,12,超级发射器
+7652,id-179,1,くさのけがわ
+7653,id-179,3,풀모피
+7654,id-179,4,草之毛皮
+7655,id-179,5,Toison Herbue
+7656,id-179,6,Pflanzenpelz
+7657,id-179,7,Manto Frondoso
+7658,id-179,8,Peloderba
+7659,id-179,9,Grass Pelt
+7660,id-179,11,くさのけがわ
+7661,id-179,12,草之毛皮
+7662,id-180,1,きょうせい
+7663,id-180,3,공생
+7664,id-180,4,共生
+7665,id-180,5,Symbiose
+7666,id-180,6,Nutznießer
+7667,id-180,7,Simbiosis
+7668,id-180,8,Simbiosi
+7669,id-180,9,Symbiosis
+7670,id-180,11,きょうせい
+7671,id-180,12,共生
+7672,id-181,1,かたいツメ
+7673,id-181,3,단단한발톱
+7674,id-181,4,硬爪
+7675,id-181,5,Griffe Dure
+7676,id-181,6,Krallenwucht
+7677,id-181,7,Garra Dura
+7678,id-181,8,Unghiedure
+7679,id-181,9,Tough Claws
+7680,id-181,11,かたいツメ
+7681,id-181,12,硬爪
+7682,id-182,1,フェアリースキン
+7683,id-182,3,페어리스킨
+7684,id-182,4,妖精皮膚
+7685,id-182,5,Peau Féérique
+7686,id-182,6,Feenschicht
+7687,id-182,7,Piel Feérica
+7688,id-182,8,Pellefolletto
+7689,id-182,9,Pixilate
+7690,id-182,11,フェアリースキン
+7691,id-182,12,妖精皮肤
+7692,id-183,1,ぬめぬめ
+7693,id-183,3,미끈미끈
+7694,id-183,4,黏滑
+7695,id-183,5,Poisseux
+7696,id-183,6,Viskosität
+7697,id-183,7,Baba
+7698,id-183,8,Viscosità
+7699,id-183,9,Gooey
+7700,id-183,11,ぬめぬめ
+7701,id-183,12,黏滑
+7702,id-184,1,スカイスキン
+7703,id-184,3,스카이스킨
+7704,id-184,4,飛行皮膚
+7705,id-184,5,Peau Céleste
+7706,id-184,6,Zenithaut
+7707,id-184,7,Piel Celeste
+7708,id-184,8,Pellecielo
+7709,id-184,9,Aerilate
+7710,id-184,11,スカイスキン
+7711,id-184,12,飞行皮肤
+7712,id-185,1,おやこあい
+7713,id-185,3,부자유친
+7714,id-185,4,親子愛
+7715,id-185,5,Amour Filial
+7716,id-185,6,Familienbande
+7717,id-185,7,Amor Filial
+7718,id-185,8,Amorefiliale
+7719,id-185,9,Parental Bond
+7720,id-185,11,おやこあい
+7721,id-185,12,亲子爱
+7722,id-186,1,ダークオーラ
+7723,id-186,3,다크오라
+7724,id-186,4,暗黑氣場
+7725,id-186,5,Aura Ténébreuse
+7726,id-186,6,Dunkelaura
+7727,id-186,7,Aura Oscura
+7728,id-186,8,Auratetra
+7729,id-186,9,Dark Aura
+7730,id-186,11,ダークオーラ
+7731,id-186,12,暗黑气场
+7732,id-187,1,フェアリーオーラ
+7733,id-187,3,페어리오라
+7734,id-187,4,妖精氣場
+7735,id-187,5,Aura Féérique
+7736,id-187,6,Feenaura
+7737,id-187,7,Aura Feérica
+7738,id-187,8,Aurafolletto
+7739,id-187,9,Fairy Aura
+7740,id-187,11,フェアリーオーラ
+7741,id-187,12,妖精气场
+7742,id-188,1,オーラブレイク
+7743,id-188,3,오라브레이크
+7744,id-188,4,氣場破壞
+7745,id-188,5,Aura Inversée
+7746,id-188,6,Aura-Umkehr
+7747,id-188,7,Rompeaura
+7748,id-188,8,Frangiaura
+7749,id-188,9,Aura Break
+7750,id-188,11,オーラブレイク
+7751,id-188,12,气场破坏
+7752,id-189,1,はじまりのうみ
+7753,id-189,3,시작의바다
+7754,id-189,4,始源之海
+7755,id-189,5,Mer Primaire
+7756,id-189,6,Urmeer
+7757,id-189,7,Mar del Albor
+7758,id-189,8,Mare Primordiale
+7759,id-189,9,Primordial Sea
+7760,id-189,11,はじまりのうみ
+7761,id-189,12,始源之海
+7762,id-190,1,おわりのだいち
+7763,id-190,3,끝의대지
+7764,id-190,4,終結之地
+7765,id-190,5,Terre Finale
+7766,id-190,6,Endland
+7767,id-190,7,Tierra del Ocaso
+7768,id-190,8,Terra Estrema
+7769,id-190,9,Desolate Land
+7770,id-190,11,おわりのだいち
+7771,id-190,12,终结之地
+7772,id-191,1,デルタストリーム
+7773,id-191,3,델타스트림
+7774,id-191,4,德爾塔氣流
+7775,id-191,5,Souffle Delta
+7776,id-191,6,Delta-Wind
+7777,id-191,7,Ráfaga Delta
+7778,id-191,8,Flusso Delta
+7779,id-191,9,Delta Stream
+7780,id-191,11,デルタストリーム
+7781,id-191,12,德尔塔气流
+7782,id-192,1,じきゅうりょく
+7783,id-192,3,지구력
+7784,id-192,4,持久力
+7785,id-192,5,Endurance
+7786,id-192,6,Zähigkeit
+7787,id-192,7,Firmeza
+7788,id-192,8,Sopportazione
+7789,id-192,9,Stamina
+7790,id-192,11,じきゅうりょく
+7791,id-192,12,持久力
+7792,id-193,1,にげごし
+7793,id-193,3,도망태세
+7794,id-193,4,躍躍欲逃
+7795,id-193,5,Escampette
+7796,id-193,6,Reißaus
+7797,id-193,7,Huida
+7798,id-193,8,Fuggifuggi
+7799,id-193,9,Wimp Out
+7800,id-193,11,にげごし
+7801,id-193,12,跃跃欲逃
+7802,id-194,1,ききかいひ
+7803,id-194,3,위기회피
+7804,id-194,4,危險迴避
+7805,id-194,5,Repli Tactique
+7806,id-194,6,Rückzug
+7807,id-194,7,Retirada
+7808,id-194,8,Passoindietro
+7809,id-194,9,Emergency Exit
+7810,id-194,11,ききかいひ
+7811,id-194,12,危险回避
+7812,id-195,1,みずがため
+7813,id-195,3,꾸덕꾸덕굳기
+7814,id-195,4,遇水凝固
+7815,id-195,5,Sable Humide
+7816,id-195,6,Verklumpen
+7817,id-195,7,Hidrorrefuerzo
+7818,id-195,8,Idrorinforzo
+7819,id-195,9,Water Compaction
+7820,id-195,11,みずがため
+7821,id-195,12,遇水凝固
+7822,id-196,1,ひとでなし
+7823,id-196,3,무도한행동
+7824,id-196,4,不仁不義
+7825,id-196,5,Cruauté
+7826,id-196,6,Quälerei
+7827,id-196,7,Ensañamiento
+7828,id-196,8,Spietatezza
+7829,id-196,9,Merciless
+7830,id-196,11,ひとでなし
+7831,id-196,12,不仁不义
+7832,id-197,1,リミットシールド
+7833,id-197,3,리밋실드
+7834,id-197,4,界限盾殼
+7835,id-197,5,Bouclier-Carcan
+7836,id-197,6,Limitschild
+7837,id-197,7,Escudo Limitado
+7838,id-197,8,Scudosoglia
+7839,id-197,9,Shields Down
+7840,id-197,11,リミットシールド
+7841,id-197,12,界限盾壳
+7842,id-198,1,はりこみ
+7843,id-198,3,잠복
+7844,id-198,4,監視
+7845,id-198,5,Filature
+7846,id-198,6,Beschattung
+7847,id-198,7,Vigilante
+7848,id-198,8,Sorveglianza
+7849,id-198,9,Stakeout
+7850,id-198,11,はりこみ
+7851,id-198,12,蹲守
+7852,id-199,1,すいほう
+7853,id-199,3,수포
+7854,id-199,4,水泡
+7855,id-199,5,Aquabulle
+7856,id-199,6,Wasserblase
+7857,id-199,7,Pompa
+7858,id-199,8,Bolladacqua
+7859,id-199,9,Water Bubble
+7860,id-199,11,すいほう
+7861,id-199,12,水泡
+7862,id-200,1,はがねつかい
+7863,id-200,3,강철술사
+7864,id-200,4,鋼能力者
+7865,id-200,5,Expert Acier
+7866,id-200,6,Stahlprofi
+7867,id-200,7,Acero Templado
+7868,id-200,8,Tempracciaio
+7869,id-200,9,Steelworker
+7870,id-200,11,はがねつかい
+7871,id-200,12,钢能力者
+7872,id-201,1,ぎゃくじょう
+7873,id-201,3,발끈
+7874,id-201,4,怒火沖天
+7875,id-201,5,Dracolère
+7876,id-201,6,Wutausbruch
+7877,id-201,7,Cólera
+7878,id-201,8,Furore
+7879,id-201,9,Berserk
+7880,id-201,11,ぎゃくじょう
+7881,id-201,12,怒火冲天
+7882,id-202,1,ゆきかき
+7883,id-202,3,눈치우기
+7884,id-202,4,撥雪
+7885,id-202,5,Chasse-Neige
+7886,id-202,6,Schneescharrer
+7887,id-202,7,Quitanieves
+7888,id-202,8,Spalaneve
+7889,id-202,9,Slush Rush
+7890,id-202,11,ゆきかき
+7891,id-202,12,拨雪
+7892,id-203,1,えんかく
+7893,id-203,3,원격
+7894,id-203,4,遠隔
+7895,id-203,5,Longue Portée
+7896,id-203,6,Langstrecke
+7897,id-203,7,Remoto
+7898,id-203,8,Distacco
+7899,id-203,9,Long Reach
+7900,id-203,11,えんかく
+7901,id-203,12,远隔
+7902,id-204,1,うるおいボイス
+7903,id-204,3,촉촉보이스
+7904,id-204,4,濕潤之聲
+7905,id-204,5,Hydrata-Son
+7906,id-204,6,Plätscherstimme
+7907,id-204,7,Voz Fluida
+7908,id-204,8,Idrovoce
+7909,id-204,9,Liquid Voice
+7910,id-204,11,うるおいボイス
+7911,id-204,12,湿润之声
+7912,id-205,1,ヒーリングシフト
+7913,id-205,3,힐링시프트
+7914,id-205,4,先行治療
+7915,id-205,5,Prioguérison
+7916,id-205,6,Heilwandel
+7917,id-205,7,Primer Auxilio
+7918,id-205,8,Primacura
+7919,id-205,9,Triage
+7920,id-205,11,ヒーリングシフト
+7921,id-205,12,先行治疗
+7922,id-206,1,エレキスキン
+7923,id-206,3,일렉트릭스킨
+7924,id-206,4,電氣皮膚
+7925,id-206,5,Peau Électrique
+7926,id-206,6,Elektrohaut
+7927,id-206,7,Piel Eléctrica
+7928,id-206,8,Pellelettro
+7929,id-206,9,Galvanize
+7930,id-206,11,エレキスキン
+7931,id-206,12,电气皮肤
+7932,id-207,1,サーフテール
+7933,id-207,3,서핑테일
+7934,id-207,4,衝浪之尾
+7935,id-207,5,Surf Caudal
+7936,id-207,6,Surf-Schweif
+7937,id-207,7,Cola Surf
+7938,id-207,8,Codasurf
+7939,id-207,9,Surge Surfer
+7940,id-207,11,サーフテール
+7941,id-207,12,冲浪之尾
+7942,id-208,1,ぎょぐん
+7943,id-208,3,어군
+7944,id-208,4,魚群
+7945,id-208,5,Banc
+7946,id-208,6,Fischschwarm
+7947,id-208,7,Banco
+7948,id-208,8,Banco
+7949,id-208,9,Schooling
+7950,id-208,11,ぎょぐん
+7951,id-208,12,鱼群
+7952,id-209,1,ばけのかわ
+7953,id-209,3,탈
+7954,id-209,4,畫皮
+7955,id-209,5,Fantômasque
+7956,id-209,6,Kostümspuk
+7957,id-209,7,Disfraz
+7958,id-209,8,Fantasmanto
+7959,id-209,9,Disguise
+7960,id-209,11,ばけのかわ
+7961,id-209,12,画皮
+7962,id-210,1,きずなへんげ
+7963,id-210,3,유대변화
+7964,id-210,4,牽絆變身
+7965,id-210,5,Synergie
+7966,id-210,6,Freundschaftsakt
+7967,id-210,7,Fuerte Afecto
+7968,id-210,8,Morfosintonia
+7969,id-210,9,Battle Bond
+7970,id-210,11,きずなへんげ
+7971,id-210,12,牵绊变身
+7972,id-211,1,スワームチェンジ
+7973,id-211,3,스웜체인지
+7974,id-211,4,群聚變形
+7975,id-211,5,Rassemblement
+7976,id-211,6,Scharwandel
+7977,id-211,7,Agrupamiento
+7978,id-211,8,Sciamefusione
+7979,id-211,9,Power Construct
+7980,id-211,11,スワームチェンジ
+7981,id-211,12,群聚变形
+7982,id-212,1,ふしょく
+7983,id-212,3,부식
+7984,id-212,4,腐蝕
+7985,id-212,5,Corrosion
+7986,id-212,6,Korrosion
+7987,id-212,7,Corrosión
+7988,id-212,8,Corrosione
+7989,id-212,9,Corrosion
+7990,id-212,11,ふしょく
+7991,id-212,12,腐蚀
+7992,id-213,1,ぜったいねむり
+7993,id-213,3,절대안깸
+7994,id-213,4,絕對睡眠
+7995,id-213,5,Hypersommeil
+7996,id-213,6,Dauerschlaf
+7997,id-213,7,Letargo Perenne
+7998,id-213,8,Sonno Assoluto
+7999,id-213,9,Comatose
+8000,id-213,11,ぜったいねむり
+8001,id-213,12,绝对睡眠
+8002,id-214,1,じょおうのいげん
+8003,id-214,3,여왕의위엄
+8004,id-214,4,女王的威嚴
+8005,id-214,5,Prestance Royale
+8006,id-214,6,Majestät
+8007,id-214,7,Regia Presencia
+8008,id-214,8,Regalità
+8009,id-214,9,Queenly Majesty
+8010,id-214,11,じょおうのいげん
+8011,id-214,12,女王的威严
+8012,id-215,1,とびだすなかみ
+8013,id-215,3,내용물분출
+8014,id-215,4,飛出的內在物
+8015,id-215,5,Expuls’Organes
+8016,id-215,6,Magenkrempler
+8017,id-215,7,Revés
+8018,id-215,8,Espellinterno
+8019,id-215,9,Innards Out
+8020,id-215,11,とびだすなかみ
+8021,id-215,12,飞出的内在物
+8022,id-216,1,おどりこ
+8023,id-216,3,무희
+8024,id-216,4,舞者
+8025,id-216,5,Danseuse
+8026,id-216,6,Tänzer
+8027,id-216,7,Pareja de Baile
+8028,id-216,8,Sincrodanza
+8029,id-216,9,Dancer
+8030,id-216,11,おどりこ
+8031,id-216,12,舞者
+8032,id-217,1,バッテリー
+8033,id-217,3,배터리
+8034,id-217,4,蓄電池
+8035,id-217,5,Batterie
+8036,id-217,6,Batterie
+8037,id-217,7,Batería
+8038,id-217,8,Batteria
+8039,id-217,9,Battery
+8040,id-217,11,バッテリー
+8041,id-217,12,蓄电池
+8042,id-218,1,もふもふ
+8043,id-218,3,복슬복슬
+8044,id-218,4,毛茸茸
+8045,id-218,5,Boule de Poils
+8046,id-218,6,Flauschigkeit
+8047,id-218,7,Peluche
+8048,id-218,8,Morbidone
+8049,id-218,9,Fluffy
+8050,id-218,11,もふもふ
+8051,id-218,12,毛茸茸
+8052,id-219,1,ビビッドボディ
+8053,id-219,3,비비드바디
+8054,id-219,4,鮮艷之軀
+8055,id-219,5,Corps Coloré
+8056,id-219,6,Buntkörper
+8057,id-219,7,Cuerpo Vívido
+8058,id-219,8,Corposgargiante
+8059,id-219,9,Dazzling
+8060,id-219,11,ビビッドボディ
+8061,id-219,12,鲜艳之躯
+8062,id-220,1,ソウルハート
+8063,id-220,3,소울하트
+8064,id-220,4,魂心
+8065,id-220,5,Animacœur
+8066,id-220,6,Seelenherz
+8067,id-220,7,Coránima
+8068,id-220,8,Cuoreanima
+8069,id-220,9,Soul-Heart
+8070,id-220,11,ソウルハート
+8071,id-220,12,魂心
+8072,id-221,1,カーリーヘアー
+8073,id-221,3,컬리헤어
+8074,id-221,4,捲髮
+8075,id-221,5,Mèche Rebelle
+8076,id-221,6,Lockenkopf
+8077,id-221,7,Rizos Rebeldes
+8078,id-221,8,Boccolidoro
+8079,id-221,9,Tangling Hair
+8080,id-221,11,カーリーヘアー
+8081,id-221,12,卷发
+8082,id-222,1,レシーバー
+8083,id-222,3,리시버
+8084,id-222,4,接球手
+8085,id-222,5,Receveur
+8086,id-222,6,Receiver
+8087,id-222,7,Receptor
+8088,id-222,8,Ricezione
+8089,id-222,9,Receiver
+8090,id-222,11,レシーバー
+8091,id-222,12,接球手
+8092,id-223,1,かがくのちから
+8093,id-223,3,과학의힘
+8094,id-223,4,化學之力
+8095,id-223,5,Osmose
+8096,id-223,6,Chemiekraft
+8097,id-223,7,Reacción Química
+8098,id-223,8,Forza Chimica
+8099,id-223,9,Power of Alchemy
+8100,id-223,11,かがくのちから
+8101,id-223,12,化学之力
+8102,id-224,1,ビーストブースト
+8103,id-224,3,비스트부스트
+8104,id-224,4,異獸提升
+8105,id-224,5,Boost Chimère
+8106,id-224,6,Bestien-Boost
+8107,id-224,7,Ultraimpulso
+8108,id-224,8,Ultraboost
+8109,id-224,9,Beast Boost
+8110,id-224,11,ビーストブースト
+8111,id-224,12,异兽提升
+8112,id-225,1,ＡＲシステム
+8113,id-225,3,AR시스템
+8114,id-225,4,ＡＲ系統
+8115,id-225,5,Système Alpha
+8116,id-225,6,Alpha-System
+8117,id-225,7,Sistema Alfa
+8118,id-225,8,Sistema Primevo
+8119,id-225,9,RKS System
+8120,id-225,11,ＡＲシステム
+8121,id-225,12,ＡＲ系统
+8122,id-226,1,エレキメイカー
+8123,id-226,3,일렉트릭메이커
+8124,id-226,4,電氣製造者
+8125,id-226,5,Créa-Élec
+8126,id-226,6,Elektro-Erzeuger
+8127,id-226,7,Electrogénesis
+8128,id-226,8,Elettrogenesi
+8129,id-226,9,Electric Surge
+8130,id-226,11,エレキメイカー
+8131,id-226,12,电气制造者
+8132,id-227,1,サイコメイカー
+8133,id-227,3,사이코메이커
+8134,id-227,4,精神製造者
+8135,id-227,5,Créa-Psy
+8136,id-227,6,Psycho-Erzeuger
+8137,id-227,7,Psicogénesis
+8138,id-227,8,Psicogenesi
+8139,id-227,9,Psychic Surge
+8140,id-227,11,サイコメイカー
+8141,id-227,12,精神制造者
+8142,id-228,1,ミストメイカー
+8143,id-228,3,미스트메이커
+8144,id-228,4,薄霧製造者
+8145,id-228,5,Créa-Brume
+8146,id-228,6,Nebel-Erzeuger
+8147,id-228,7,Nebulogénesis
+8148,id-228,8,Nebbiogenesi
+8149,id-228,9,Misty Surge
+8150,id-228,11,ミストメイカー
+8151,id-228,12,薄雾制造者
+8152,id-229,1,グラスメイカー
+8153,id-229,3,그래스메이커
+8154,id-229,4,青草製造者
+8155,id-229,5,Créa-Herbe
+8156,id-229,6,Gras-Erzeuger
+8157,id-229,7,Herbogénesis
+8158,id-229,8,Erbogenesi
+8159,id-229,9,Grassy Surge
+8160,id-229,11,グラスメイカー
+8161,id-229,12,青草制造者
+8162,id-230,1,メタルプロテクト
+8163,id-230,3,메탈프로텍트
+8164,id-230,4,金屬防護
+8165,id-230,5,Métallo-Garde
+8166,id-230,6,Metallprotektor
+8167,id-230,7,Guardia Metálica
+8168,id-230,8,Metalprotezione
+8169,id-230,9,Full Metal Body
+8170,id-230,11,メタルプロテクト
+8171,id-230,12,金属防护
+8172,id-231,1,ファントムガード
+8173,id-231,3,스펙터가드
+8174,id-231,4,幻影防守
+8175,id-231,5,Spectro-Bouclier
+8176,id-231,6,Phantomschutz
+8177,id-231,7,Guardia Espectro
+8178,id-231,8,Spettroguardia
+8179,id-231,9,Shadow Shield
+8180,id-231,11,ファントムガード
+8181,id-231,12,幻影防守
+8182,id-232,1,プリズムアーマー
+8183,id-232,3,프리즘아머
+8184,id-232,4,稜鏡裝甲
+8185,id-232,5,Prisme-Armure
+8186,id-232,6,Prismarüstung
+8187,id-232,7,Armadura Prisma
+8188,id-232,8,Scudoprisma
+8189,id-232,9,Prism Armor
+8190,id-232,11,プリズムアーマー
+8191,id-232,12,棱镜装甲
+8192,id-233,1,ブレインフォース
+8193,id-233,3,브레인포스
+8194,id-233,4,腦核之力
+8195,id-233,5,Cérébro-Force
+8196,id-233,6,Zerebralmacht
+8197,id-233,7,Fuerza Cerebral
+8198,id-233,8,Cerebroforza
+8199,id-233,9,Neuroforce
+8200,id-233,11,ブレインフォース
+8201,id-233,12,脑核之力
+8202,id-234,1,ふとうのけん
+8203,id-234,3,불요의검
+8204,id-234,4,不撓之劍
+8205,id-234,5,Lame Indomptable
+8206,id-234,6,Kühnes Schwert
+8207,id-234,7,Espada Indómita
+8208,id-234,8,Spada Indomita
+8209,id-234,9,Intrepid Sword
+8210,id-234,11,ふとうのけん
+8211,id-234,12,不挠之剑
+8212,id-235,1,ふくつのたて
+8213,id-235,3,불굴의방패
+8214,id-235,4,不屈之盾
+8215,id-235,5,Égide Inflexible
+8216,id-235,6,Wackerer Schild
+8217,id-235,7,Escudo Recio
+8218,id-235,8,Scudo Saldo
+8219,id-235,9,Dauntless Shield
+8220,id-235,11,ふくつのたて
+8221,id-235,12,不屈之盾
+8222,id-236,1,リベロ
+8223,id-236,3,리베로
+8224,id-236,4,自由者
+8225,id-236,5,Libéro
+8226,id-236,6,Libero
+8227,id-236,7,Líbero
+8228,id-236,8,Libero
+8229,id-236,9,Libero
+8230,id-236,11,リベロ
+8231,id-236,12,自由者
+8232,id-237,1,たまひろい
+8233,id-237,3,볼줍기
+8234,id-237,4,撿球
+8235,id-237,5,Ramasse Ball
+8236,id-237,6,Apport
+8237,id-237,7,Recogebolas
+8238,id-237,8,Raccattapalle
+8239,id-237,9,Ball Fetch
+8240,id-237,11,たまひろい
+8241,id-237,12,捡球
+8242,id-238,1,わたげ
+8243,id-238,3,솜털
+8244,id-238,4,棉絮
+8245,id-238,5,Effilochage
+8246,id-238,6,Wollflaum
+8247,id-238,7,Pelusa
+8248,id-238,8,Lanugine
+8249,id-238,9,Cotton Down
+8250,id-238,11,わたげ
+8251,id-238,12,棉絮
+8252,id-239,1,スクリューおびれ
+8253,id-239,3,스크루지느러미
+8254,id-239,4,螺旋尾鰭
+8255,id-239,5,Propulseur
+8256,id-239,6,Schraubflosse
+8257,id-239,7,Hélice Caudal
+8258,id-239,8,Elicopinna
+8259,id-239,9,Propeller Tail
+8260,id-239,11,スクリューおびれ
+8261,id-239,12,螺旋尾鳍
+8262,id-240,1,ミラーアーマー
+8263,id-240,3,미러아머
+8264,id-240,4,鏡甲
+8265,id-240,5,Armure Miroir
+8266,id-240,6,Spiegelrüstung
+8267,id-240,7,Coraza Reflejo
+8268,id-240,8,Blindospecchio
+8269,id-240,9,Mirror Armor
+8270,id-240,11,ミラーアーマー
+8271,id-240,12,镜甲
+8272,id-241,1,うのミサイル
+8273,id-241,3,그대로꿀꺽미사일
+8274,id-241,4,一口飛彈
+8275,id-241,5,Dégobage
+8276,id-241,6,Würggeschoss
+8277,id-241,7,Tragamisil
+8278,id-241,8,Inghiottimissile
+8279,id-241,9,Gulp Missile
+8280,id-241,11,うのミサイル
+8281,id-241,12,一口导弹
+8282,id-242,1,すじがねいり
+8283,id-242,3,굳건한신념
+8284,id-242,4,堅毅
+8285,id-242,5,Nerfs d’Acier
+8286,id-242,6,Stahlrückgrat
+8287,id-242,7,Acérrimo
+8288,id-242,8,Volontà di Ferro
+8289,id-242,9,Stalwart
+8290,id-242,11,すじがねいり
+8291,id-242,12,坚毅
+8292,id-243,1,じょうききかん
+8293,id-243,3,증기기관
+8294,id-243,4,蒸汽機
+8295,id-243,5,Turbine
+8296,id-243,6,Dampfantrieb
+8297,id-243,7,Combustible
+8298,id-243,8,Vapormacchina
+8299,id-243,9,Steam Engine
+8300,id-243,11,じょうききかん
+8301,id-243,12,蒸汽机
+8302,id-244,1,パンクロック
+8303,id-244,3,펑크록
+8304,id-244,4,龐克搖滾
+8305,id-244,5,Punk Rock
+8306,id-244,6,Punk Rock
+8307,id-244,7,Punk Rock
+8308,id-244,8,Punk Rock
+8309,id-244,9,Punk Rock
+8310,id-244,11,パンクロック
+8311,id-244,12,庞克摇滚
+8312,id-245,1,すなはき
+8313,id-245,3,모래뿜기
+8314,id-245,4,吐沙
+8315,id-245,5,Expul’Sable
+8316,id-245,6,Sandspeier
+8317,id-245,7,Expulsarena
+8318,id-245,8,Sputasabbia
+8319,id-245,9,Sand Spit
+8320,id-245,11,すなはき
+8321,id-245,12,吐沙
+8322,id-246,1,こおりのりんぷん
+8323,id-246,3,얼음인분
+8324,id-246,4,冰鱗粉
+8325,id-246,5,Écailles Glacées
+8326,id-246,6,Eisflügelstaub
+8327,id-246,7,Escama de Hielo
+8328,id-246,8,Geloscaglie
+8329,id-246,9,Ice Scales
+8330,id-246,11,こおりのりんぷん
+8331,id-246,12,冰鳞粉
+8332,id-247,1,じゅくせい
+8333,id-247,3,숙성
+8334,id-247,4,熟成
+8335,id-247,5,Mûrissement
+8336,id-247,6,Heranreifen
+8337,id-247,7,Maduración
+8338,id-247,8,Maturazione
+8339,id-247,9,Ripen
+8340,id-247,11,じゅくせい
+8341,id-247,12,熟成
+8342,id-248,1,アイスフェイス
+8343,id-248,3,아이스페이스
+8344,id-248,4,結凍頭
+8345,id-248,5,Tête de Gel
+8346,id-248,6,Tiefkühlkopf
+8347,id-248,7,Cara de Hielo
+8348,id-248,8,Gelofaccia
+8349,id-248,9,Ice Face
+8350,id-248,11,アイスフェイス
+8351,id-248,12,结冻头
+8352,id-249,1,パワースポット
+8353,id-249,3,파워스폿
+8354,id-249,4,能量點
+8355,id-249,5,Cercle d’Énergie
+8356,id-249,6,Kraftquelle
+8357,id-249,7,Fuente Energía
+8358,id-249,8,Fonte Energetica
+8359,id-249,9,Power Spot
+8360,id-249,11,パワースポット
+8361,id-249,12,能量点
+8362,id-250,1,ぎたい
+8363,id-250,3,의태
+8364,id-250,4,擬態
+8365,id-250,5,Mimétisme
+8366,id-250,6,Mimese
+8367,id-250,7,Mimetismo
+8368,id-250,8,Mimetismo
+8369,id-250,9,Mimicry
+8370,id-250,11,ぎたい
+8371,id-250,12,拟态
+8372,id-251,1,バリアフリー
+8373,id-251,3,배리어프리
+8374,id-251,4,除障
+8375,id-251,5,Brise-Barrière
+8376,id-251,6,Hemmungslos
+8377,id-251,7,Antibarrera
+8378,id-251,8,Annullabarriere
+8379,id-251,9,Screen Cleaner
+8380,id-251,11,バリアフリー
+8381,id-251,12,除障
+8382,id-252,1,はがねのせいしん
+8383,id-252,3,강철정신
+8384,id-252,4,鋼之意志
+8385,id-252,5,Boost Acier
+8386,id-252,6,Stählerner Wille
+8387,id-252,7,Alma Acerada
+8388,id-252,8,Spiritoferreo
+8389,id-252,9,Steely Spirit
+8390,id-252,11,はがねのせいしん
+8391,id-252,12,钢之意志
+8392,id-253,1,ほろびのボディ
+8393,id-253,3,멸망의바디
+8394,id-253,4,滅亡之軀
+8395,id-253,5,Corps Condamné
+8396,id-253,6,Unheilskörper
+8397,id-253,7,Cuerpo Mortal
+8398,id-253,8,Ultimotocco
+8399,id-253,9,Perish Body
+8400,id-253,11,ほろびのボディ
+8401,id-253,12,灭亡之躯
+8402,id-254,1,さまようたましい
+8403,id-254,3,떠도는영혼
+8404,id-254,4,遊魂
+8405,id-254,5,Âme Vagabonde
+8406,id-254,6,Rastlose Seele
+8407,id-254,7,Alma Errante
+8408,id-254,8,Anima Errante
+8409,id-254,9,Wandering Spirit
+8410,id-254,11,さまようたましい
+8411,id-254,12,游魂
+8412,id-255,1,ごりむちゅう
+8413,id-255,3,무아지경
+8414,id-255,4,一猩一意
+8415,id-255,5,Entêtement
+8416,id-255,6,Affenfokus
+8417,id-255,7,Monotema
+8418,id-255,8,Vigorilla
+8419,id-255,9,Gorilla Tactics
+8420,id-255,11,ごりむちゅう
+8421,id-255,12,一猩一意
+8422,id-256,1,かがくへんかガス
+8423,id-256,3,화학변화가스
+8424,id-256,4,化學變化氣體
+8425,id-256,5,Gaz Inhibiteur
+8426,id-256,6,Reaktionsgas
+8427,id-256,7,Gas Reactivo
+8428,id-256,8,Gas Reagente
+8429,id-256,9,Neutralizing Gas
+8430,id-256,11,かがくへんかガス
+8431,id-256,12,化学变化气体
+8432,id-257,1,パステルベール
+8433,id-257,3,파스텔베일
+8434,id-257,4,粉彩護幕
+8435,id-257,5,Voile Pastel
+8436,id-257,6,Pastellhülle
+8437,id-257,7,Velo Pastel
+8438,id-257,8,Pastelvelo
+8439,id-257,9,Pastel Veil
+8440,id-257,11,パステルベール
+8441,id-257,12,粉彩护幕
+8442,id-258,1,はらぺこスイッチ
+8443,id-258,3,꼬르륵스위치
+8444,id-258,4,飽了又餓
+8445,id-258,5,Déclic Fringale
+8446,id-258,6,Heißhunger
+8447,id-258,7,Mutapetito
+8448,id-258,8,Pancialterna
+8449,id-258,9,Hunger Switch
+8450,id-258,11,はらぺこスイッチ
+8451,id-258,12,饱了又饿
+8452,id-259,1,クイックドロウ
+8453,id-259,3,퀵드로
+8454,id-259,4,速擊
+8455,id-259,5,Tir Vif
+8456,id-259,6,Schnellschuss
+8457,id-259,7,Mano Rápida
+8458,id-259,8,Colpolesto
+8459,id-259,9,Quick Draw
+8460,id-259,11,クイックドロウ
+8461,id-259,12,速击
+8462,id-260,1,ふかしのこぶし
+8463,id-260,3,보이지않는주먹
+8464,id-260,4,無形拳
+8465,id-260,5,Poing Invisible
+8466,id-260,6,Verborgene Faust
+8467,id-260,7,Puño Invisible
+8468,id-260,8,Pugni Invisibili
+8469,id-260,9,Unseen Fist
+8470,id-260,11,ふかしのこぶし
+8471,id-260,12,无形拳
+8472,id-261,1,きみょうなくすり
+8473,id-261,3,기묘한약
+8474,id-261,4,怪藥
+8475,id-261,5,Breuvage Suspect
+8476,id-261,6,Kuriose Arznei
+8477,id-261,7,Medicina Extraña
+8478,id-261,8,Stranofarmaco
+8479,id-261,9,Curious Medicine
+8480,id-261,11,きみょうなくすり
+8481,id-261,12,怪药
+8482,id-262,1,トランジスタ
+8483,id-262,3,트랜지스터
+8484,id-262,4,電晶體
+8485,id-262,5,Transistor
+8486,id-262,6,Transistor
+8487,id-262,7,Transistor
+8488,id-262,8,Transistor
+8489,id-262,9,Transistor
+8490,id-262,11,トランジスタ
+8491,id-262,12,电晶体
+8492,id-263,1,りゅうのあぎと
+8493,id-263,3,용의턱
+8494,id-263,4,龍顎
+8495,id-263,5,Dent de Dragon
+8496,id-263,6,Drachenkiefer
+8497,id-263,7,Mandíbula Dragón
+8498,id-263,8,Dragomascelle
+8499,id-263,9,Dragon’s Maw
+8500,id-263,11,りゅうのあぎと
+8501,id-263,12,龙颚
+8502,id-264,1,しろのいななき
+8503,id-264,3,백의울음
+8504,id-264,4,蒼白嘶鳴
+8505,id-264,5,Blanche Ruade
+8506,id-264,6,Helles Wiehern
+8507,id-264,7,Relincho Blanco
+8508,id-264,8,Nitrito Bianco
+8509,id-264,9,Chilling Neigh
+8510,id-264,11,しろのいななき
+8511,id-264,12,苍白嘶鸣
+8512,id-265,1,くろのいななき
+8513,id-265,3,흑의울음
+8514,id-265,4,漆黑嘶鳴
+8515,id-265,5,Sombre Ruade
+8516,id-265,6,Dunkles Wiehern
+8517,id-265,7,Relincho Negro
+8518,id-265,8,Nitrito Nero
+8519,id-265,9,Grim Neigh
+8520,id-265,11,くろのいななき
+8521,id-265,12,漆黑嘶鸣
+8522,id-266,1,じんばいったい
+8523,id-266,3,혼연일체
+8524,id-266,4,人馬一體
+8525,id-266,5,Osmose Équine
+8526,id-266,6,Reitgespann
+8527,id-266,7,Unidad Ecuestre
+8528,id-266,8,Sintonia Equina
+8529,id-266,9,As One
+8530,id-266,11,じんばいったい
+8531,id-266,12,人马一体
+8532,id-267,1,じんばいったい
+8533,id-267,3,혼연일체
+8534,id-267,4,人馬一體
+8535,id-267,5,Osmose Équine
+8536,id-267,6,Reitgespann
+8537,id-267,7,Unidad Ecuestre
+8538,id-267,8,Sintonia Equina
+8539,id-267,9,As One
+8540,id-267,11,じんばいったい
+8541,id-267,12,人马一体
+8542,id-10001,9,Mountaineer
+8543,id-10002,9,Wave Rider
+8544,id-10003,9,Skater
+8545,id-10004,9,Thrust
+8546,id-10005,9,Perception
+8547,id-10006,9,Parry
+8548,id-10007,9,Instinct
+8549,id-10008,9,Dodge
+8550,id-10009,9,Jagged Edge
+8551,id-10010,9,Frostbite
+8552,id-10011,9,Tenacity
+8553,id-10012,9,Pride
+8554,id-10013,9,Deep Sleep
+8555,id-10014,9,Power Nap
+8556,id-10015,9,Spirit
+8557,id-10016,9,Warm Blanket
+8558,id-10017,9,Gulp
+8559,id-10018,9,Herbivore
+8560,id-10019,9,Sandpit
+8561,id-10020,9,Hot Blooded
+8562,id-10021,9,Medic
+8563,id-10022,9,Life Force
+8564,id-10023,9,Lunchbox
+8565,id-10024,9,Nurse
+8566,id-10025,9,Melee
+8567,id-10026,9,Sponge
+8568,id-10027,9,Bodyguard
+8569,id-10028,9,Hero
+8570,id-10029,9,Last Bastion
+8571,id-10030,9,Stealth
+8572,id-10031,9,Vanguard
+8573,id-10032,9,Nomad
+8574,id-10033,9,Sequence
+8575,id-10034,9,Grass Cloak
+8576,id-10035,9,Celebrate
+8577,id-10036,9,Lullaby
+8578,id-10037,9,Calming
+8579,id-10038,9,Daze
+8580,id-10039,9,Frighten
+8581,id-10040,9,Interference
+8582,id-10041,9,Mood Maker
+8583,id-10042,9,Confidence
+8584,id-10043,9,Fortune
+8585,id-10044,9,Bonanza
+8586,id-10045,9,Explode
+8587,id-10046,9,Omnipotent
+8588,id-10047,9,Share
+8589,id-10048,9,Black Hole
+8590,id-10049,9,Shadow Dash
+8591,id-10050,9,Sprint
+8592,id-10051,9,Disgust
+8593,id-10052,9,High-rise
+8594,id-10053,9,Climber
+8595,id-10054,9,Flame Boost
+8596,id-10055,9,Aqua Boost
+8597,id-10056,9,Run Up
+8598,id-10057,9,Conqueror
+8599,id-10058,9,Shackle
+8600,id-10059,9,Decoy
+8601,id-10060,9,Shield

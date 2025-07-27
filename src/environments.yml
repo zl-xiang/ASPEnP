@@ -1,0 +1,41 @@
+name: er-asp
+channels:
+  - potassco
+  - defaults
+  - conda-forge
+dependencies:
+  - asprin=3.1.1=py_1
+  - ca-certificates=2021.10.8=h033912b_0
+  - certifi=2021.10.8=py39h6e9494a_1
+  - clingo=5.4.1=py39h81cd7d3_0
+  - libblas=3.9.0=13_osx64_openblas
+  - libcblas=3.9.0=13_osx64_openblas
+  - libcxx=12.0.0=h2f01273_0
+  - libffi=3.3=hb1e8313_2
+  - libgfortran=5.0.0=9_3_0_h6c81a4c_23
+  - libgfortran5=9.3.0=h6c81a4c_23
+  - liblapack=3.9.0=13_osx64_openblas
+  - libopenblas=0.3.18=openmp_h3351f45_0
+  - llvm-openmp=13.0.1=hcb1a161_1
+  - ncurses=6.3=hca72f7f_2
+  - openssl=1.1.1l=h0d85af4_0
+  - pandas=1.4.1=py39h4d6be9b_0
+  - pip=21.2.4=py39hecd8cb5_0
+  - python=3.9.7=h88f2d9e_1
+  - python-dateutil=2.8.2=pyhd8ed1ab_0
+  - python_abi=3.9=2_cp39
+  - pytz=2021.3=pyhd8ed1ab_0
+  - readline=8.1.2=hca72f7f_1
+  - setuptools=58.0.4=py39hecd8cb5_0
+  - six=1.16.0=pyh6c4a22f_0
+  - sqlite=3.37.2=h707629a_0
+  - tk=8.6.11=h7bc2e8c_0
+  - tzdata=2021e=hda174b7_0
+  - wheel=0.37.1=pyhd3eb1b0_0
+  - xz=5.2.5=h1de35cc_0
+  - zlib=1.2.11=h4dc903c_4
+  - pip:
+    - dill==0.3.4
+    - numpy==1.22.3
+    - py-stringmatching==0.4.2
+prefix: /usr/local/anaconda3/envs/er-asp

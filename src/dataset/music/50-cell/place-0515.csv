@@ -1,0 +1,621 @@
+tid,place,name,place_type,address,area,coordinates,ended
+22749,id-48918,Pacific Spirit United Church,Religious building,2195 W 45th Avenue Vancouver BC V6M 2J2,id-5212,,f
+22750,id-46135,ICIS Duplicating,Other,,id-29508,,f
+22751,id-18039,The Attic,Venue,170 High Street Cheltenham,id-29508,519007522074432,t
+22752,id-9807,Studio Quatre Chemins,Studio,22 Rue Cartier Bresson,id-68553,48903252395776,f
+22753,id-13566,FranzAlthoffBau,Venue,,id-7948,,f
+22754,id-17019,BankPlus Amphitheatre at Snowden Grove,Venue,6285 Snowden Ln Southaven MS 38672,id-23072,3495111189933889,f
+22755,id-55166,Reid Brody Studio,Studio,,id-5099,,f
+22756,id-43189,dada,Venue,Гороховая улица 47,id-2450,5992754830323238,t
+22757,id-16612,Mechanics Bank Theater and Convention Center,Venue,1001 Truxtun Ave Bakersfield CA 93301,id-22323,35372119013,f
+22758,id-21498,Wanna Rock Studios,Studio,,id-7984,,f
+22759,id-36327,Microphonic Mastering,Studio,77 13th Ave NE Minneapolis MN 55413,id-5239,4500088193254967,f
+22760,id-46116,Tonengineer Studio,Studio,,,,f
+22761,id-52549,Big Mamas Recording Studio,Studio,,id-7707,,f
+22762,id-15152,Bohemian Grove,,6664 Grove St,id-10861,,f
+22763,id-41316,WPRB,Studio,WPRB PO Box 388 Princeton NJ 08542 USA,id-44467,,f
+22764,id-22090,Nar Mattaru,Studio,,,,f
+22765,id-16894,Cavalier Sound Recording Studio,Studio,,id-8105,,f
+22766,id-39404,Iolani Schools Seto Hall,Educational institution,,id-5193,21284646157824580,f
+22767,id-2167,The Wamdue Room,Studio,,id-5210,,f
+22768,id-12911,Pensacola Bay Center,Indoor arena,201 E Gregory St Pensacola FL 32502,id-24566,3041648587209372,f
+22769,id-38396,Highlander Research and Education Center,Educational institution,1959 Highlander Way New Market TN 37820,id-83934,3604284483584929,f
+22770,id-23848,Reanimator,Studio,Appelstraat 19 2140 Borgerhout Belgium,id-116160,512132534440806,f
+22771,id-28069,Basilique SaintBonaventure de Lyon,Religious building,7 place des Cordeliers 69002 Lyon,id-12030,457631444836905,f
+22772,id-37182,Blind Faith Recording Studio,Studio,Pigneto Rome,id-5060,,f
+22773,id-25859,Studio 91,Studio,,id-117401,,f
+22774,id-47104,Studio Schulte,Studio,,,,f
+22775,id-33774,Arbeitshaus,Studio,,,,f
+22776,id-47456,Ballyhoo Studio,Studio,,id-7705,,f
+22777,id-12346,First United Methodist Church,Religious building,,id-5241,415018918166699,f
+22778,id-48716,The Mona Museum,Educational institution,655 Main Rd Berriedale TAS 7011 Australia,id-119391,42812778147261112,f
+22779,id-28559,BernHaus Studios,Studio,,,,f
+22780,id-39794,DLR Studio,Studio,,id-271,,f
+22781,id-2714,Barrowland Ballroom,Venue,244 Gallowgate Glasgow Scotland,id-3855,558550614236807,f
+22782,id-31645,Multi Media Masters,Studio,,id-203,,f
+22783,id-21700,35 Wyndham Street,,,id-3813,,f
+22784,id-13014,Studio Babelsberg,Studio,AugustBebelStr 2653 D14482 Potsdam,id-8852,5238706413120179,f
+22785,id-19697,CWR Studio,Studio,,,,f
+22786,id-11203,First Unitarian Church,Religious building,2125 Chestnut St Philadelphia Pennsylvania,id-7707,39952122751766,f
+22787,id-12928,Mid‐South Coliseum,Indoor arena,996 Early Maxwell Blvd Memphis TN 38104,id-7729,3511634189980835,t
+22788,id-20176,An Club,Venue,Σολωμου 1315 Εξάρχεια 10682 Athens Greece,id-12762,3798644723733392,f
+22789,id-10965,RedRoom Recorders,Studio,,,,f
+22790,id-18479,Styrene Studios,,,,,f
+22791,id-2752,MECCA,Other,,id-12057,,t
+22792,id-22109,McDonald Theatre,Venue,1010 Willamette St Eugene OR 97401,id-45171,4404851512309306,f
+22793,id-51943,POTAR Practice,Studio,,id-48334,,f
+22794,id-20775,Born to Boogie Studios,Studio,,,,f
+22795,id-14723,FNFStudios,Studio,,id-331,,f
+22796,id-30536,St Catharines College Cambridge,Educational institution,St Catharines College Cambridge CB2 1RL UK,id-7307,5220301169,f
+22797,id-9020,Bethaniënklooster,Venue,Het Bethaniënklooster Barndesteeg 6b 1012 BV Amsterdam Netherlands,id-7706,,f
+22798,id-12730,GospelgrooveStudio,Studio,,id-75073,,f
+22799,id-18447,Apple Store Rosenstraße,Other,Rosenstraße 1 80331 München,id-7710,48136831157456,f
+22800,id-53567,Taller Blanco,Venue,,,,f
+22801,id-45120,Apple Store Third Street Promenade,Other,1415 Third Street Promenade Santa Monica CA 90401,id-5283,34015417118495360,f
+22802,id-48369,Spot X,Studio,,id-7295,,f
+22803,id-31946,Pevnost Josefov,Other,,id-118133,5033927815930222,f
+22804,id-10018,Scruggs Sound Studio,Studio,,id-5213,,f
+22805,id-38815,Studio Brasan,Studio,,,,f
+22806,id-42354,StudioA,Studio,,id-62241,,f
+22807,id-21433,청음 Studio,Studio,,id-113,,f
+22808,id-7513,MusicBrainz Summit 14 HQ,Other,Danshøjvej 42 2500 Valby,id-7712,5566217612490344,t
+22809,id-15995,Mølla Studio,Studio,,id-12730,,f
+22810,id-16481,AlbertusMagnusGymnasium Bensberg,Other,Kaule 3 51429 Bergisch Gladbach Germany,id-68850,509610977155988,f
+22811,id-53322,Indie King,Studio,,id-5114,,f
+22812,id-12373,Raintree Cafe,Venue,220 King St N Waterloo ON N2J 2Y7,id-115885,4347529180524457,f
+22813,id-27890,Lalabela Studios,Studio,,id-7020,,f
+22814,id-34034,Big Island,Studio,,,,f
+22815,id-41428,Sala Canciller,Venue,Calle Alcalde López Casero Madrid Spain,id-9413,,t
+22816,id-22998,Lounge Ax,Venue,2438 N Lincoln Avenue Chicago IL 60614,id-5099,,t
+22817,id-29449,Cliff Temple Baptist Church,Religious building,125 Sunset Ave Dallas TX 75208,id-9399,3274455896826152,f
+22818,id-24550,Studio Charlot,Studio,,id-4434,,f
+22819,id-9736,Artheater,Venue,Ehrenfeldgürtel 127 50825 Köln,id-7954,509531486918527,f
+22820,id-51570,Straight Theater,Venue,1702 Haight St,id-7022,37769773122450600,t
+22821,id-49454,Na Cena Studio,Studio,,id-643,,f
+22822,id-7166,Bla,Venue,Bornheimerstraße 2022 53111 Bonn,id-7023,507364057093592,f
+22823,id-51963,Studio 19,Studio,,id-202,,f
+22824,id-3079,Lyceum Theatre,Venue,21 Wellington Street London WC2E 7RQ,id-1178,51511556011975,f
+22825,id-38954,Thorns Facilities,,,,,f
+22826,id-34472,DangStudios,Studio,,id-22162,,f
+22827,id-22130,Apollo Stage,Venue,,id-11117,,f
+22828,id-49452,Furuheim,,,id-12336,,f
+22829,id-46257,Mottow Soundz Studio,Studio,,,,f
+22830,id-34404,Threshold Recordings,Studio,,id-5782,,f
+22831,id-31697,Herbert Place Studios,Studio,,id-9622,,f
+22832,id-6531,東京体育館,Indoor arena,〒1510051 東京都渋谷区千駄ヶ谷1171,id-116887,356797221397125,f
+22833,id-32617,卜公碼頭,Other,Central Hong Kong,id-96,2228261141583,t
+22834,id-47730,Soundworks Recording Studio,Studio,3801 23rd Avenue 303 Astoria Queens New York,id-67440,,f
+22835,id-47075,Mountain of Light Studio,Studio,,id-1178,,f
+22836,id-4290,Pieve di Palazzo Pignano,Religious building,,id-14324,,f
+22837,id-49624,North Farmington High School,Educational institution,32900 West 13 Mile Road Farmington Hills Michigan 48334 United States,id-22959,4251683376,f
+22838,id-26055,Kendall Hall,Venue,,id-118012,,f
+22839,id-19497,Japanese Academy,,,,,f
+22840,id-57104,Festival Messiaen au Pays de la Meije,Venue,La Grave,,,f
+22841,id-4844,Nemo Studios,Studio,,id-1178,,t
+22842,id-57107,Evansson Audio Media,,Unit 6b The Fortress Avonside Melksham Wilts SN128BT,,51376515214165,f
+22843,id-47824,O2 Academy Sheffield,Venue,O2 Academy Sheffield Arundel Gate Sheffield City Centre Sheffield S1 2PN,id-3934,533816021465469,f
+22844,id-40351,Zénith de Dijon,Venue,Rue de Colchide  21000 Dijon  France,id-67890,473552825058136,f
+22845,id-19244,House of Culture Vltavská,Venue,,id-1805,,f
+22846,id-29181,Horta Hall,Venue,,id-1793,,f
+22847,id-45056,Studio MySound,Studio,11 allée de Longueterre 31850 Montrabé,id-43556,,f
+22848,id-13971,Concert Hall Sydney Opera House,Venue,,id-5126,3385671512149,f
+22849,id-40475,Mixroom Studios,Studio,,id-9413,,f
+22850,id-46450,Caledonien Hall,Venue,Radisson Blu Caledonien Hotel Vestre Strandgate 7 4611 Kristiansand Norway,id-12389,,f
+22851,id-34819,Norwegian Jade Bliss,Venue,,id-10422,,f
+22852,id-28661,Santuario di San Bernardino,Religious building,,id-13310,45492796407,f
+22853,id-2749,Orpheum Theater,Venue,216 State Street Madison WI 537032215,id-5287,4307589388611,f
+22854,id-7714,Laboratorio Soyuz,Studio,,id-194,,f
+22855,id-25611,Aula Sargans,Venue,,id-97160,47044194397,f
+22856,id-16016,Guelph Lake Island,Other,7743 Conservation Rd Guelph ON N1H 6J1,id-68698,4359676480243612,f
+22857,id-38450,Centro de Convenções de Pernambuco,,Av Prof Andrade Bezerra,id-633,,f
+22858,id-5816,St Lawrence,Other,Cannons Park Edgware,id-1178,,f
+22859,id-28338,Golden Room Copacabana Palace Hotel,Venue,,id-5161,,f
+22860,id-11563,Grünspan,Venue,Große Freiheit 58 22767 Hamburg Germany,id-331,535518269958052,f
+22861,id-32571,Sound Circle Studio,Studio,,,,f
+22862,id-50560,Alvic Studios,Studio,Wimbledon,id-67482,,f
+22863,id-54820,Hickory Sound Recording,Studio,,id-21907,,f
+22864,id-12321,Rathsgymnasium Wolfsburg,,,id-8908,,f
+22865,id-12289,Boogie Park Studio,Studio,Boogie Park Studios Eulenstraße 70 A 22763 Hamburg,id-331,535515779923772,f
+22866,id-53492,The Jungle,Studio,,id-160,,f
+22867,id-9206,CorbNation Studios,Studio,,,,f
+22868,id-21171,Fat as Funk,Studio,,id-221,,f
+22869,id-871,梅田CLUB QUATTRO,Venue,〒5300051 大阪府大阪市北区太融寺町817 プラザ梅田10F,id-118630,34701773135502288,f
+22870,id-39430,Kostel Matky Boží před Týnem,Religious building,,id-1805,5008771144227,f
+22871,id-38358,The Half Moon,Venue,93 Lower Richmond Rd Putney London SW15 1EU,id-55341,5146802022257,f
+22872,id-51217,スタジオ サウンドバレイ,Studio,,,,f
+22873,id-52922,RSA,,,,,f
+22874,id-49272,Salinas Studio,Studio,,id-99547,,f
+22875,id-23950,Spider Formation,Studio,,id-5099,,f
+22876,id-35682,The Gannon House,,,,,f
+22877,id-51951,The Bridge,Venue,,id-80914,,f
+22878,id-31584,The Basement,Venue,Marsh Street Hanley StokeonTrent ST1 1JA,id-90855,53024055218058,f
+22879,id-22927,Gods Butt,,,,,f
+22880,id-18435,The Pit,Studio,,id-30644,,f
+22881,id-52384,Andys Bar,Venue,122 N Locust St Denton TX 76201,id-22162,332154219713216,f
+22882,id-38749,Budahegyvidéki Evangélikus Egyházközség,Religious building,,id-721,474989190213,f
+22883,id-54314,Подвал приёмной комиссии МГИМО,Studio,Москва НиколоЩаповский переулок,id-2429,,f
+22884,id-23755,Klanglabor Weimar,Studio,,id-8966,,f
+22885,id-49253,Соль,Venue,Профсоюзная ул 22 Казань 420111,id-86219,5579133849115922,f
+22886,id-37300,Old Renaissance Faire Grounds,Other,,id-82790,,f
+22887,id-24297,The Vic for Jazz,Venue,2640 Main Street Santa Monica CA 90405,id-5283,,t
+22888,id-33538,Sössd Nix Studio,Studio,,,,f
+22889,id-3043,St Michaels Church,Religious building,South Grove Highgate London N6 6BJ United Kingdom,id-58384,515689580150416,f
+22890,id-11477,Cole Rehearsal Studios,Studio,,id-39882,,f
+22891,id-8544,Theater Marl,Venue,Am Theater 1 45768 Marl,id-69497,516527177089658,f
+22892,id-36109,Psyrus Studio,Studio,,,,f
+22893,id-34106,Skråen,Venue,Strandvejen 19 9000 Aalborg Danmark,id-8173,570532089911536,t
+22894,id-44485,Victorian College of the Arts,Educational institution,,id-5121,3782481449702,f
+22895,id-42927,Mount Sinai Morningside,,30 Morningside Drive NY 10025 US,id-10862,40805573961806,f
+22896,id-18477,Acyclic Systems,Studio,,,,f
+22897,id-29157,Hamilton High School,Educational institution,327 Fairgrounds Rd Hamilton MT 59840,id-5876,46245114161944,f
+22898,id-28348,Muzej suvremene umjetnosti,Venue,Avenija Dubrovnik 17 10000 Zagreb,id-1872,457788159818,f
+22899,id-13533,Palco Street Dance,Venue,,id-5161,,f
+22900,id-41256,Église SaintAndré,Religious building,35 Avenue Jean Jaurès,id-68605,492591674041389,f
+22901,id-46130,Alpana Tonstudio,Studio,,,,f
+22902,id-41223,Tropen institute,Educational institution,Mauritskade 63 Amsterdam The Netherlands,id-7706,523626924922517,f
+22903,id-33667,Red Brick,Studio,서초구 방배2동 45323 Seoul Korea,id-113,,f
+22904,id-45553,dada,Venue,Московский проспект 1093 СанктПетербург,id-2450,598901130317271,f
+22905,id-21811,RADION Amsterdam,,,,,f
+22906,id-4886,SHINJUKU LIQUIDROOM,Venue,〒1600021 東京都新宿区歌舞伎町1201,id-116767,35695843139701492,t
+22907,id-2077,SAP Arena,Indoor arena,An der Arena 1 68163 Mannheim Germany,id-7716,4946361185175,f
+22908,id-48176,Olimpo,Venue,Av Vicente de Carvalho1450 Vila da Penha 21210154 Rio de Janeiro RJ Brazil,id-5161,2284234243299167,t
+22909,id-53498,Le Mobile,Studio,,id-73,,f
+22910,id-30306,St Elisabeth,Religious building,Obere Sandstraße 29 96049,id-23723,4989275610883094,f
+22911,id-52957,Lunar Cabaret,Venue,,id-5099,,f
+22912,id-35177,University of California Berkeley,Educational institution,,id-7805,3787122259,f
+22913,id-6254,T T G Recording Studios,Studio,,id-7703,,f
+22914,id-25622,National Guard Armory,Other,Ocean Avenue Long Branch NJ USA,id-28034,,f
+22915,id-1825,Avicii Arena,Indoor arena,Globentorget 2 121 27 Stockholm Sweden,id-115834,5929355618083236,f
+22916,id-38935,Burg Abenberg,Other,Burgstraße 16 91183 Abenberg Germany,id-68705,4924329210962848,f
+22917,id-4141,The Vanguard,Venue,42 King St Newtown NSW 2042 Australia,id-5126,33892862151186364,f
+22918,id-57093,Hard Rock Café Dublin,Venue,12 Fleet St Temple Bar Dublin D02 NW56,id-9622,,f
+22919,id-31048,Sound Ranger Studio,Studio,Schleebrüggenkamp 8,id-69541,,f
+22920,id-29029,Classic Sound Ltd,Studio,,id-1178,,f
+22921,id-3575,Le Réservoir,Venue,16 rue de la Forge Royale 75011 Paris France,id-4434,488514472380528,f
+22922,id-843,cube garden,,北海道札幌市中央区 北2条東3丁目25,id-11712,43065039141360128,f
+22923,id-8048,The Boarding House,Venue,960 Bush St San Francisco CA 94109,id-7022,37789968122414784,t
+22924,id-31475,La Marée,Venue,,id-7281,,t
+22925,id-18510,M4II,Studio,,,,f
+22926,id-37207,Post Logic Studios,Studio,,id-39882,,f
+22927,id-8829,Schlosskirche,Religious building,,id-8966,509803113322,t
+22928,id-17549,SOMA Studios,Studio,,id-1178,,f
+22929,id-3789,Accademia nazionale di Santa Cecilia,Educational institution,Viale Pietro de Coubertin 30 00196 Roma,id-5060,41929124745,f
+22930,id-16513,KCE東京Aスタジオ,Studio,,id-397,,f
+22931,id-34513,Stereo Sound Studios,Studio,,id-7020,,t
+22932,id-39107,Two States Audio,Studio,,id-5099,,f
+22933,id-18716,Brooklands Road Studio,Studio,,id-1178,,f
+22934,id-35049,Preah Suramarit National Theatre,Venue,,id-2625,,t
+22935,id-14039,Revolution Bar  Music Hall,Venue,140 Merrick Rd Amityville NY 11701,id-87946,4067126173419026,t
+22936,id-49896,Kleine Beethovenhalle,Venue,,id-7023,50672671583,f
+22937,id-12651,Bug Jar,Venue,219 Monroe Ave Rochester NY 14607,id-5303,4315004477600096,f
+22938,id-35794,MOXE,Studio,,id-5213,,f
+22939,id-10365,April Base,Studio,,id-94156,,f
+22940,id-4962,Lovely Records,Studio,,id-8852,,f
+22941,id-24868,Teatro del Estado,Venue,Boulevard Adolfo López Mateos 1112 Conjunto Urbano Caliss 21150 Mexicali BC Mexiko,id-87960,32654812115474564,f
+22942,id-5582,Astoriasali,Venue,Iso Roobertinkatu 14 FI00120 Helsinki Finland,id-7713,6016350324942328,f
+22943,id-56809,Angel Sound Studios,Studio,,id-9279,,f
+22944,id-22361,Radio Records Studio,Studio,,id-2913,,f
+22945,id-46700,The Jaffa Cake,Venue,28 Kings Stables Road Edinburgh EH1 2JY,id-3822,559484823203925,t
+22946,id-35966,Partille Arena,Indoor arena,Arenatorget 2 433 35 Partille Sweden,id-12836,577400212116962,f
+22947,id-52981,Vortn Vis,Venue,Kiekenmarkt 7 8900 Ieper,id-101373,50849462884307,f
+22948,id-33015,DQ Studios,Studio,,id-71662,,f
+22949,id-50905,Location B,,,,,f
+22950,id-42678,Gyllenbergsalen,,,id-7713,601791249222,f
+22951,id-5178,Rainbow Studios,Studio,,id-7710,,f
+22952,id-22376,Pavillón Multiusos Fontes do Sar,Indoor arena,Rúa Diego Bernal 15702 Santiago de Compostela A Coruña Spain,id-5184,428761918530752,f
+22953,id-37470,Crosby Hall,,,id-1178,,t
+22954,id-48842,Ryemuse Sound,Studio,64 S Molton St,id-119072,515133530146862,f
+22955,id-7497,Rogers Centre,Stadium,One Blue Jays Way Toronto Ontario Canada M5V 1J3,id-5076,4364138979389167,f
+22956,id-24852,808sounds,Studio,,,,f
+22957,id-25251,Main Stage,Venue,,id-107042,,f
+22958,id-36507,Inouïe,,,id-4434,,f
+22959,id-21124,Guldbergaunet stadion,Stadium,,id-12351,6402145211510496,f
+22960,id-32621,Bright Lights Studios,Studio,,id-23641,,f
+22961,id-6619,St Georgenkirche,Religious building,,id-69821,508161381254126,f
+22962,id-33696,Studio KOLKHOLZ,Studio,,,,f
+22963,id-56317,Glass Hand Studios,Studio,,id-5282,,f
+22964,id-5831,Epicurus Studio,Studio,〒1530064 東京都目黒区下目黒３丁目２４－２２,id-116724,35631506139707728,f
+22965,id-24216,Rock  Roll Hotel,Venue,1353 H St NE Washington DC 20002,id-269,3890005176986575,f
+22966,id-28814,AB Recorders,,,id-7731,,f
+22967,id-37647,Eagle Mountain House,Studio,,,,f
+22968,id-45036,Recombination Labs,Studio,,id-295,,f
+22969,id-48198,Rotund Rascal,Studio,,id-115610,,t
+22970,id-29495,Akins Ford Arena at The Classic Center,Indoor arena,,id-31088,,f
+22971,id-22314,Space Velio,Studio,,id-397,,f
+22972,id-31099,Bliss Studios,Studio,,id-7734,,f
+22973,id-21681,Lydetaten,Studio,,id-160,,f
+22974,id-43291,Nurmijärven musiikkiopisto,Educational institution,Keskustie 6 FI01900 Nurmijärvi Finland,id-12047,,f
+22975,id-6530,Mann Center for the Performing Arts,Venue,5201 Parkside Avenue Fairmount Park Philadelphia PA 19131,id-7707,399831752228,f
+22976,id-10500,Sunswept Studios,Studio,,id-7703,,f
+22977,id-17219,Track Farm,,,,,f
+22978,id-44949,Le Baril Roulant,Venue,1885 Chemin du Village MontTremblant QC J8E 1K4 Canada,id-9250,,f
+22979,id-8487,Brisbane Entertainment Centre,Indoor arena,Melaleuca Drive Boondall Queensland 4034 Australia,id-117103,27342222153071112,f
+22980,id-32627,Bobtale Studio,Studio,,id-68706,,f
+22981,id-18394,WET Stage,Venue,,id-71242,,f
+22982,id-20698,Erock Studio,Studio,,,,f
+22983,id-46521,Parkhill Studios,Studio,,id-115961,,f
+22984,id-3015,Coliseu dos Recreios,Venue,Rua Portas de Santo Antão 96 1150269,id-5062,387167339140175,f
+22985,id-37960,Coldwater Studios,Studio,,id-7703,,f
+22986,id-17326,Digraneskirkja,Religious building,,id-26627,6410778421886278,f
+22987,id-46413,VL Studios,,,id-22375,,f
+22988,id-50494,Huntington City Beach,Other,,id-22328,33650994117995996,f
+22989,id-32441,Brooklyn Bowl,Venue,61 Wythe Ave Brooklyn NY 11249,id-115611,407218873957424,f
+22990,id-15353,Europahalle,Venue,,id-23722,,f
+22991,id-15989,Mixing Room Studios,Studio,,id-7703,,f
+22992,id-21270,Uneven Studio,Studio,,id-5197,,f
+22993,id-49174,Studio 54,Studio,Berlin Hohenzollerndamm 54,id-81,5248162513289115,f
+22994,id-24278,Secret Studios,Studio,,id-7737,,f
+22995,id-25094,Long Beach City College,Educational institution,,id-7324,33834167118135556,f
+22996,id-8010,Formation Studios,Studio,,id-221,,f
+22997,id-30712,HiBPM Studio,,,,,f
+22998,id-5607,NightShift Studios,Studio,27 Whittington Avenue Christchurch 8023,id-5353,,f
+22999,id-53995,Playback Recording Studio,Studio,400 E Gutierrez St,id-7503,34419952119689188,f
+23000,id-29838,Wyspa Słodowa,Other,,id-5104,5111600417037703,f
+23001,id-28882,Ulyd studio,Studio,,,,f
+23002,id-17332,Sugarfoot Mastering,Studio,,id-5152,,f
+23003,id-38724,St Pauls Lutheran Church,Religious building,4900 Connecticut Ave NW Washington DC 20008,id-269,389537577070432,f
+23004,id-54408,Boxwood Studios,Studio,,,,f
+23005,id-12453,Palácio das Artes,Venue,,id-5274,,f
+23006,id-18377,横浜産貿ホール,Venue,〒2310023 神奈川県横浜市中区山下町2,id-11811,35446944139646112,f
+23007,id-43857,Sahara Studio,Studio,,id-205,,f
+23008,id-28148,Mayberry PCH,Studio,,id-5283,,f
+23009,id-53999,James and Anne Duderstadt Center Audio Studio,Studio,2281 Bonisteel Blvd Ann Arbor MI 48109 United States,id-5769,4229115583715707,f
+23010,id-1633,Knitting Factory,Venue,74 Leonard Street New York NY 10013,id-118366,4071733974005346,t
+23011,id-18877,Ocean Sound,Studio,,,,f
+23012,id-46850,Stadthausgalerie Münster,Venue,,id-5131,,f
+23013,id-11574,Henwood Studios,Studio,Unit 8 Oakley Wood Farm Benson,id-93564,,f
+23014,id-27326,Théâtre du Vaudeville,Venue,,id-4434,48871252333611,t
+23015,id-4490,room2,Studio,Clubgroove Records,,,f
+23016,id-14153,Finsbury Park,Park,Endymion Rd London N4 1EE,id-3887,51571201009,f
+23017,id-9801,주예당 Studio,Studio,,id-113,,f
+23018,id-28565,Pollack Hall,Venue,555 Sherbrooke Street West Montreal Quebec Canada H3A 1E3,id-118880,4550574973573358,f
+23019,id-53647,StuStuStudio,Studio,,id-7703,,f
+23020,id-44052,Princeton Abbey,Religious building,,id-44467,,f
+23021,id-24579,Tropical Disease Mobile,,,id-100792,,f
+23022,id-14292,TOM·TOM STUDIO,Studio,〒1500011 東京都渋谷区東31419,id-116890,35651323139707296,t
+23023,id-33496,Embeat,Studio,,id-81,,f
+23024,id-37710,Rumor Mill Recording,Studio,,id-100940,,f
+23025,id-51310,Nugget Events Center,Venue,,id-81685,,f
+23026,id-21225,Century II Performing Arts  Convention Center,Other,225 W Douglas Ave Wichita KS 67202,id-7749,3768487697340283,f
+23027,id-16930,ExEx Audio,Studio,,id-9655,,f
+23028,id-26277,Millersville University of Pennsylvania,Educational institution,1 S George St Millersville PA 17551 USA,id-101739,4076356,f
+23029,id-8440,Zona the Intolerancia Studios,Studio,,id-138,,f
+23030,id-882,Z7,Venue,Kraftwerkstrasse 7 4133 Pratteln,id-29612,4752725769425,f
+23031,id-47851,Thoshiba EMI Mixdown Room,Studio,,,,f
+23032,id-1380,Johanneskirche,Religious building,Kirchstraße 9 31832 Springe,id-69946,522158579625313,f
+23033,id-10145,The Lighthouse Theatre,Venue,247 Main St,id-88625,4278604680203093,f
+23034,id-2584,Arts Centre Melbourne,Venue,100 St Kilda Rd Melbourne VIC 3004 Australia,id-5121,37820278144968336,f
+23035,id-49292,Milchwerk Radolfzell,Indoor arena,WernerMessmerStraße 14 78315 Radolfzell am Bodensee,id-69750,477417218973508,f
+23036,id-19729,Studio VIème Sens,,,id-23037,,f
+23037,id-43310,Kirishima International Concert Hall,Venue,,id-8000,31881308057,f
+23038,id-21868,LT Club,Venue,Tiergartenallee 12 18059 Rostock,id-5127,5408046412102529,f
+23039,id-6265,LoHo Studios,Studio,48 Clinton St New York NY 10002 United States,id-67445,407196727398447,f
+23040,id-36666,Laura Secord Secondary School,Educational institution,,id-23204,,f
+23041,id-15207,Waterfall Studios,Studio,,id-358,,f
+23042,id-19458,Mountain Winery,Other,14831 Pierce Rd Saratoga CA 95070,id-23910,37260372122064936,f
+23043,id-57452,Sweetwater Municipal Auditorium,Venue,201 E 4th St Sweetwater TX 79556,id-29013,32472489100408520,f
+23044,id-50605,University Of Helsinki Electronic Music Studio,Studio,,id-7713,,f
+23045,id-36115,Symphony Studio,Studio,,id-3992,,f
+23046,id-30217,Moonee Ponds Studio,Studio,,id-7800,,f
+23047,id-47983,VERO,,,id-113,,f
+23048,id-47641,SL Sound Studio,Studio,,id-5110,,f
+23049,id-35811,Kunsthalle Wien,Other,Museumsplatz 1 1070 Wien Austria,id-112783,4820294816357993,f
+23050,id-46078,Synchestra Studios,Studio,,id-7731,,f
+23051,id-22551,Domination Studio,Studio,,id-2159,,f
+23052,id-9574,Music Hall Center for the Performing Arts,Venue,350 Madison Street Detroit MI 48226 United States,id-5179,4233722283046111,f
+23053,id-18458,Judys Velvet Lounge,Venue,777 River City Casino Blvd St Louis MO 63125,id-7952,385308902645,f
+23054,id-31209,Säälchen,Venue,Holzmarktstraße 25 10243 Berlin,id-326,5251140913427082,f
+23055,id-31602,Égilse SaintSymphorien,Religious building,,id-39344,,f
+23056,id-7290,Pain in the Art Studios,Studio,,id-5213,,f
+23057,id-6930,Swedish Broadcasting Company Studio,Studio,,id-5114,,f
+23058,id-4952,80 Hertz Studios,Studio,80 HERTZ Post Production  Recording Studios The Sharp Project Thorp Rd Manchester M40 5BJ Manchester UK,id-3925,5350201219344,f
+23059,id-19267,Nikos Nido,Studio,,,,f
+23060,id-10731,Evil Genius Records,Venue,Adelaide Road Wellington New Zealand,id-4879,,f
+23061,id-10560,Westwood Studios,,,id-5213,,f
+23062,id-2003,Trancentral,Studio,55 Jeffreys Road Stockwell London,id-64334,51471407012822,f
+23063,id-4121,Park Lane Studios,Studio,,id-3855,558324884277502,t
+23064,id-34876,Upside Down Studio,Studio,8512 Santa Monica Blvd Los Angeles CA,id-7703,,f
+23065,id-4867,Mad Dog Studios,Studio,293 S Lake St Burbank CA 91502,id-10971,3417411183129,t
+23066,id-1058,Twilight Hall Studios,Studio,GrefrathOedt Germany,id-72200,,f
+23067,id-8697,Orchesterprobenzentrum,Studio,Stolberger Straße 3,id-7954,509412046907772,f
+23068,id-50765,First National Bank Arena,Indoor arena,217 Olympic Dr Jonesboro AR 72401,id-5331,3584542290670319,f
+23069,id-22043,Eagle Oaks Golf  Country Club,Other,20 Shore Oaks Dr Farmingdale NJ 07727 United States,id-115443,,f
+23070,id-7107,A Secret Location,Studio,Christmas Street Melbourne 3000,id-5121,,f
+23071,id-43205,Instituto Musical de São Paulo,Educational institution,,id-80664,,f
+23072,id-16905,Luna Mixing Room,,,,,f
+23073,id-28655,Eventhusetcom,Venue,Vretensborgsvägen 5 12630 Hägersten Stockholms Län Sweden,id-5114,592991418017704,f
+23074,id-2930,Neuwerkskirche,Religious building,Klostergang 3 99084,id-8851,5097232911025019,f
+23075,id-51574,Robert Samut Hall,Venue,,id-961,358918145032,f
+23076,id-27282,Auditorium Matteo dAcquasparta,Venue,,id-8169,426933125456,f
+23077,id-14269,Planet Whirpool,Studio,,id-7954,,f
+23078,id-4228,Southminster United Church,Religious building,15 Aylmer Avenue,id-5107,453954475685268,f
+23079,id-56845,Kulturcafé der Uni Mainz,Venue,JohannJoachimBecherWeg 5 55128 Mainz Germany,id-8854,499941868245289,f
+23080,id-45745,Congregational Hall,Venue,Castle Gate Congregational Centre 6 Castle Gate Nottingham NG1 7AS UK,id-3967,529517221149425,f
+23081,id-9096,The Funkmosphere Lab,Studio,,id-7703,,f
+23082,id-55566,West Sound Studio,Studio,,id-102430,,f
+23083,id-50098,Other Music,Venue,15 E 4th Street New York NY 10003,id-7020,40727917399314,t
+23084,id-6652,Piazza Napoleone,Other,Piazza Napoleone 27 55100 Lucca LU Italy,id-14228,4384139710502667,f
+23085,id-26623,The Rosemount Hotel The Main Room,Venue,459 Fitzgerald St North Perth WA 6006,id-7280,3193092411585891,f
+23086,id-17376,Ocean Center,Other,101 N Atlantic Ave Daytona Beach FL 321184203,id-22844,292287810106,f
+23087,id-36256,Polideportivo de la Junta de Castilla y León,Other,,id-12799,,f
+23088,id-28395,Museum of Arts and Design,Other,2 Columbus Circle New York NY 10019,id-10862,40767573981944,f
+23089,id-45247,Kino Šiška,Venue,Trg prekomorskih brigad 3,id-5057,460688691448895,f
+23090,id-30219,Mesa Recording,Studio,,id-5213,,f
+23091,id-25691,St Marys Hall Auditorium Theatre,Venue,,id-118016,,f
+23092,id-26568,DAVE Audio,Studio,,id-5076,,f
+23093,id-38256,The Birmingham Hotel,Venue,333 Smith St,id-116788,,f
+23094,id-13666,Maison de la culture dAmiens,Venue,2 Place Léon Gontier CS 60631 80006 Amiens cedex 1,id-68614,4989409229168,f
+23095,id-29474,Grand Théâtre de Québec,Venue,269 boulevard René‐Lévesque Est,id-7715,,f
+23096,id-48576,Seminar Bern Musematt,,,,,f
+23097,id-17450,YAD Music,Studio,,id-4434,,f
+23098,id-32316,Sandkvie Studio,Studio,,id-35063,,f
+23099,id-48581,Musikhochschule Biel,,,,,f
+23100,id-26345,The Boardwalk,Venue,,id-60189,,f
+23101,id-13692,Bojangles,Venue,2000 K St Sacramento CA 95811,id-7328,385753612148023,f
+23102,id-39071,Ninth World Studios,Studio,,id-12988,,f
+23103,id-7085,Tipitinas,Venue,501 Napoleon Ave New Orleans LA 70115,id-12021,299173901009,f
+23104,id-32805,Rose Gold,,96 Morgan Ave,id-10861,,f
+23105,id-22404,Wood Street Galleries,,601 Wood St,id-7961,,f
+23106,id-36797,Zwinglikirche,Religious building,Rudolfstraße 14 10245 Berlin,id-326,52503421345457,f
+23107,id-28339,StudioPh,Studio,,,,f
+23108,id-28091,Rapture Audio,Studio,,id-3912,,f
+23109,id-44706,Konk Klub,Venue,HermannMendeStraße 1 D01099 Dresden,id-7291,5108708313764583,f
+23110,id-8276,St Jean Baptiste,Religious building,,id-47778,,f
+23111,id-34810,BBC Radio 2 Studios,Studio,,id-1178,,f
+23112,id-37508,The Parish Church of Sarum St Martin,Religious building,St Martins Church Street Salisbury Wiltshire SP1 2HY,id-19680,,f
+23113,id-14744,Musik Galerie,Venue,,id-70043,,f
+23114,id-48746,The Atrium City Hall,Venue,,id-5242,520777244316833,f
+23115,id-52210,The Porter,Venue,15A George St Bath England United Kingdom,id-15556,,f
+23116,id-24389,Be Musical Productions,Studio,,id-23187,,f
+23117,id-42285,Wicked Wahine,,,id-273,,f
+23118,id-45569,Garbos,Venue,429 Queen St W Toronto ON M5V 2A5,id-5076,4364871279395483,t
+23119,id-40205,KFJC,,,id-82351,3736111221284,f
+23120,id-4724,The Bubble,Studio,,id-5196,,f
+23121,id-10444,Pomeranian Philharmonic Hall,Venue,,id-5279,,f
+23122,id-9618,Paradise Studios Grand Lake of the Cherokees,,,id-297,,f
+23123,id-35027,Calibrated Recording,Studio,,id-5303,,f
+23124,id-3253,La Chapelle des Lombards,Venue,14 rue des Lombards 75004 Paris France,id-4434,488591962349734,t
+23125,id-7214,Soundsurfer Studios,Studio,,id-4000,,f
+23126,id-51523,StarVu Studios,Studio,,id-5239,,f
+23127,id-54317,New Langton Arts,Venue,1246 Folsom St San Francisco CA 94103 United States,id-7022,377746122410999,t
+23128,id-14814,Stafford Township Arts Center,Venue,1000 McKinley Ave Manahawkin NJ 08050,id-102372,,f
+23129,id-19516,Ricoh Arena,Stadium,Phoenix Way Rowleys Green Coventry England CV6 6GE,id-3917,524480561495556,f
+23130,id-6762,ZOZOマリンスタジアム,Stadium,千葉県千葉市美浜区美浜1番地,id-11880,35645239140030920,f
+23131,id-22009,JC Arthur Satàns parents,,,,,f
+23132,id-44243,Château de Méridon,,,id-53025,486923492033587,f
+23133,id-23729,Bramham Park,Other,Bramham Park Wetherby West Yorkshire LS23 6ND,id-116862,538702781380278,f
+23134,id-39876,Chiesa di San Francesco,Religious building,Via F Baratto 36015 Schio VI Italy,id-18717,457183113581,f
+23135,id-25082,Espace Culture Saint Andre,,,id-68600,,f
+23136,id-36566,PolydorStudio München,Studio,,id-7710,,f
+23137,id-49213,Ukonx Studio,Studio,,,,f
+23138,id-26137,Calamigos Ranch,Venue,327 Latigo Canyon Rd,id-7800,,f
+23139,id-15613,The Neck,Other,,id-13,,f
+23140,id-36113,COP Studio,Studio,,id-23734,,f
+23141,id-16464,Peace Music,Studio,,id-397,,f
+23142,id-13516,JOE eV,Other,Lindenstraße 4 45739 OerErkenschwick,id-69661,516284287260831,f
+23143,id-13607,The Tabernacle,Venue,35 Powis Square off Portobello Road London W11 2AY,id-38581,515170320201985,f
+23144,id-25512,Newtown Community  Cultural Centre,,Cnr Rintoul  Colombo Sts Newtown Wellington New Zealand,id-31090,41312514174778784,f
+23145,id-42924,Mountview Academy of Theatre Arts,Educational institution,120 Peckham Hill St Peckham London SE15 5JT,id-88222,51594301133,f
+23146,id-31941,Essex University,Educational institution,Wivenhoe Park Colchester,id-8258,518773260948708,f
+23147,id-3230,Cubeaudio Studios,Studio,Obere Straße 25 37124 Rosdorf,id-71954,515026679895693,f
+23148,id-11925,Killion Sound,Studio,,id-39882,,f
+23149,id-33327,Blue Note Studio,Studio,,id-653,,f
+23150,id-39687,All Platinum Studio,Studio,,id-43994,,f
+23151,id-25443,DNA Studios,Studio,,id-7279,,f
+23152,id-16873,Bixby Music Exchange,,,id-27657,,f
+23153,id-6975,Bilgi Üniversitesi Kuştepe Kampüsü,Other,İnönü Cad No 6 Kuştepe 34387 Şişli İstanbul,id-5065,410726712899079,f
+23154,id-5080,OneOne Studio,Studio,,id-7954,,f
+23155,id-23932,Château des Chats II,Studio,,id-22399,,f
+23156,id-5212,Radio Suisse Romande,,,id-23037,,f
+23157,id-8390,Ungdomshuset,Other,Dortheavej 61 2400 København NV,id-7712,5570873612523502,f
+23158,id-15159,WFMU,Studio,,id-66426,407886742556,f
+23159,id-50054,Parc LéonidasDufresne,Other,Parc Léonidas Dufresne ValDavid QC J0T 2N0,id-117367,4603107474207758,f
+23160,id-24338,DePaul Concert Hall,Venue,,id-5099,419239876492,f
+23161,id-54747,ДК Сибтекстильмаш,Venue,630071 ул Забалуева 47,id-5082,5498722282813611,f
+23162,id-38632,HiverlyHills Studio,Studio,,id-107,,f
+23163,id-29804,Market Hotel,Venue,1140 Myrtle Ave Brooklyn NY 11221,id-115540,,f
+23164,id-51213,Audacious Studio,Studio,,id-7703,,f
+23165,id-19814,The Manor Mobile,Studio,,id-221,,f
+23166,id-28234,Studio 38,Studio,Getinge,id-481,,f
+23167,id-12008,Oregon Zoo Amphitheater,Venue,4001 SW Canyon Rd Portland OR 97221,id-5147,4550994112271613,f
+23168,id-54405,0x7 studio,Studio,,id-107,,f
+23169,id-29995,MRA Arena,Indoor arena,,id-3926,,f
+23170,id-4622,MasterMix,Studio,1921 Division St Nashville TN 37203,id-5213,361491798679743,f
+23171,id-51216,Crossroads Garage,Venue,,id-23707,,f
+23172,id-47271,St Cecilia,Religious building,,id-5179,,f
+23173,id-30450,Palace Music,Studio,,id-5114,,f
+23174,id-46174,Stagges Hotel,Venue,,id-69685,,f
+23175,id-1050,Kleiner Konzertsaal,Venue,Rosenheimer Straße 5 81667 München,id-7710,481313211590463,f
+23176,id-47228,High Hold Studio,Studio,,id-434,,f
+23177,id-33866,Click,Venue,,id-7707,,f
+23178,id-50485,∠Rスタジオ,Studio,,id-107,,f
+23179,id-49890,Irwin Art Studio,Studio,,id-67,,f
+23180,id-1688,Prolific Studios,Studio,Units E9E11 KG Business Centre Northampton NN5 7QS United Kingdom,id-7960,52252609179,f
+23181,id-39855,New York Military Academy,Educational institution,78 Academy Ave CornwallOnHudson New York 12520 United States,id-118831,,f
+23182,id-54172,USMP Studios  Hollywood,Studio,,id-39882,,f
+23183,id-52547,Elliott Bay Recording Company,Studio,932 12th Ave Seattle WA 98122,id-9655,,f
+23184,id-31995,Bolic Sound,Studio,,id-22430,,f
+23185,id-53327,Strawberrybee Production,,,id-7020,,f
+23186,id-33616,Masrah Al Madina Theatre,Venue,,id-21729,,f
+23187,id-13553,Thalia Kino,Venue,Görlitzer Straße 6 01099 Dresden,id-7291,5106682313754261,f
+23188,id-24028,TMMP Studios,Studio,,id-1178,,f
+23189,id-27879,Prague,Venue,422 Congress Ave Ste B Austin TX 78701,id-5196,3026704197743522,t
+23190,id-57055,دار الآثار الإسلامية,Venue,9X965XV، The corner of Arabian Gulf Road and alShuhada Street across the road from Youm alBahaar by the National Assembly Parliament building، Kuwait City,id-105924,29368479624,f
+23191,id-7186,Joonior Studios,Studio,,id-9655,,f
+23192,id-4759,Vilnius Recording Studio,Studio,,id-13235,,f
+23193,id-45641,Schwabinger Bräu,Venue,Leopoldstraße 82 80802 München Germany,id-7710,4816122115865,t
+23194,id-46482,Analog Sweden,Studio,,id-60639,,f
+23195,id-38775,RTL House,Other,2 avenue Jacques Georgin Schaerbeek,id-105393,,f
+23196,id-47052,The Firehouse,Venue,1015 N 1st St Phoenix AZ 85004,id-7731,33458065112072556,t
+23197,id-45971,Capella,Venue,Лиговский пр дом 50 корпус 16,id-2450,599355333036554,f
+23198,id-28509,Audio Matrices de Venezuela CA,Studio,,id-228,,f
+23199,id-18030,Musical Instrument Museum,Other,Montagne de la CourHofberg 2 B1000,id-1793,508428364358831,f
+23200,id-17198,The Showcase,Venue,,id-106178,,f
+23201,id-2483,Dipoli,Other,Otakaari 24 FI02150 Espoo Finland,id-9607,6018519824832174,f
+23202,id-12933,Hoxton Bar  Kitchen,Venue,24 Hoxton Square London N1 6NU,id-62242,515274560081724,f
+23203,id-5687,Spock Studio,Studio,,,,f
+23204,id-45650,Burggraben Neckarelz,Venue,Johannitergasse 2 74821 Mosbach Germany,id-69540,49341699101083,f
+23205,id-1487,Ocean View Digital Mastering,Studio,4750 Rhapsody Dr Oak Park CA,id-266,34171677118786252,t
+23206,id-21778,Online Mixing Studio,Studio,,id-7289,,f
+23207,id-51773,Cirque de Reims,Venue,,id-68605,49254940222,f
+23208,id-53770,Red Barn,,,id-40602,,f
+23209,id-30257,Christopher Lydons Home,,,id-5075,,f
+23210,id-18553,Igloo Audio Factory,Studio,,id-13929,,f
+23211,id-15953,Fast Forward Studios,Studio,,id-653,,f
+23212,id-30785,Soundlodge Studio,Studio,,id-81,,f
+23213,id-53274,Ardingly Studio,Studio,,id-3848,,f
+23214,id-49668,Surrealis Sounds,Studio,,id-326,,f
+23215,id-6833,Hochschule für Musik und Theater Hamburg,,Harvestehuder Weg 12 20148 Hamburg,id-331,535705569998889,f
+23216,id-1491,Queen Elizabeth Stadium,Indoor arena,18 Oi Kwan Road Wan Chai Hong Kong,id-118123,22275114178611,f
+23217,id-42079,acts 105,Venue,,id-397,,f
+23218,id-33394,The Apiary,Studio,,id-67590,,f
+23219,id-23325,2013 Mixing,Studio,,id-7703,,f
+23220,id-14009,Union Street Studios,Studio,,id-5236,,f
+23221,id-50236,Sonic Highways Studio,Studio,,,,f
+23222,id-38691,Leggo Studios,Studio,,id-1468,,f
+23223,id-12167,Paste Studio,Studio,,,,f
+23224,id-16036,Adolf Fredriks kyrka,Religious building,Holländargatan 16 111 60 Stockholm Sweden,id-5114,5933777818060278,f
+23225,id-42111,Friedenskirche,Religious building,,id-8852,5240096613043411,f
+23226,id-39290,Studio B Hayes Middlesex,Studio,,id-88668,,f
+23227,id-40333,Presbyterian Church of Mount Kisco,Religious building,,id-90926,412072737458,f
+23228,id-15386,CineStar Garbsen,,Rathauspl 2 30823 Garbsen Germany,id-69096,,f
+23229,id-43038,BONO Studio,Studio,,id-113,,f
+23230,id-8163,Nezlobin Theatre,Venue,,id-2429,,f
+23231,id-9927,Rushents Mansion,Studio,,id-221,,f
+23232,id-30691,Audio Mastery,Studio,,id-5213,,f
+23233,id-18474,Wooden Digital,,,,,f
+23234,id-56382,Hard Rock Café Los Angeles,Venue,8600 Beverly Blvd at the Beverly Center,id-7703,,t
+23235,id-1225,KAUE,Venue,Wilhelminenstraße 176 45881 Gelsenkirchen,id-23737,515175397068581,f
+23236,id-7018,Dance Planet LX,Studio,,id-171,,f
+23237,id-49980,Commercial Recording Studio,Studio,1120 Chenevert,id-7326,,f
+23238,id-26236,Amazing Grace Night Club,Venue,,id-5757,,f
+23239,id-32716,Lansdowne Hotel,Venue,26 City Road Chippendale NSW 2008 Australia,id-5126,33884794151194884,f
+23240,id-11757,Severn Studios,Studio,,id-102118,,f
+23241,id-39256,The Sultan Room,,234 Starr St,id-10861,,f
+23242,id-48084,Death Studios,Studio,,id-695,,f
+23243,id-46926,Place de la Gare,Other,Place de la Gare 59000 Lille,id-12084,506366133069651,f
+23244,id-55575,Round the Bend Recording,,Dartmoor,id-3836,,f
+23245,id-3666,St Nikolai Wismar,Religious building,StNikolaiKirchhof 15 23966 Wismar,id-70176,538956114655,f
+23246,id-42421,Arts  Communication Center Music Hall,Venue,,id-84067,,f
+23247,id-35495,Malkin Bowl,Venue,610 Pipeline Rd Vancouver BC V6G 3E2,id-5212,49298773123133432,f
+23248,id-32682,Canberra Theatre Centre,Venue,,id-5129,,f
+23249,rec-25251-dup-0,Malmy Stake,VenU_e,,id-107042,,f
+23250,rec-46450-dup-0,Caled01misn Hall,VenU_e,Ratissoh Blu Caledonin Hotel Vestre Straridgate 7 4611 KristiansaNd Norway,id-12389,,f
+23251,rec-4141-dup-0,The Vkngvart,VenU_e,42 King St Newtown NSW 2042 Aujtrali,id-5126,338928662151186364,f
+23252,rec-24868-dup-0,Teagro dek Ejtado,VenUe,Boulevard Adolfo López Mateost 1112 Corijunto Urbano kCaliss 21150 Medicali Bc Mexiko,rec-87960-dup-0,32654812115474564,f
+23253,rec-28148-dup-0,Mavbrrf PCH,StuD.io,,id-5283,,f
+23254,rec-4290-dup-0,Pieve dl Pala2sio Pignano,ReligioU_s building,,id-14324,,f
+23255,rec-32682-dup-1,Camberfa Tbeaqtre Centre,VenU_e,,id-5129,,f
+23256,rec-9574-dup-1,Music Hall Center for tbr Performin9 Arys,VeN)ue,350 Madijon Street De3troIt MI 48qs26 United States,id-5179,4233722283046111,f
+23257,rec-18377-dup-1,横n浜産貿ifホール,VeNue,〒23100ts2 神奈川県横浜市中区山下町2,rec-11811-dup-0,35446944139(646112,f
+23258,rec-6930-dup-0,Swedis Broadcastint C0mpanv Studio,StudIo,,id-5114,,f
+23259,rec-33015-dup-1,DQ Studcuk0s,StudI.o,,rec-71662-dup-0,,f
+23260,rec-47641-dup-0,SL Soud S6vduo,StudI.o,,id-5110,,f
+23261,rec-53647-dup-0,SyuStuSe5udio,StuD.io,,rec-7703-dup-0,,f
+23262,rec-53274-dup-0,Ardinkl6 Stjdivo,StuD.io,,id-3848,,f
+23263,rec-25443-dup-0,DNA Sdjvdioz,StudIo,,rec-7279-dup-0,,f
+23264,rec-42678-dup-1,Gyllenheang5alen,,,id-7713,601791)249222,f
+23265,rec-25611-dup-0,Aula Sarirans,VeNue,,id-97160,470441943`97,f
+23266,rec-18039-dup-0,The tyiv,VenuE`,170 High Streeg Celtenham,id-29508,51900752207|4432,t
+23267,rec-18479-dup-0,Sdyrene Stuy9os,,,,,f
+23268,rec-45056-dup-0,Studii MfbSound,StudiO-,11 allée de LOnguetre 31850 Mxontabé,id-43556,,f
+23269,rec-4141-dup-1,The Vam9voard,VenuE`,42 King St Newt0wn NSW k2042 Avstralia,id-5126,338928621511&86364,f
+23270,rec-35027-dup-0,Calibratecl bRekordinv,StuD.io,,id-5303,,f
+23271,rec-46926-dup-0,Place d kau Gate,OtheR:,Place de ja Garw 59o00 Lijle,id-12084,506366133`069651,f
+23272,rec-12928-dup-0,Mid‐S0uth Coliwejm,IndooR arena,996 Early Maxwelk Blvd Memphdid TN 8104,id-7729,35116341)89980835,t
+23273,rec-36256-dup-1,Polidepor5ivo de ia Junta de Caztiloa y León,OT-her,,id-12799,,f
+23274,rec-41223-dup-1,Tropen ontiute,Educational institution,Maurit5kade t3 AmsterdaM( Tbe Netherlands,rec-7706-dup-0,5236:26924922517,f
+23275,rec-13553-dup-0,Talua Kjino,VeN)ue,Görlitster Straße 6 01099 Dryejden,id-7291,5106682313`754261,f
+23276,rec-4962-dup-1,LovekyReordj,StudiO,,rec-8852-dup-0,,f
+23277,rec-53327-dup-0,Strwwberrybee Pr0duktjon,,,id-7020,,f
+23278,rec-7497-dup-1,Rojvrz Cebtre,StaD.ium,One Blue Jayz ay Toronto Ontano Cariada M5V 1J3,id-5076,4364138979389167_,f
+23279,rec-22551-dup-0,Dominadion Stmudlo,StuD.io,,rec-2159-dup-0,,f
+23280,rec-31475-dup-1,La Mfvfée,VenuE`,,id-7281,,t
+23281,rec-1688-dup-1,Prolifi Studios,StudIo,Umits E9E11 KG Business Centre Northampt0n NN5 7QS United Kingdom,id-7960,522526609179,f
+23282,rec-7107-dup-1,A Secreth Locwtion,StuD.io,Chrisdmas StrEet Mekbournez 3000,id-5121,,f
+23283,rec-24852-dup-0,808zumcls,StudiO,,,,f
+23284,rec-50560-dup-0,Alvik Studiod,StudI.o,WimbsleD.on,id-67482,,f
+23285,rec-4867-dup-0,Mad Do9u Studios,StuD.io,293 S Lake St Bvrbank CA 91502,id-10971,3417411)183129,t
+23286,rec-11925-dup-1,K'llioj Souncl,StudI.o,,id-39882,,f
+23287,rec-54820-dup-1,uHickory So0unt Recording,StudiO-,,id-21907,,f
+23288,rec-50485-dup-0,∠Rスタジオ,StuD.io,,id-107,,f
+23289,rec-16930-dup-0,ExEx Act'lo,StudiO,,id-9655,,f
+23290,rec-38691-dup-0,Leggo yudloj,StUdio,,id-1468,,f
+23291,rec-51310-dup-0,Ntugget Events Ceter,VenU_e,,id-81685,,f
+23292,rec-29995-dup-0,MR Are5,Indoor Arena,,id-3926,,f
+23293,rec-14744-dup-0,Musik Gales:e,VenU_e,,id-70043,,f
+23294,rec-18877-dup-1,Ocewn Saont,StudI.o,,,,f
+23295,rec-4886-dup-0,SHINJUKULIQUIpDROM,VenuE`,〒160002l 東京都新宿区歌舞伎町12o1,id-116767,35695843139701)492,t
+23296,rec-3015-dup-0,Coliseu d0s R33cre:os,VE`nue,Rua Portast de Sant0 Atão 96 115026,id-5062,3871673`39140175,f
+23297,rec-15152-dup-0,Boheman Gr9v,,666f4 GR:p ye St,id-10861,,f
+23298,rec-34819-dup-1,Norwehian Jafep Bkiss,VenuE,,rec-10422-dup-0,,f
+23299,rec-14292-dup-0,TOM·TOM STUDIO,StuD.io,〒1500011< 東京都渋谷区東3|419,id-116890,356513231)39707296,t
+23300,rec-6652-dup-0,Piazza Nspolsone,OthE`r,Piazza Napoleone 17 55100 Lucca LU Italy,id-14228,438q139710502667,f
+23301,rec-16930-dup-1,ExEx Ayfl'lo,StudI.o,,id-9655,,f
+23302,rec-28091-dup-0,Rapture Avi0,StudI.o,,id-3912,,f
+23303,rec-33696-dup-0,Sdudio KOzLKHOLZ,StuD.io,,,,f
+23304,rec-25859-dup-1,Studckl 91,StudIo,,id-117401,,f
+23305,rec-1058-dup-1,TwilitHsll St8dios,StudI.o,GRevratbOedt Geurmany,id-72200,,f
+23306,rec-49896-dup-0,Kle9ne Beethopenha1le,VeN)ue,,id-7023,506726671583,f
+23307,rec-40475-dup-0,Mixroom cltucios,StuD.io,,id-9413,,f
+23308,rec-54820-dup-0,vHicl<orie Sound Rec0rding,StudiO-,,id-21907,,f
+23309,rec-51216-dup-0,Crossro aco5 Garage,VenuE,,id-23707,,f
+23310,rec-53647-dup-1,SduStuStutul,STudio,,rec-7703-dup-0,,f
+23311,rec-46174-dup-0,Staggex 0tdl,VenuE,,rec-69685-dup-0,,f
+23312,rec-8048-dup-0,The B0arflng Hou5e,VenuE`,960 Buzh St San Francssco CA 9109,id-7022,3778996812241)4784,t
+23313,rec-46135-dup-1,ICIS wDupjikatimg,OthE`r,,id-29508,,f
+23314,rec-28559-dup-0,BernHsux Sudio5,StudI.o,,,,f
+23315,rec-53492-dup-0,The Jjgle,StudIo,,id-160,,f
+23316,rec-34876-dup-0,Upside Dovun S5udio,StudIo,851 2 Santra MonicA. Blfd Loz Angeles CA,rec-7703-dup-0,,f
+23317,rec-45553-dup-0,dzf,Venue,Московский проспект 1K.3 СанктПетербург,id-2450,59&8901130317271,f
+23318,rec-33774-dup-0,Arbet5hau5t,StudIo,,,,f
+23319,rec-18447-dup-0,Apple Stofre Rosbstraße,OthEr,Rojenstraßw 1 80331 Münchoen,rec-7710-dup-0,4813`6831157456,f
+23320,rec-32682-dup-0,Canbeahra qTheate Ceritre,VenU_e,,id-5129,,f
+23321,rec-32716-dup-0,Lansdowmf4 Hotel,VeNue,26 City Road Chippendale NSWo 20o8 Australia,id-5126,33884794151l94884,f
+23322,rec-22361-dup-1,Radio Recorcld Sgvdio,StudI.o,,id-2913,,f
+23323,rec-22043-dup-1,Egle Oakj Golf  Countiry Ciub,OtheR,20 Shore Oaks Dr Fatmingdale NJ 0uu27m UnI.ted States,id-115443,,f
+23324,rec-47075-dup-1,Mountain gf L8ght Stueio,StudIo,,id-1178,,f
+23325,rec-46135-dup-0,ICIS D7plifatitnk,OthEr,,id-29508,,f
+23326,rec-9736-dup-0,Ardnwatet,VenuE`,Ehrenfetkürtel 127 50825 Kpölm,id-7954,509s31486918527,f
+23327,rec-49213-dup-1,Ukoecs S7dio,s-tudio,,,,f
+23328,rec-28348-dup-0,Muzej suvoremene umjeypnosti,VenuE`,Avenija Dubrovnilc 17 10000 Zsgreb,id-1872,4577881s9818,f
+23329,rec-27282-dup-1,Auditorium Mateo dAcpqvatsparta,VE`nue,,id-8169,426933125;456,f
+23330,rec-9206-dup-0,CorbNa9n Stydios,StudiO,,,,f
+23331,rec-48369-dup-0,Sp0e X,StudI.o,,id-7295,,f
+23332,rec-45120-dup-0,Apple Store Thirdf Strret Primfenade,OtheR:,1415 Third St5eet Prornenade Santa Monzica CA 90401,id-5283,34015417118q95360,f
+23333,rec-7166-dup-1,Bl,VenU_e,Borneomersttaßen 2022 53111 Bonn,id-7023,507364057_093592,f
+23334,rec-31697-dup-0,Herhert Place Sucluos,StudiO,,id-9622,,f
+23335,rec-4867-dup-1,Mat D9g St7doos,StudiO-,293 S Lakae St Buebabm CA 91502,id-10971,341741|183129,t
+23336,rec-1050-dup-0,Kliner onzeftsaal,VenuE`,Rosenheimer Straßd 5 8166 Münkhyen,rec-7710-dup-0,481313211s90463,f
+23337,rec-18877-dup-0,Okran lSovnd,StuD.io,,,,f
+23338,rec-46700-dup-0,The Jzfs Cake,VenU_e,28 Kinl<s Stabley Road Edinburgh EH1 2JY,id-3822,559484823:203925,t
+23339,rec-4490-dup-0,r0on2,STudio,ClubGroige Ruecords,,,f
+23340,rec-30450-dup-1,PwlaceMuaic,StudiO-,,id-5114,,f
+23341,rec-21270-dup-0,Unefen Ssud'lo,StuD.io,,rec-5197-dup-0,,f
+23342,rec-32805-dup-1,Roze Gkl,,96 Morfaeit a`ve,id-10861,,f
+23343,rec-47271-dup-0,St Cekloa,Religious buIlding,,id-5179,,f
+23344,rec-50605-dup-0,Universith Of Helsingi Electfonich Music Studio,StudIo,,id-7713,,f
+23345,rec-31584-dup-0,The Baxernenbg,VenuE`,Mkarsh Street Hsnlev Stoke0nTrent ST1 1JA,id-90855,530z4055218058,f
+23346,rec-49292-dup-0,Milchwerk bRadlfsell,InD.oor arena,WernerMessmerStraße 14 78315 Radolfsell am Bodensee,id-69750,47741721897350&8,f
+23347,rec-23950-dup-1,Spide F0rmad8on,StuDio,,rec-5099-dup-0,,f
+23348,rec-39855-dup-0,New Yprk M:liraryAcademy,EducatIonal institution,78 a`cademy Aye ComwalOnHudon New York 12520 United States,id-118831,,f
+23349,rec-18477-dup-0,Acyc1ico Ststem5,StudI.o,,,,f
+23350,rec-3789-dup-0,Accademia na2ionale cli Santka Cecilia,EducatioN)al institution,Viale Pietro cle Coupeortin 30 90196 Roma,id-5060,4192912q745,f
+23351,rec-47641-dup-1,SL Sone Studio,StuD.io,,id-5110,,f
+23352,rec-10444-dup-1,Pomeranian Philxbarmomic Hqall,VenuE,,id-5279,,f
+23353,rec-57452-dup-0,Switwater M7nicripnal Auditorium,VenuE,201 E 5d St Sweetwater TX 79556,id-29013,3247248910040&8520,f
+23354,rec-50905-dup-0,Lodatlph B,,,,,f
+23355,rec-39071-dup-0,Nint W9ld Sytudios,StudiO,,id-12988,,f
+23356,rec-17549-dup-0,SOMA Sdud:z,StudI.o,,id-1178,,f
+23357,rec-4962-dup-0,Lovely dRek0rd5,StudiO,,rec-8852-dup-0,,f
+23358,rec-50236-dup-0,Sonic Higwavj Studip,StudiO,,,,f
+23359,rec-33015-dup-0,DQ Stvtiz,StudI.o,,rec-71662-dup-0,,f
+23360,rec-7166-dup-0,Blcws,VenuE`,Bornheimersttaße 02z53111 Bonn,id-7023,50736405709359(2,f
+23361,rec-34404-dup-0,Threshold Rec'lrcoings,StuD.io,,id-5782,,f
+23362,rec-35811-dup-0,Kuristhwallne Wien,OthE`r,Museumsplats | 1070 Wiwn Austriak,rec-112783-dup-0,4820294&816357993,f
+23363,rec-18474-dup-0,Wooden kD:igita l,,,,,f
+23364,rec-28661-dup-1,Santuario vli San Bernard:no,Religious buildinG),,id-13310,45;492796407,f
+23365,rec-27326-dup-0,Théâtre d8 Vav1deville,VenuE`,,id-4434,4887125z333611,t
+23366,rec-35811-dup-1,Kunstbarlle Wjeri,OtheR:,Museumsplatz 1 19y0 Wien Austra,rec-112783-dup-0,4820294&816357993,f
+23367,rec-22043-dup-0,Eagle Oakj Gojf  cCojntry Club,OtheR:,20 Shore Oacks Dr Farmingdle Nj_ 07727 Unitrd Stats,id-115443,,f
+23368,rec-51951-dup-0,The Br'ltmke,VEnue,,rec-80914-dup-0,,f

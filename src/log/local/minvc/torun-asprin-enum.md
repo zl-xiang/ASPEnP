@@ -1,0 +1,1 @@
+nohup python -u main_lacep.py -l ./experiment/5-uni/pokemon/pokemon-plus.lp   --main -a -m ./experiment/5-uni/minva-c-ter-lbl.lp --ternary --labelled --presimed --schema pokemon --typed_eval --opt minvio -e 50 > ./log/local/minvc/poke/poke-minvc-ter-lbl-a-e50.log &
